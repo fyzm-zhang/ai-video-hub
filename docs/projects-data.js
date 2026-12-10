@@ -79,8 +79,9 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": "recipes/money-printer-turbo/README.md",
-      "stars": null,
-      "last_pushed": null
+      "stars": 148677,
+      "last_pushed": "2026-12-09",
+      "archived": false
     },
     {
       "id": "shortgpt",
@@ -103,8 +104,9 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 8257,
+      "last_pushed": "2025-02-10",
+      "archived": false
     },
     {
       "id": "openreels",
@@ -128,8 +130,9 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 266,
+      "last_pushed": "2026-04-10",
+      "archived": false
     },
     {
       "id": "narratoai",
@@ -153,8 +156,9 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 12066,
+      "last_pushed": "2026-10-24",
+      "archived": false
     },
     {
       "id": "videolingo",
@@ -178,8 +182,9 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": "recipes/videolingo-quick-start/README.md",
-      "stars": null,
-      "last_pushed": null
+      "stars": 19571,
+      "last_pushed": "2026-11-13",
+      "archived": false
     },
     {
       "id": "pyvideotrans",
@@ -203,8 +208,9 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 20024,
+      "last_pushed": "2026-12-10",
+      "archived": false
     },
     {
       "id": "funclip",
@@ -227,8 +233,9 @@ window.AI_VIDEO_HUB_DATA = {
         "zh-friendly"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 6687,
+      "last_pushed": "2026-12-08",
+      "archived": false
     },
     {
       "id": "ai-video-editor",
@@ -251,8 +258,9 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 0,
+      "last_pushed": "2026-12-06",
+      "archived": false
     },
     {
       "id": "openmontage",
@@ -275,8 +283,9 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 86810,
+      "last_pushed": "2026-12-09",
+      "archived": false
     },
     {
       "id": "mcp-video",
@@ -299,8 +308,9 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 4,
+      "last_pushed": "2026-06-23",
+      "archived": false
     },
     {
       "id": "cutcli-cookbook",
@@ -325,8 +335,9 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 206,
+      "last_pushed": "2026-05-26",
+      "archived": false
     },
     {
       "id": "insightcut",
@@ -350,8 +361,9 @@ window.AI_VIDEO_HUB_DATA = {
         "jianying"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 126,
+      "last_pushed": "2026-12-10",
+      "archived": false
     },
     {
       "id": "remotion",
@@ -375,8 +387,9 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": "recipes/remotion-starter/README.md",
-      "stars": null,
-      "last_pushed": null
+      "stars": 78786,
+      "last_pushed": "2026-12-10",
+      "archived": false
     },
     {
       "id": "opencut",
@@ -398,8 +411,9 @@ window.AI_VIDEO_HUB_DATA = {
         "no-gpu"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 100237,
+      "last_pushed": "2026-09-24",
+      "archived": false
     },
     {
       "id": "comfyui-videohelpersuite",
@@ -421,8 +435,9 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 1960,
+      "last_pushed": "2026-11-24",
+      "archived": false
     },
     {
       "id": "liveportrait",
@@ -445,8 +460,9 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 19720,
+      "last_pushed": "2026-06-01",
+      "archived": false
     },
     {
       "id": "musetalk",
@@ -468,8 +484,9 @@ window.AI_VIDEO_HUB_DATA = {
         "zh-friendly"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 7190,
+      "last_pushed": "2026-11-30",
+      "archived": false
     },
     {
       "id": "wan2-1",
@@ -492,8 +509,9 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 17608,
+      "last_pushed": "2026-03-05",
+      "archived": false
     },
     {
       "id": "hunyuanvideo",
@@ -516,8 +534,9 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 12886,
+      "last_pushed": "2026-10-08",
+      "archived": false
     },
     {
       "id": "ltx-video",
@@ -539,8 +558,9 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 11657,
+      "last_pushed": "2026-11-02",
+      "archived": false
     },
     {
       "id": "cogvideox",
@@ -586,8 +606,9 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 29984,
+      "last_pushed": "2026-04-09",
+      "archived": false
     }
   ]
 };

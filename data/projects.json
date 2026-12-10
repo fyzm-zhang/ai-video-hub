@@ -71,10 +71,16 @@
       "zh_support": "excellent",
       "output_zh": "MP4 成片",
       "output_en": "MP4 Video",
-      "tags": ["no-gpu", "zh-friendly", "one-click", "docker"],
+      "tags": [
+        "no-gpu",
+        "zh-friendly",
+        "one-click",
+        "docker"
+      ],
       "recipe": "recipes/money-printer-turbo/README.md",
-      "stars": null,
-      "last_pushed": null
+      "stars": 148677,
+      "last_pushed": "2026-12-09",
+      "archived": false
     },
     {
       "id": "shortgpt",
@@ -92,10 +98,14 @@
       "zh_support": "good",
       "output_zh": "MP4 成片",
       "output_en": "MP4 Video",
-      "tags": ["no-gpu", "one-click"],
+      "tags": [
+        "no-gpu",
+        "one-click"
+      ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 8257,
+      "last_pushed": "2025-02-10",
+      "archived": false
     },
     {
       "id": "openreels",
@@ -113,10 +123,15 @@
       "zh_support": "basic",
       "output_zh": "MP4 成片",
       "output_en": "MP4 Video",
-      "tags": ["no-gpu", "one-click", "docker"],
+      "tags": [
+        "no-gpu",
+        "one-click",
+        "docker"
+      ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 266,
+      "last_pushed": "2026-04-10",
+      "archived": false
     },
     {
       "id": "narratoai",
@@ -134,10 +149,15 @@
       "zh_support": "excellent",
       "output_zh": "MP4 成片",
       "output_en": "MP4 Video",
-      "tags": ["no-gpu", "zh-friendly", "one-click"],
+      "tags": [
+        "no-gpu",
+        "zh-friendly",
+        "one-click"
+      ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 12066,
+      "last_pushed": "2026-10-24",
+      "archived": false
     },
     {
       "id": "videolingo",
@@ -155,10 +175,15 @@
       "zh_support": "excellent",
       "output_zh": "双语字幕 / 配音成片",
       "output_en": "Bilingual Subs / Dubbed MP4",
-      "tags": ["zh-friendly", "one-click", "docker"],
+      "tags": [
+        "zh-friendly",
+        "one-click",
+        "docker"
+      ],
       "recipe": "recipes/videolingo-quick-start/README.md",
-      "stars": null,
-      "last_pushed": null
+      "stars": 19571,
+      "last_pushed": "2026-11-13",
+      "archived": false
     },
     {
       "id": "pyvideotrans",
@@ -176,10 +201,15 @@
       "zh_support": "excellent",
       "output_zh": "配音成片 / SRT 字幕",
       "output_en": "Dubbed MP4 / SRT",
-      "tags": ["no-gpu", "zh-friendly", "one-click"],
+      "tags": [
+        "no-gpu",
+        "zh-friendly",
+        "one-click"
+      ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 20024,
+      "last_pushed": "2026-12-10",
+      "archived": false
     },
     {
       "id": "funclip",
@@ -197,10 +227,14 @@
       "zh_support": "excellent",
       "output_zh": "切片成片 / SRT 字幕",
       "output_en": "Clipped MP4 / SRT",
-      "tags": ["no-gpu", "zh-friendly"],
+      "tags": [
+        "no-gpu",
+        "zh-friendly"
+      ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 6687,
+      "last_pushed": "2026-12-08",
+      "archived": false
     },
     {
       "id": "ai-video-editor",
@@ -218,10 +252,14 @@
       "zh_support": "good",
       "output_zh": "精剪 MP4",
       "output_en": "Edited MP4",
-      "tags": ["no-gpu", "agent-mcp"],
+      "tags": [
+        "no-gpu",
+        "agent-mcp"
+      ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 0,
+      "last_pushed": "2026-12-06",
+      "archived": false
     },
     {
       "id": "openmontage",
@@ -239,10 +277,14 @@
       "zh_support": "basic",
       "output_zh": "成片 / 编排工程",
       "output_en": "MP4 / Pipeline Project",
-      "tags": ["no-gpu", "agent-mcp"],
+      "tags": [
+        "no-gpu",
+        "agent-mcp"
+      ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 86810,
+      "last_pushed": "2026-12-09",
+      "archived": false
     },
     {
       "id": "mcp-video",
@@ -260,10 +302,14 @@
       "zh_support": "good",
       "output_zh": "MP4 成片 / 处理后素材",
       "output_en": "Processed MP4 / Assets",
-      "tags": ["no-gpu", "agent-mcp"],
+      "tags": [
+        "no-gpu",
+        "agent-mcp"
+      ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 4,
+      "last_pushed": "2026-06-23",
+      "archived": false
     },
     {
       "id": "cutcli-cookbook",
@@ -281,10 +327,16 @@
       "zh_support": "excellent",
       "output_zh": "剪映 / CapCut 可编辑草稿",
       "output_en": "Editable CapCut / Jianying Draft",
-      "tags": ["no-gpu", "zh-friendly", "jianying", "agent-mcp"],
+      "tags": [
+        "no-gpu",
+        "zh-friendly",
+        "jianying",
+        "agent-mcp"
+      ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 206,
+      "last_pushed": "2026-05-26",
+      "archived": false
     },
     {
       "id": "insightcut",
@@ -302,10 +354,15 @@
       "zh_support": "excellent",
       "output_zh": "剪映草稿 / 成片",
       "output_en": "Jianying Draft / MP4",
-      "tags": ["no-gpu", "zh-friendly", "jianying"],
+      "tags": [
+        "no-gpu",
+        "zh-friendly",
+        "jianying"
+      ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 126,
+      "last_pushed": "2026-12-10",
+      "archived": false
     },
     {
       "id": "remotion",
@@ -323,10 +380,15 @@
       "zh_support": "excellent",
       "output_zh": "MP4 / WebM / GIF",
       "output_en": "MP4 / WebM / GIF",
-      "tags": ["no-gpu", "zh-friendly", "agent-mcp"],
+      "tags": [
+        "no-gpu",
+        "zh-friendly",
+        "agent-mcp"
+      ],
       "recipe": "recipes/remotion-starter/README.md",
-      "stars": null,
-      "last_pushed": null
+      "stars": 78786,
+      "last_pushed": "2026-12-10",
+      "archived": false
     },
     {
       "id": "opencut",
@@ -344,10 +406,13 @@
       "zh_support": "good",
       "output_zh": "MP4 成片 / 工程文件",
       "output_en": "MP4 / Project File",
-      "tags": ["no-gpu"],
+      "tags": [
+        "no-gpu"
+      ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 100237,
+      "last_pushed": "2026-09-24",
+      "archived": false
     },
     {
       "id": "comfyui-videohelpersuite",
@@ -365,10 +430,13 @@
       "zh_support": "good",
       "output_zh": "MP4 / GIF / 帧序列",
       "output_en": "MP4 / GIF / Image Sequence",
-      "tags": ["comfyui"],
+      "tags": [
+        "comfyui"
+      ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 1960,
+      "last_pushed": "2026-11-24",
+      "archived": false
     },
     {
       "id": "liveportrait",
@@ -386,10 +454,14 @@
       "zh_support": "excellent",
       "output_zh": "MP4 成片",
       "output_en": "MP4 Video",
-      "tags": ["zh-friendly", "comfyui"],
+      "tags": [
+        "zh-friendly",
+        "comfyui"
+      ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 19720,
+      "last_pushed": "2026-06-01",
+      "archived": false
     },
     {
       "id": "musetalk",
@@ -407,10 +479,13 @@
       "zh_support": "excellent",
       "output_zh": "MP4 成片",
       "output_en": "MP4 Video",
-      "tags": ["zh-friendly"],
+      "tags": [
+        "zh-friendly"
+      ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 7190,
+      "last_pushed": "2026-11-30",
+      "archived": false
     },
     {
       "id": "wan2-1",
@@ -428,10 +503,14 @@
       "zh_support": "excellent",
       "output_zh": "MP4 视频片段",
       "output_en": "MP4 Video Clip",
-      "tags": ["zh-friendly", "comfyui"],
+      "tags": [
+        "zh-friendly",
+        "comfyui"
+      ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 17608,
+      "last_pushed": "2026-03-05",
+      "archived": false
     },
     {
       "id": "hunyuanvideo",
@@ -449,10 +528,14 @@
       "zh_support": "excellent",
       "output_zh": "MP4 视频片段",
       "output_en": "MP4 Video Clip",
-      "tags": ["zh-friendly", "comfyui"],
+      "tags": [
+        "zh-friendly",
+        "comfyui"
+      ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 12886,
+      "last_pushed": "2026-10-08",
+      "archived": false
     },
     {
       "id": "ltx-video",
@@ -470,10 +553,13 @@
       "zh_support": "basic",
       "output_zh": "MP4 视频片段",
       "output_en": "MP4 Video Clip",
-      "tags": ["comfyui"],
+      "tags": [
+        "comfyui"
+      ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 11657,
+      "last_pushed": "2026-11-02",
+      "archived": false
     },
     {
       "id": "cogvideox",
@@ -491,7 +577,10 @@
       "zh_support": "excellent",
       "output_zh": "MP4 视频片段",
       "output_en": "MP4 Video Clip",
-      "tags": ["zh-friendly", "comfyui"],
+      "tags": [
+        "zh-friendly",
+        "comfyui"
+      ],
       "recipe": null,
       "stars": null,
       "last_pushed": null
@@ -512,10 +601,13 @@
       "zh_support": "good",
       "output_zh": "MP4 视频片段",
       "output_en": "MP4 Video Clip",
-      "tags": ["docker"],
+      "tags": [
+        "docker"
+      ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 29984,
+      "last_pushed": "2026-04-09",
+      "archived": false
     }
   ]
 }

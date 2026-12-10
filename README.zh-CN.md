@@ -36,10 +36,10 @@ _输入主题、脚本或素材，全自动生成配音、字幕与成片，适�
 
 | 项目 | 一句话简介 | 硬件门槛 | 中文支持 | 输出形态 | 启动食谱 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [**MoneyPrinterTurbo**](https://github.com/harry0703/MoneyPrinterTurbo) | 输入一个关键词或主题，自动生成文案、匹配高清素材、配音与字幕，一键输出横/竖屏短视频。 | 无卡可用（纯 API / CPU） | ⭐⭐⭐ 极佳 | MP4 成片 | [🚀 食谱](./recipes/money-printer-turbo/README.md) |
-| [**ShortGPT**](https://github.com/RayVentura/ShortGPT) | 面向 TikTok / YouTube Shorts / Reels 的自动化视频生成框架，支持多语言配音与素材检索。 | 无卡可用（纯 API / CPU） | ⭐⭐ 良好 | MP4 成片 | — |
-| [**OpenReels**](https://github.com/tsensei/OpenReels) | 一条 Docker 或 CLI 命令将主题自动转化为可发布短视频，实时流式展示调研、脚本、配音与渲染进度。 | 无卡可用（纯 API / Docker） | ⭐ 基础 | MP4 成片 | — |
-| [**NarratoAI**](https://github.com/linyqh/NarratoAI) | 专注“影视解说”的一站式自动化工具，利用多模态大模型理解画面、撰写解说词、自动剪辑与配音。 | 无卡可用（调用多模态 API） | ⭐⭐⭐ 极佳 | MP4 成片 | — |
+| [**MoneyPrinterTurbo**](https://github.com/harry0703/MoneyPrinterTurbo) ⭐148.7k | 输入一个关键词或主题，自动生成文案、匹配高清素材、配音与字幕，一键输出横/竖屏短视频。 | 无卡可用（纯 API / CPU） | ⭐⭐⭐ 极佳 | MP4 成片 | [🚀 食谱](./recipes/money-printer-turbo/README.md) |
+| [**ShortGPT**](https://github.com/RayVentura/ShortGPT) ⭐8.3k | 面向 TikTok / YouTube Shorts / Reels 的自动化视频生成框架，支持多语言配音与素材检索。 | 无卡可用（纯 API / CPU） | ⭐⭐ 良好 | MP4 成片 | — |
+| [**OpenReels**](https://github.com/tsensei/OpenReels) ⭐266 | 一条 Docker 或 CLI 命令将主题自动转化为可发布短视频，实时流式展示调研、脚本、配音与渲染进度。 | 无卡可用（纯 API / Docker） | ⭐ 基础 | MP4 成片 | — |
+| [**NarratoAI**](https://github.com/linyqh/NarratoAI) ⭐12.1k | 专注“影视解说”的一站式自动化工具，利用多模态大模型理解画面、撰写解说词、自动剪辑与配音。 | 无卡可用（调用多模态 API） | ⭐⭐⭐ 极佳 | MP4 成片 | — |
 
 <a id="subtitles-dubbing-clipping"></a>
 ## 🎙️ 口播精剪 / 字幕 / 视频翻译
@@ -48,9 +48,9 @@ _面向口播、播客、长视频的自动字幕对齐、多语种配音翻译�
 
 | 项目 | 一句话简介 | 硬件门槛 | 中文支持 | 输出形态 | 启动食谱 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [**VideoLingo**](https://github.com/Huanshere/VideoLingo) | 追求 Netflix 级字幕体验的全自动视频翻译与配音工具：支持词级对齐、语义断句、多步反思翻译与音色克隆。 | CPU 可跑 / 推荐 8GB+ 显存 | ⭐⭐⭐ 极佳 | 双语字幕 / 配音成片 | [🚀 食谱](./recipes/videolingo-quick-start/README.md) |
-| [**pyVideoTrans**](https://github.com/jianchang512/pyvideotrans) | 对桌面端小白极度友好的开源视频翻译配音软件，支持批量识别、翻译、配音与硬字幕合成。 | 无卡可用（支持 CPU / GPU 加速） | ⭐⭐⭐ 极佳 | 配音成片 / SRT 字幕 | — |
-| [**FunClip**](https://github.com/modelscope/FunClip) | 阿里通义开源的自动化视频剪辑工具，集成 FunASR 中文高精度识别，支持按文字、说话人或 LLM 智能切片。 | CPU 可跑 / 8GB 显存更流畅 | ⭐⭐⭐ 极佳 | 切片成片 / SRT 字幕 | — |
+| [**VideoLingo**](https://github.com/Huanshere/VideoLingo) ⭐19.6k | 追求 Netflix 级字幕体验的全自动视频翻译与配音工具：支持词级对齐、语义断句、多步反思翻译与音色克隆。 | CPU 可跑 / 推荐 8GB+ 显存 | ⭐⭐⭐ 极佳 | 双语字幕 / 配音成片 | [🚀 食谱](./recipes/videolingo-quick-start/README.md) |
+| [**pyVideoTrans**](https://github.com/jianchang512/pyvideotrans) ⭐20.0k | 对桌面端小白极度友好的开源视频翻译配音软件，支持批量识别、翻译、配音与硬字幕合成。 | 无卡可用（支持 CPU / GPU 加速） | ⭐⭐⭐ 极佳 | 配音成片 / SRT 字幕 | — |
+| [**FunClip**](https://github.com/modelscope/FunClip) ⭐6.7k | 阿里通义开源的自动化视频剪辑工具，集成 FunASR 中文高精度识别，支持按文字、说话人或 LLM 智能切片。 | CPU 可跑 / 8GB 显存更流畅 | ⭐⭐⭐ 极佳 | 切片成片 / SRT 字幕 | — |
 | [**ai-video-editor**](https://github.com/ChinmayBhattt/ai-video-editor) | 基于 faster-whisper 与 FFmpeg 的本地口播剪辑技能工具，自动去除静音气口、口误片段并同步字幕。 | 无卡可用（CPU / Apple Silicon 均可） | ⭐⭐ 良好 | 精剪 MP4 | — |
 
 <a id="agent-mcp-jianying"></a>
@@ -60,10 +60,10 @@ _让 Claude Code、Cursor 等 AI Agent 直接剪辑视频、操作时间线或�
 
 | 项目 | 一句话简介 | 硬件门槛 | 中文支持 | 输出形态 | 启动食谱 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [**OpenMontage**](https://github.com/OpenMontageInc/OpenMontage) | 开源 Agent 驱动的视频制作系统，内置数十条生产管线与海量 Agent Skills，可直接接入 Claude Code、Cursor 等。 | 无卡可用（Agent 编排 + API） | ⭐ 基础 | 成片 / 编排工程 | — |
-| [**mcp-video**](https://github.com/inematds/mcp-video) | 面向 AI Agent 的视频剪辑 MCP Server 与 CLI，封装近百个 FFmpeg、字幕、音频与画质检测工具。 | 无卡可用（本地 FFmpeg） | ⭐⭐ 良好 | MP4 成片 / 处理后素材 | — |
-| [**cutcli-cookbook**](https://github.com/xuliang2024/cutcli-cookbook) | 专为剪映 / CapCut 打造的 CLI 食谱与 JSON 模板库，让 Cursor、Claude Code 或 MCP 直接生成可二次编辑的剪映草稿。 | 无卡可用（需本机安装剪映/CapCut） | ⭐⭐⭐ 极佳 | 剪映 / CapCut 可编辑草稿 | — |
-| [**InsightCut**](https://github.com/SkyNotSilent/insightcut-jianying-image-video) | 本地优先的 AI 视频工作台，打通脚本转分镜、配音、图生视频、字幕排版并直接导出剪映草稿。 | 无卡可用（云端模型 API） | ⭐⭐⭐ 极佳 | 剪映草稿 / 成片 | — |
+| [**OpenMontage**](https://github.com/OpenMontageInc/OpenMontage) ⭐86.8k | 开源 Agent 驱动的视频制作系统，内置数十条生产管线与海量 Agent Skills，可直接接入 Claude Code、Cursor 等。 | 无卡可用（Agent 编排 + API） | ⭐ 基础 | 成片 / 编排工程 | — |
+| [**mcp-video**](https://github.com/inematds/mcp-video) ⭐4 | 面向 AI Agent 的视频剪辑 MCP Server 与 CLI，封装近百个 FFmpeg、字幕、音频与画质检测工具。 | 无卡可用（本地 FFmpeg） | ⭐⭐ 良好 | MP4 成片 / 处理后素材 | — |
+| [**cutcli-cookbook**](https://github.com/xuliang2024/cutcli-cookbook) ⭐206 | 专为剪映 / CapCut 打造的 CLI 食谱与 JSON 模板库，让 Cursor、Claude Code 或 MCP 直接生成可二次编辑的剪映草稿。 | 无卡可用（需本机安装剪映/CapCut） | ⭐⭐⭐ 极佳 | 剪映 / CapCut 可编辑草稿 | — |
+| [**InsightCut**](https://github.com/SkyNotSilent/insightcut-jianying-image-video) ⭐126 | 本地优先的 AI 视频工作台，打通脚本转分镜、配音、图生视频、字幕排版并直接导出剪映草稿。 | 无卡可用（云端模型 API） | ⭐⭐⭐ 极佳 | 剪映草稿 / 成片 | — |
 
 <a id="programmatic-and-editors"></a>
 ## 💻 代码动效 & 开源剪辑器
@@ -72,9 +72,9 @@ _用前端代码生成高精度动效视频，或开源替代剪映/CapCut、Com
 
 | 项目 | 一句话简介 | 硬件门槛 | 中文支持 | 输出形态 | 启动食谱 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [**Remotion**](https://github.com/remotion-dev/remotion) | 用 React / HTML / CSS 写代码生成帧级精准动效视频的行业标准框架，极其适合搭配 AI 写产品宣传片与数据可视化视频。 | 无卡可用（Node.js + Chrome 渲染） | ⭐⭐⭐ 极佳 | MP4 / WebM / GIF | [🚀 食谱](./recipes/remotion-starter/README.md) |
-| [**OpenCut**](https://github.com/OpenCut-app/OpenCut) | 开源免费、注重隐私的 CapCut / 剪映替代剪辑器，支持 Web 端与桌面端多轨时间线剪辑，无水印、无订阅限制。 | 无卡可用（现代浏览器即可） | ⭐⭐ 良好 | MP4 成片 / 工程文件 | — |
-| [**ComfyUI-VideoHelperSuite**](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) | ComfyUI 视频工作流的必备节点套件，支持视频抽帧、合并、音画同步与批量编码，是本地节点流编排的基石。 | 需配合 ComfyUI（推荐 12GB+ 显存） | ⭐⭐ 良好 | MP4 / GIF / 帧序列 | — |
+| [**Remotion**](https://github.com/remotion-dev/remotion) ⭐78.8k | 用 React / HTML / CSS 写代码生成帧级精准动效视频的行业标准框架，极其适合搭配 AI 写产品宣传片与数据可视化视频。 | 无卡可用（Node.js + Chrome 渲染） | ⭐⭐⭐ 极佳 | MP4 / WebM / GIF | [🚀 食谱](./recipes/remotion-starter/README.md) |
+| [**OpenCut**](https://github.com/OpenCut-app/OpenCut) ⭐100.2k | 开源免费、注重隐私的 CapCut / 剪映替代剪辑器，支持 Web 端与桌面端多轨时间线剪辑，无水印、无订阅限制。 | 无卡可用（现代浏览器即可） | ⭐⭐ 良好 | MP4 成片 / 工程文件 | — |
+| [**ComfyUI-VideoHelperSuite**](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) ⭐2.0k | ComfyUI 视频工作流的必备节点套件，支持视频抽帧、合并、音画同步与批量编码，是本地节点流编排的基石。 | 需配合 ComfyUI（推荐 12GB+ 显存） | ⭐⭐ 良好 | MP4 / GIF / 帧序列 | — |
 
 <a id="digital-human-lipsync"></a>
 ## 🗣️ 数字人 & 嘴型同步
@@ -83,8 +83,8 @@ _让静态人像开口说话或精准对齐口播音频嘴型，适合虚拟主�
 
 | 项目 | 一句话简介 | 硬件门槛 | 中文支持 | 输出形态 | 启动食谱 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [**LivePortrait**](https://github.com/KwaiVGI/LivePortrait) | 快手开源的高效人像动画框架，支持用驱动视频精准控制静态照片的表情、眼神与头部动作，推理速度快且可控性强。 | 推荐 8GB+ 显存（支持 Apple Silicon） | ⭐⭐⭐ 极佳 | MP4 成片 | — |
-| [**MuseTalk**](https://github.com/TMElyralab/MuseTalk) | 腾讯音乐开源的实时高质量嘴型同步框架，支持中英日等多语种音频驱动数字人说话，适合实时播报与多语种口播。 | 推荐 8GB~12GB+ 显存 | ⭐⭐⭐ 极佳 | MP4 成片 | — |
+| [**LivePortrait**](https://github.com/KwaiVGI/LivePortrait) ⭐19.7k | 快手开源的高效人像动画框架，支持用驱动视频精准控制静态照片的表情、眼神与头部动作，推理速度快且可控性强。 | 推荐 8GB+ 显存（支持 Apple Silicon） | ⭐⭐⭐ 极佳 | MP4 成片 | — |
+| [**MuseTalk**](https://github.com/TMElyralab/MuseTalk) ⭐7.2k | 腾讯音乐开源的实时高质量嘴型同步框架，支持中英日等多语种音频驱动数字人说话，适合实时播报与多语种口播。 | 推荐 8GB~12GB+ 显存 | ⭐⭐⭐ 极佳 | MP4 成片 | — |
 
 <a id="foundation-models"></a>
 ## 🧠 开源底层视频生成模型
@@ -93,11 +93,11 @@ _可本地部署或微调的文生视频 / 图生视频基础大模型，适合�
 
 | 项目 | 一句话简介 | 硬件门槛 | 中文支持 | 输出形态 | 启动食谱 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [**Wan2.1**](https://github.com/Wan-Video/Wan2.1) | 阿里云通义万相开源视频大模型套件，涵盖 1.3B（消费级显卡可跑）到 14B 旗舰版，原生支持中英文画面文字生成。 | 1.3B 需 8GB+ / 14B 需 24GB+ 显存 | ⭐⭐⭐ 极佳 | MP4 视频片段 | — |
-| [**HunyuanVideo**](https://github.com/Tencent-Hunyuan/HunyuanVideo) | 腾讯开源的大规模文生视频基础模型，画面质感与运动一致性表现突出，社区生态及 ComfyUI 支持非常完善。 | 推荐 24GB+ 显存（量化版可降至 12GB~16GB） | ⭐⭐⭐ 极佳 | MP4 视频片段 | — |
-| [**LTX-Video**](https://github.com/Lightricks/LTX-Video) | Lightricks 开源的高速 DiT 视频生成模型，主打极速推理与低延迟实时预览，适合交互式迭代分镜。 | 12GB+ 显存即可流畅运行 | ⭐ 基础 | MP4 视频片段 | — |
+| [**Wan2.1**](https://github.com/Wan-Video/Wan2.1) ⭐17.6k | 阿里云通义万相开源视频大模型套件，涵盖 1.3B（消费级显卡可跑）到 14B 旗舰版，原生支持中英文画面文字生成。 | 1.3B 需 8GB+ / 14B 需 24GB+ 显存 | ⭐⭐⭐ 极佳 | MP4 视频片段 | — |
+| [**HunyuanVideo**](https://github.com/Tencent-Hunyuan/HunyuanVideo) ⭐12.9k | 腾讯开源的大规模文生视频基础模型，画面质感与运动一致性表现突出，社区生态及 ComfyUI 支持非常完善。 | 推荐 24GB+ 显存（量化版可降至 12GB~16GB） | ⭐⭐⭐ 极佳 | MP4 视频片段 | — |
+| [**LTX-Video**](https://github.com/Lightricks/LTX-Video) ⭐11.7k | Lightricks 开源的高速 DiT 视频生成模型，主打极速推理与低延迟实时预览，适合交互式迭代分镜。 | 12GB+ 显存即可流畅运行 | ⭐ 基础 | MP4 视频片段 | — |
 | [**CogVideoX**](https://github.com/THUDM/CogVideoX) | 智谱清言团队开源的文生视频与图生视频大模型，提供完整微调与推理代码，适合消费级/专业级显卡本地部署。 | 12GB~24GB+ 显存 | ⭐⭐⭐ 极佳 | MP4 视频片段 | — |
-| [**Open-Sora**](https://github.com/hpcaitech/Open-Sora) | HPC-AI Tech 开源的全流程视频生成模型与训练框架，包含数据预处理、训练脚本与预训练权重，适合研究与定制训练。 | 推荐 24GB+ 显存 | ⭐⭐ 良好 | MP4 视频片段 | — |
+| [**Open-Sora**](https://github.com/hpcaitech/Open-Sora) ⭐30.0k | HPC-AI Tech 开源的全流程视频生成模型与训练框架，包含数据预处理、训练脚本与预训练权重，适合研究与定制训练。 | 推荐 24GB+ 显存 | ⭐⭐ 良好 | MP4 视频片段 | — |
 
 ---
 
