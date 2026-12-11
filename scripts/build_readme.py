@@ -30,19 +30,78 @@ def format_stars(stars):
     return str(stars)
 
 
+def build_blueprints_zh(blueprints: list, project_map: dict) -> list[str]:
+    if not blueprints:
+        return []
+    lines = [
+        '<a id="workflow-blueprints"></a>',
+        "## 🧩 真实组合拳方案（Workflow Blueprints）",
+        "",
+        "> 单个工具往往只能解决一个环节。下面整理了 4 套经过验证的**端到端开源组合拳**，帮你直接把多个项目串成完整生产线：",
+        "",
+    ]
+    for bp in blueprints:
+        tools_md = " → ".join(
+            f"[**{project_map[pid]['name']}**]({project_map[pid]['url']})"
+            if pid in project_map else f"**{pid}**"
+            for pid in bp["project_ids"]
+        )
+        lines.extend([
+            f"### {bp['icon']} {bp['title_zh']}",
+            "",
+            f"- **适用场景**：{bp['audience_zh']}",
+            f"- **硬件与成本**：{bp['hardware_zh']} ｜ {bp['cost_zh']}",
+            f"- **工具链路**：{tools_md}",
+            f"- **落地步骤**：{bp['steps_zh']}",
+            "",
+        ])
+    return lines
+
+
+def build_blueprints_en(blueprints: list, project_map: dict) -> list[str]:
+    if not blueprints:
+        return []
+    lines = [
+        '<a id="workflow-blueprints"></a>',
+        "## 🧩 Workflow Blueprints (End-to-End Combos)",
+        "",
+        "> A single tool rarely covers an entire production pipeline. Here are 4 battle-tested **open-source stacks** chaining multiple projects together:",
+        "",
+    ]
+    for bp in blueprints:
+        tools_md = " → ".join(
+            f"[**{project_map[pid]['name']}**]({project_map[pid]['url']})"
+            if pid in project_map else f"**{pid}**"
+            for pid in bp["project_ids"]
+        )
+        lines.extend([
+            f"### {bp['icon']} {bp['title_en']}",
+            "",
+            f"- **Best for**: {bp['audience_en']}",
+            f"- **Hardware & Cost**: {bp['hardware_en']} | {bp['cost_en']}",
+            f"- **Tool Chain**: {tools_md}",
+            f"- **How it flows**: {bp['steps_en']}",
+            "",
+        ])
+    return lines
+
+
 def build_readme_zh(data: dict) -> str:
     categories = data["categories"]
     projects = data["projects"]
+    blueprints = data.get("blueprints", [])
+    project_map = {p["id"]: p for p in projects}
     updated = data["meta"].get("updated_at", "")
 
     lines = [
         "# 🎬 AI Video Hub — 场景化、开箱即用的开源 AI 视频工具箱",
         "",
-        "> 告别只列链接、跑不起来的 Awesome List。按真实创作场景分类，提供 **硬件门槛 / 中文支持 / 输出形态对比矩阵**、**一键启动食谱 (`recipes/`)** 与 **交互式筛选网页**。",
+        "> 告别只列链接、跑不起来的 Awesome List。按真实创作场景分类，提供 **硬件门槛 / 中文支持 / 输出形态对比矩阵**、**真实组合拳方案（Workflow Blueprints）**、**一键启动食谱 (`recipes/`)** 与 **交互式筛选网页**。",
         "",
         "[English](./README.md) | **简体中文** | [🌐 在线筛选导航页](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 推荐项目 / 贡献指南](./CONTRIBUTING.md)",
         "",
         f"![Projects](https://img.shields.io/badge/Curated_Projects-{len(projects)}-blue?style=flat-square) "
+        f"![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-{len(blueprints)}-purple?style=flat-square) "
         f"![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) "
         f"![Updated](https://img.shields.io/badge/Updated-{updated}-orange?style=flat-square)",
         "",
@@ -54,6 +113,7 @@ def build_readme_zh(data: dict) -> str:
         "| :--- | :--- | :--- |",
         "| 我没有独立显卡，想输入文案一键生成短视频 | **MoneyPrinterTurbo** / **NarratoAI** | 无卡可用（API / CPU） |",
         "| 我想给海外视频做高质量双语字幕和配音 | **VideoLingo** / **pyVideoTrans** | CPU 或 8GB 显存 |",
+        "| 我想克隆自己的声音或生成超自然中文配音 | **CosyVoice** / **Fish Speech** / **Kokoro-82M** | CPU 或 6GB~8GB 显存 |",
         "| 我想让 Cursor / Claude Code 直接帮我剪片、出剪映草稿 | **cutcli-cookbook** / **mcp-video** | 无卡可用 |",
         "| 我想用代码做高颜值产品宣传片 / 数据动效 | **Remotion** | 无卡可用 |",
         "| 我有 8GB~24GB 显卡，想本地免费生成视频片段 | **Wan2.1** / **LTX-Video** / **HunyuanVideo** | 8GB~24GB+ 显存 |",
@@ -62,6 +122,8 @@ def build_readme_zh(data: dict) -> str:
         "",
     ]
 
+    if blueprints:
+        lines.append(f"- [🧩 真实组合拳方案 / Workflow Blueprints ({len(blueprints)})](#workflow-blueprints)")
     for cat in categories:
         count = sum(1 for p in projects if p["category"] == cat["id"])
         lines.append(f"- [{cat['icon']} {cat['name_zh']} ({count})](#{cat['id']})")
@@ -71,10 +133,12 @@ def build_readme_zh(data: dict) -> str:
         "",
     ])
 
+    lines.extend(build_blueprints_zh(blueprints, project_map))
+
     for cat in categories:
         cat_projects = [p for p in projects if p["category"] == cat["id"]]
         lines.extend([
-            f"<a id=\"{cat['id']}\"></a>",
+            f'<a id="{cat["id"]}"></a>',
             f"## {cat['icon']} {cat['name_zh']}",
             "",
             f"_{cat['desc_zh']}_",
@@ -106,7 +170,7 @@ def build_readme_zh(data: dict) -> str:
         "",
         "本仓库由 `data/projects.json` 单一数据源驱动：",
         "",
-        "1. Fork 本仓库并在 `data/projects.json` 中添加你推荐的开源 AI 视频项目。",
+        "1. Fork 本仓库并在 `data/projects.json` 中添加你推荐的开源 AI 视频项目或组合拳方案。",
         "2. 运行 `python3 scripts/build_readme.py` 自动同步中英文 README 与前端导航页数据。",
         "3. 提交 Pull Request！详见 [CONTRIBUTING.md](./CONTRIBUTING.md)。",
         "",
@@ -121,16 +185,19 @@ def build_readme_zh(data: dict) -> str:
 def build_readme_en(data: dict) -> str:
     categories = data["categories"]
     projects = data["projects"]
+    blueprints = data.get("blueprints", [])
+    project_map = {p["id"]: p for p in projects}
     updated = data["meta"].get("updated_at", "")
 
     lines = [
         "# 🎬 AI Video Hub — Ready-to-Run Open-Source AI Video Toolkit",
         "",
-        "> More than just another link dump. Curated by **real creation workflows** with a **hardware / cost / output comparison matrix**, **ready-to-run recipes (`recipes/`)**, and an **interactive filterable web catalog**.",
+        "> More than just another link dump. Curated by **real creation workflows** with a **hardware / cost / output comparison matrix**, **end-to-end workflow blueprints**, **ready-to-run recipes (`recipes/`)**, and an **interactive filterable web catalog**.",
         "",
         "**English** | [简体中文](./README.zh-CN.md) | [🌐 Interactive Web Catalog](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 Contributing](./CONTRIBUTING.md)",
         "",
         f"![Projects](https://img.shields.io/badge/Curated_Projects-{len(projects)}-blue?style=flat-square) "
+        f"![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-{len(blueprints)}-purple?style=flat-square) "
         f"![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) "
         f"![Updated](https://img.shields.io/badge/Updated-{updated}-orange?style=flat-square)",
         "",
@@ -142,6 +209,7 @@ def build_readme_en(data: dict) -> str:
         "| :--- | :--- | :--- |",
         "| One-click short videos from a topic (no GPU) | **MoneyPrinterTurbo** / **ShortGPT** / **OpenReels** | No GPU (API / CPU) |",
         "| High-quality video translation, subtitles & dubbing | **VideoLingo** / **pyVideoTrans** | CPU or 8GB VRAM |",
+        "| Open-source voiceover & voice cloning (TTS) | **Fish Speech** / **CosyVoice** / **Kokoro-82M** | CPU or 6–8GB VRAM |",
         "| Let Claude Code / Cursor edit videos or CapCut drafts | **OpenMontage** / **mcp-video** / **cutcli-cookbook** | No GPU |",
         "| Code-driven product launch & motion graphics videos | **Remotion** | No GPU |",
         "| Self-hosted local video generation on your own GPU | **Wan2.1** / **LTX-Video** / **HunyuanVideo** | 8GB–24GB+ VRAM |",
@@ -150,6 +218,8 @@ def build_readme_en(data: dict) -> str:
         "",
     ]
 
+    if blueprints:
+        lines.append(f"- [🧩 Workflow Blueprints ({len(blueprints)})](#workflow-blueprints)")
     for cat in categories:
         count = sum(1 for p in projects if p["category"] == cat["id"])
         lines.append(f"- [{cat['icon']} {cat['name_en']} ({count})](#{cat['id']})")
@@ -159,10 +229,12 @@ def build_readme_en(data: dict) -> str:
         "",
     ])
 
+    lines.extend(build_blueprints_en(blueprints, project_map))
+
     for cat in categories:
         cat_projects = [p for p in projects if p["category"] == cat["id"]]
         lines.extend([
-            f"<a id=\"{cat['id']}\"></a>",
+            f'<a id="{cat["id"]}"></a>',
             f"## {cat['icon']} {cat['name_en']}",
             "",
             f"_{cat['desc_en']}_",
@@ -193,7 +265,7 @@ def build_readme_en(data: dict) -> str:
         "",
         "This repository is driven by a single source of truth (`data/projects.json`):",
         "",
-        "1. Fork this repo and add your entry to `data/projects.json`.",
+        "1. Fork this repo and add your entry or workflow blueprint to `data/projects.json`.",
         "2. Run `python3 scripts/build_readme.py` to regenerate both READMEs and the web catalog data.",
         "3. Open a Pull Request! See [CONTRIBUTING.md](./CONTRIBUTING.md) for details.",
         "",
@@ -217,7 +289,10 @@ def main():
         f"window.AI_VIDEO_HUB_DATA = {json.dumps(data, ensure_ascii=False, indent=2)};\n",
         encoding="utf-8",
     )
-    print(f"✅ Generated {README_EN.name}, {README_ZH.name}, and docs/projects-data.js ({len(data['projects'])} projects).")
+    print(
+        f"✅ Generated {README_EN.name}, {README_ZH.name}, and docs/projects-data.js "
+        f"({len(data['projects'])} projects, {len(data.get('blueprints', []))} blueprints)."
+    )
 
 
 if __name__ == "__main__":

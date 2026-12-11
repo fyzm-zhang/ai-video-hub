@@ -14,8 +14,8 @@
       --muted: #93a1b8;
       --accent: #6366f1;
       --accent-soft: rgba(99, 102, 241, 0.16);
+      --purple-soft: rgba(168, 85, 247, 0.14);
       --green: #10b981;
-      --amber: #f59e0b;
       --radius: 14px;
     }
     * { box-sizing: border-box; }
@@ -39,7 +39,7 @@
       align-items: flex-start;
       gap: 16px;
       flex-wrap: wrap;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
     .brand h1 {
       margin: 0 0 8px;
@@ -49,7 +49,7 @@
     .brand p {
       margin: 0;
       color: var(--muted);
-      max-width: 680px;
+      max-width: 720px;
       font-size: 15px;
     }
     .header-actions {
@@ -83,12 +83,86 @@
     .btn-primary:hover {
       background: #4f46e5;
     }
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 0 0 14px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .section-header h2 {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 700;
+    }
+    .section-header p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .blueprints-section {
+      margin-bottom: 28px;
+    }
+    .blueprints-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 14px;
+    }
+    .bp-card {
+      background: linear-gradient(145deg, rgba(24, 33, 53, 0.92), rgba(18, 24, 38, 0.92));
+      border: 1px solid rgba(168, 85, 247, 0.28);
+      border-radius: var(--radius);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .bp-title {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: #fff;
+    }
+    .bp-meta {
+      font-size: 12px;
+      color: #c4b5fd;
+    }
+    .bp-steps {
+      margin: 0;
+      font-size: 12.5px;
+      color: #cbd5e1;
+      flex: 1;
+    }
+    .bp-chain {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      padding-top: 6px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .bp-tool {
+      font-size: 11.5px;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--purple-soft);
+      color: #e9d5ff;
+      border: 1px solid rgba(168, 85, 247, 0.3);
+      cursor: pointer;
+    }
+    .bp-tool:hover {
+      background: rgba(168, 85, 247, 0.28);
+    }
+    .bp-arrow {
+      font-size: 11px;
+      color: var(--muted);
+    }
     .controls {
       background: rgba(18, 24, 38, 0.85);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 18px;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
       display: flex;
       flex-direction: column;
       gap: 14px;
@@ -280,9 +354,17 @@
       </div>
     </header>
 
+    <section class="blueprints-section" id="blueprints-section">
+      <div class="section-header">
+        <h2 id="bp-heading">🧩 真实组合拳方案（Workflow Blueprints）</h2>
+        <p id="bp-sub">点击方案中的工具名称，可直接快速定位下方对应项目</p>
+      </div>
+      <div class="blueprints-grid" id="blueprints-grid"></div>
+    </section>
+
     <section class="controls">
       <div class="search-row">
-        <input id="search-input" class="search-input" type="search" placeholder="搜索项目名称、功能、硬件要求（例如：剪映、无卡、字幕、Remotion）..." />
+        <input id="search-input" class="search-input" type="search" placeholder="搜索项目名称、功能、硬件要求（例如：剪映、无卡、配音、Remotion）..." />
         <button class="btn" id="reset-btn">重置筛选</button>
       </div>
       <div class="filter-group" id="category-filters"></div>
@@ -301,12 +383,13 @@
 
   <script src="./projects-data.js"></script>
   <script>
-    const DATA = window.AI_VIDEO_HUB_DATA || { meta: {}, categories: [], projects: [] };
+    const DATA = window.AI_VIDEO_HUB_DATA || { meta: {}, categories: [], blueprints: [], projects: [] };
 
     const TAG_LABELS = {
       "no-gpu": { zh: "💻 无显卡可用", en: "💻 No GPU" },
       "zh-friendly": { zh: "🇨🇳 中文友好", en: "🇨🇳 Chinese Friendly" },
       "one-click": { zh: "⚡ 一键成片", en: "⚡ One-Click" },
+      "voice-clone": { zh: "🔊 声音克隆 / TTS", en: "🔊 Voice / TTS" },
       "agent-mcp": { zh: "🤖 Agent / MCP", en: "🤖 Agent / MCP" },
       "jianying": { zh: "✂️ 支持剪映", en: "✂️ CapCut/Jianying" },
       "comfyui": { zh: "🧩 ComfyUI", en: "🧩 ComfyUI" },
@@ -321,8 +404,11 @@
     };
 
     const el = {
-      title: document.getElementById("page-title"),
       subtitle: document.getElementById("page-subtitle"),
+      bpHeading: document.getElementById("bp-heading"),
+      bpSub: document.getElementById("bp-sub"),
+      bpGrid: document.getElementById("blueprints-grid"),
+      bpSection: document.getElementById("blueprints-section"),
       search: document.getElementById("search-input"),
       reset: document.getElementById("reset-btn"),
       catFilters: document.getElementById("category-filters"),
@@ -340,17 +426,47 @@
       setTimeout(() => el.toast.classList.remove("show"), 1800);
     }
 
+    function renderBlueprints() {
+      const isZh = state.lang === "zh";
+      const blueprints = DATA.blueprints || [];
+      if (!blueprints.length) {
+        el.bpSection.style.display = "none";
+        return;
+      }
+      el.bpSection.style.display = "block";
+      el.bpHeading.textContent = isZh ? "🧩 真实组合拳方案（Workflow Blueprints）" : "🧩 Workflow Blueprints (End-to-End Stacks)";
+      el.bpSub.textContent = isZh ? "点击方案中的工具标签，快速在下方定位该项目" : "Click any tool badge to jump straight to it below";
+
+      const pMap = Object.fromEntries(DATA.projects.map(p => [p.id, p]));
+      el.bpGrid.innerHTML = blueprints.map(bp => {
+        const chainHtml = bp.project_ids.map((pid, idx) => {
+          const proj = pMap[pid];
+          const name = proj ? proj.name : pid;
+          const arrow = idx < bp.project_ids.length - 1 ? `<span class="bp-arrow">→</span>` : "";
+          return `<button class="bp-tool" data-search="${name}">${name}</button>${arrow}`;
+        }).join("");
+
+        return `
+          <div class="bp-card">
+            <div class="bp-title">${bp.icon} ${isZh ? bp.title_zh : bp.title_en}</div>
+            <div class="bp-meta">${isZh ? bp.hardware_zh : bp.hardware_en} · ${isZh ? bp.cost_zh : bp.cost_en}</div>
+            <p class="bp-steps">${isZh ? bp.steps_zh : bp.steps_en}</p>
+            <div class="bp-chain">${chainHtml}</div>
+          </div>
+        `;
+      }).join("");
+    }
+
     function renderFilters() {
       const isZh = state.lang === "zh";
       el.subtitle.textContent = isZh
         ? "场景化、开箱即用的开源 AI 视频工具箱 — 按创作场景、硬件门槛与中文支持度一键筛选。"
         : "Ready-to-run open-source AI video toolkit — filter by workflow, hardware requirement, and output type.";
       el.search.placeholder = isZh
-        ? "搜索项目名称、功能、硬件要求（例如：剪映、无卡、字幕、Remotion）..."
-        : "Search projects, features, hardware (e.g. CapCut, no GPU, subtitles, Remotion)...";
+        ? "搜索项目名称、功能、硬件要求（例如：剪映、无卡、配音、Remotion）..."
+        : "Search projects, features, hardware (e.g. CapCut, no GPU, TTS, Remotion)...";
       el.reset.textContent = isZh ? "重置筛选" : "Reset";
 
-      // 分类按钮
       const catHtml = [
         `<span class="filter-label">${isZh ? "场景：" : "Scene:"}</span>`,
         `<button class="chip ${state.category === "all" ? "active" : ""}" data-cat="all">${isZh ? "全部" : "All"}</button>`
@@ -362,7 +478,6 @@
       }
       el.catFilters.innerHTML = catHtml.join("");
 
-      // 标签按钮
       const tagHtml = [
         `<span class="filter-label">${isZh ? "特性：" : "Filter:"}</span>`,
         `<button class="chip ${state.tag === "all" ? "active" : ""}" data-tag="all">${isZh ? "不限" : "Any"}</button>`
@@ -448,6 +563,18 @@
       }).join("");
     }
 
+    el.bpGrid.addEventListener("click", e => {
+      const btn = e.target.closest("[data-search]");
+      if (!btn) return;
+      state.category = "all";
+      state.tag = "all";
+      state.query = btn.dataset.search;
+      el.search.value = state.query;
+      renderFilters();
+      renderCards();
+      el.search.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+
     el.catFilters.addEventListener("click", e => {
       const btn = e.target.closest("[data-cat]");
       if (!btn) return;
@@ -480,6 +607,7 @@
 
     el.langToggle.addEventListener("click", () => {
       state.lang = state.lang === "zh" ? "en" : "zh";
+      renderBlueprints();
       renderFilters();
       renderCards();
     });
@@ -496,6 +624,7 @@
       }
     });
 
+    renderBlueprints();
     renderFilters();
     renderCards();
   </script>

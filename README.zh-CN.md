@@ -1,10 +1,10 @@
 # 🎬 AI Video Hub — 场景化、开箱即用的开源 AI 视频工具箱
 
-> 告别只列链接、跑不起来的 Awesome List。按真实创作场景分类，提供 **硬件门槛 / 中文支持 / 输出形态对比矩阵**、**一键启动食谱 (`recipes/`)** 与 **交互式筛选网页**。
+> 告别只列链接、跑不起来的 Awesome List。按真实创作场景分类，提供 **硬件门槛 / 中文支持 / 输出形态对比矩阵**、**真实组合拳方案（Workflow Blueprints）**、**一键启动食谱 (`recipes/`)** 与 **交互式筛选网页**。
 
 [English](./README.md) | **简体中文** | [🌐 在线筛选导航页](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 推荐项目 / 贡献指南](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-22-blue?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-10-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-27-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-11-orange?style=flat-square)
 
 ---
 
@@ -14,20 +14,56 @@
 | :--- | :--- | :--- |
 | 我没有独立显卡，想输入文案一键生成短视频 | **MoneyPrinterTurbo** / **NarratoAI** | 无卡可用（API / CPU） |
 | 我想给海外视频做高质量双语字幕和配音 | **VideoLingo** / **pyVideoTrans** | CPU 或 8GB 显存 |
+| 我想克隆自己的声音或生成超自然中文配音 | **CosyVoice** / **Fish Speech** / **Kokoro-82M** | CPU 或 6GB~8GB 显存 |
 | 我想让 Cursor / Claude Code 直接帮我剪片、出剪映草稿 | **cutcli-cookbook** / **mcp-video** | 无卡可用 |
 | 我想用代码做高颜值产品宣传片 / 数据动效 | **Remotion** | 无卡可用 |
 | 我有 8GB~24GB 显卡，想本地免费生成视频片段 | **Wan2.1** / **LTX-Video** / **HunyuanVideo** | 8GB~24GB+ 显存 |
 
 ## 📚 目录导航
 
+- [🧩 真实组合拳方案 / Workflow Blueprints (4)](#workflow-blueprints)
 - [🎬 文案 / 图文一键成片 (4)](#short-video-automation)
 - [🎙️ 口播精剪 / 字幕 / 视频翻译 (4)](#subtitles-dubbing-clipping)
 - [🤖 AI Agent / MCP / 剪映自动化 (4)](#agent-mcp-jianying)
 - [💻 代码动效 & 开源剪辑器 (3)](#programmatic-and-editors)
 - [🗣️ 数字人 & 嘴型同步 (2)](#digital-human-lipsync)
+- [🔊 AI 配音与声音克隆 (5)](#audio-tts-voice)
 - [🧠 开源底层视频生成模型 (5)](#foundation-models)
 - [🚀 一键启动食谱 (`recipes/`)](#-一键启动食谱-recipes)
 - [🛠️ 如何参与贡献](#️-如何参与贡献)
+
+<a id="workflow-blueprints"></a>
+## 🧩 真实组合拳方案（Workflow Blueprints）
+
+> 单个工具往往只能解决一个环节。下面整理了 4 套经过验证的**端到端开源组合拳**，帮你直接把多个项目串成完整生产线：
+
+### 🎙️ 零成本口播精剪 + 动效卡片流
+
+- **适用场景**：知识科普、财经解读、小红书/抖音口播博主
+- **硬件与成本**：无独立显卡可用（CPU / Apple Silicon） ｜ 完全免费（全开源本地运行）
+- **工具链路**：[**FunClip**](https://github.com/modelscope/FunClip) → [**Remotion**](https://github.com/remotion-dev/remotion) → [**cutcli-cookbook**](https://github.com/xuliang2024/cutcli-cookbook)
+- **落地步骤**：1) 用 FunClip 自动识别口播字幕并切掉废话气口；2) 用 Remotion 生成数据卡片、金句弹字等透明动效层；3) 用 cutcli-cookbook 组装成可二次微调的剪映草稿直接导出。
+
+### 🌍 无显卡海外视频翻译与克隆配音流
+
+- **适用场景**：海外科技/课程搬运、双语播客、跨境多语种分发
+- **硬件与成本**：无卡可跑（CPU 或 8GB 显存加速） ｜ 开源免费 + 少量 LLM 翻译 API 费用
+- **工具链路**：[**VideoLingo**](https://github.com/Huanshere/VideoLingo) → [**Fish Speech**](https://github.com/fishaudio/fish-speech) → [**pyVideoTrans**](https://github.com/jianchang512/pyvideotrans)
+- **落地步骤**：1) 精品长视频用 VideoLingo 做词级对齐与 Netflix 级语义断句翻译；2) 搭配 Fish Speech 克隆原声或自定义主播音色；3) 批量高频短视频直接用 pyVideoTrans 批处理压制双语字幕。
+
+### ⚡ 无显卡文案一键起号流
+
+- **适用场景**：无显卡新手、图文转短视频、影视解说矩阵号
+- **硬件与成本**：无独立显卡（Docker / 纯 API） ｜ 极低成本（免费素材 + 免费 TTS + 低价 LLM）
+- **工具链路**：[**MoneyPrinterTurbo**](https://github.com/harry0703/MoneyPrinterTurbo) → [**NarratoAI**](https://github.com/linyqh/NarratoAI) → [**Kokoro-82M**](https://github.com/hexgrad/kokoro)
+- **落地步骤**：1) 通用图文/语录赛道用 MoneyPrinterTurbo 输入主题一键成片；2) 影视解说赛道用 NarratoAI 自动看片写稿剪辑；3) 若想在无卡环境下离线生成高质英文配音，可无缝接入轻量模型 Kokoro-82M。
+
+### 🎞️ 消费级显卡本地 AI 漫剧 / 故事片流
+
+- **适用场景**：AI 短剧/漫剧创作者、有 12GB~24GB 显卡的本地党
+- **硬件与成本**：推荐 12GB~24GB+ 显存 ｜ 本地完全免费（零云端算力费）
+- **工具链路**：[**ComfyUI-VideoHelperSuite**](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) → [**Wan2.1**](https://github.com/Wan-Video/Wan2.1) → [**CosyVoice**](https://github.com/QwenAudio/CosyVoice) → [**LivePortrait**](https://github.com/KwaiVGI/LivePortrait)
+- **落地步骤**：1) 在 ComfyUI 中搭配 VideoHelperSuite 与 Wan2.1 / LTX-Video 批量生成分镜视频；2) 用 CosyVoice 为不同角色生成带情绪控制的中文台词；3) 用 LivePortrait / MuseTalk 对齐角色嘴型与微表情，最后合轨出片。
 
 <a id="short-video-automation"></a>
 ## 🎬 文案 / 图文一键成片
@@ -86,6 +122,19 @@ _让静态人像开口说话或精准对齐口播音频嘴型，适合虚拟主�
 | [**LivePortrait**](https://github.com/KwaiVGI/LivePortrait) ⭐19.7k | 快手开源的高效人像动画框架，支持用驱动视频精准控制静态照片的表情、眼神与头部动作，推理速度快且可控性强。 | 推荐 8GB+ 显存（支持 Apple Silicon） | ⭐⭐⭐ 极佳 | MP4 成片 | — |
 | [**MuseTalk**](https://github.com/TMElyralab/MuseTalk) ⭐7.2k | 腾讯音乐开源的实时高质量嘴型同步框架，支持中英日等多语种音频驱动数字人说话，适合实时播报与多语种口播。 | 推荐 8GB~12GB+ 显存 | ⭐⭐⭐ 极佳 | MP4 成片 | — |
 
+<a id="audio-tts-voice"></a>
+## 🔊 AI 配音与声音克隆
+
+_视频的半条命是声音。精选开源高自然度语音合成（TTS）与少样本/零样本声音克隆工具。_
+
+| 项目 | 一句话简介 | 硬件门槛 | 中文支持 | 输出形态 | 启动食谱 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| [**Fish Speech**](https://github.com/fishaudio/fish-speech) ⭐34.1k | 目前口碑顶级的开源多语种 TTS 与零样本声音克隆框架，中英日等语种自然度极高，适合高质量口播与解说配音。 | 推荐 8GB+ 显存（支持 Apple Silicon / CPU） | ⭐⭐⭐ 极佳 | WAV / MP3 配音 | — |
+| [**CosyVoice**](https://github.com/QwenAudio/CosyVoice) ⭐24.7k | 阿里通义实验室开源的多语种语音生成大模型，支持零样本声音克隆、跨语种合成以及自然语言指令控制情绪与方言。 | 推荐 8GB+ 显存 | ⭐⭐⭐ 极佳 | WAV 配音音频 | — |
+| [**F5-TTS**](https://github.com/SWivid/F5-TTS) ⭐15.7k | 基于流匹配与 DiT 架构的非自回归语音合成模型，零样本声音克隆速度快、吞字少，非常适合中英文解说配音。 | 推荐 6GB~8GB+ 显存（CPU 可跑） | ⭐⭐⭐ 极佳 | WAV 配音音频 | — |
+| [**GPT-SoVITS**](https://github.com/RVC-Boss/GPT-SoVITS) | 开源社区生态最成熟的少样本声音克隆与语音转换 WebUI，仅需 5 秒参考或 1 分钟微调即可克隆逼真个人/角色音色。 | 推荐 6GB~8GB+ 显存（推理支持 CPU） | ⭐⭐⭐ 极佳 | WAV 配音音频 / 定制音色模型 | — |
+| [**Kokoro-82M**](https://github.com/hexgrad/kokoro) ⭐10.7k | 仅 8200 万参数的超轻量开源 TTS 模型，无独立显卡仅靠普通 CPU 也能极速离线生成接近商业级的自然语音。 | 无卡可用（CPU 极速推理） | ⭐⭐ 良好 | WAV 配音音频 | — |
+
 <a id="foundation-models"></a>
 ## 🧠 开源底层视频生成模型
 
@@ -96,7 +145,7 @@ _可本地部署或微调的文生视频 / 图生视频基础大模型，适合�
 | [**Wan2.1**](https://github.com/Wan-Video/Wan2.1) ⭐17.6k | 阿里云通义万相开源视频大模型套件，涵盖 1.3B（消费级显卡可跑）到 14B 旗舰版，原生支持中英文画面文字生成。 | 1.3B 需 8GB+ / 14B 需 24GB+ 显存 | ⭐⭐⭐ 极佳 | MP4 视频片段 | — |
 | [**HunyuanVideo**](https://github.com/Tencent-Hunyuan/HunyuanVideo) ⭐12.9k | 腾讯开源的大规模文生视频基础模型，画面质感与运动一致性表现突出，社区生态及 ComfyUI 支持非常完善。 | 推荐 24GB+ 显存（量化版可降至 12GB~16GB） | ⭐⭐⭐ 极佳 | MP4 视频片段 | — |
 | [**LTX-Video**](https://github.com/Lightricks/LTX-Video) ⭐11.7k | Lightricks 开源的高速 DiT 视频生成模型，主打极速推理与低延迟实时预览，适合交互式迭代分镜。 | 12GB+ 显存即可流畅运行 | ⭐ 基础 | MP4 视频片段 | — |
-| [**CogVideoX**](https://github.com/THUDM/CogVideoX) | 智谱清言团队开源的文生视频与图生视频大模型，提供完整微调与推理代码，适合消费级/专业级显卡本地部署。 | 12GB~24GB+ 显存 | ⭐⭐⭐ 极佳 | MP4 视频片段 | — |
+| [**CogVideoX**](https://github.com/zai-org/CogVideo) ⭐13.3k | 智谱清言团队开源的文生视频与图生视频大模型，提供完整微调与推理代码，适合消费级/专业级显卡本地部署。 | 12GB~24GB+ 显存 | ⭐⭐⭐ 极佳 | MP4 视频片段 | — |
 | [**Open-Sora**](https://github.com/hpcaitech/Open-Sora) ⭐30.0k | HPC-AI Tech 开源的全流程视频生成模型与训练框架，包含数据预处理、训练脚本与预训练权重，适合研究与定制训练。 | 推荐 24GB+ 显存 | ⭐⭐ 良好 | MP4 视频片段 | — |
 
 ---
@@ -113,7 +162,7 @@ _可本地部署或微调的文生视频 / 图生视频基础大模型，适合�
 
 本仓库由 `data/projects.json` 单一数据源驱动：
 
-1. Fork 本仓库并在 `data/projects.json` 中添加你推荐的开源 AI 视频项目。
+1. Fork 本仓库并在 `data/projects.json` 中添加你推荐的开源 AI 视频项目或组合拳方案。
 2. 运行 `python3 scripts/build_readme.py` 自动同步中英文 README 与前端导航页数据。
 3. 提交 Pull Request！详见 [CONTRIBUTING.md](./CONTRIBUTING.md)。
 

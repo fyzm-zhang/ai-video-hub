@@ -2,9 +2,88 @@
 window.AI_VIDEO_HUB_DATA = {
   "meta": {
     "name": "ai-video-hub",
-    "version": "0.1.0",
-    "updated_at": "2026-12-10"
+    "version": "0.2.0",
+    "updated_at": "2026-12-11"
   },
+  "blueprints": [
+    {
+      "id": "zero-cost-talking-head",
+      "icon": "🎙️",
+      "title_zh": "零成本口播精剪 + 动效卡片流",
+      "title_en": "Zero-Cost Talking-Head & Motion Cards",
+      "audience_zh": "知识科普、财经解读、小红书/抖音口播博主",
+      "audience_en": "Educators, commentary creators, and vertical talking-head channels",
+      "hardware_zh": "无独立显卡可用（CPU / Apple Silicon）",
+      "hardware_en": "No GPU required (CPU / Apple Silicon)",
+      "cost_zh": "完全免费（全开源本地运行）",
+      "cost_en": "100% Free (local open-source)",
+      "project_ids": [
+        "funclip",
+        "remotion",
+        "cutcli-cookbook"
+      ],
+      "steps_zh": "1) 用 FunClip 自动识别口播字幕并切掉废话气口；2) 用 Remotion 生成数据卡片、金句弹字等透明动效层；3) 用 cutcli-cookbook 组装成可二次微调的剪映草稿直接导出。",
+      "steps_en": "1) Transcribe and trim silences with FunClip; 2) Render crisp data cards and kinetic captions via Remotion; 3) Assemble everything into an editable CapCut/Jianying draft using cutcli-cookbook."
+    },
+    {
+      "id": "overseas-video-dubbing",
+      "icon": "🌍",
+      "title_zh": "无显卡海外视频翻译与克隆配音流",
+      "title_en": "No-GPU Video Translation & Voice Dubbing",
+      "audience_zh": "海外科技/课程搬运、双语播客、跨境多语种分发",
+      "audience_en": "Bilingual course translators, podcast repurposing, and global creators",
+      "hardware_zh": "无卡可跑（CPU 或 8GB 显存加速）",
+      "hardware_en": "CPU friendly (8GB VRAM for speedup)",
+      "cost_zh": "开源免费 + 少量 LLM 翻译 API 费用",
+      "cost_en": "Free tools + low-cost LLM API",
+      "project_ids": [
+        "videolingo",
+        "fish-speech",
+        "pyvideotrans"
+      ],
+      "steps_zh": "1) 精品长视频用 VideoLingo 做词级对齐与 Netflix 级语义断句翻译；2) 搭配 Fish Speech 克隆原声或自定义主播音色；3) 批量高频短视频直接用 pyVideoTrans 批处理压制双语字幕。",
+      "steps_en": "1) Run word-level alignment and semantic translation in VideoLingo; 2) Clone natural voiceovers with Fish Speech; 3) Use pyVideoTrans for high-volume batch subtitling and dubbing."
+    },
+    {
+      "id": "no-gpu-short-factory",
+      "icon": "⚡",
+      "title_zh": "无显卡文案一键起号流",
+      "title_en": "No-GPU Script-to-Short Factory",
+      "audience_zh": "无显卡新手、图文转短视频、影视解说矩阵号",
+      "audience_en": "Beginners without GPUs, faceless channels, and movie-recap workflows",
+      "hardware_zh": "无独立显卡（Docker / 纯 API）",
+      "hardware_en": "No GPU required (Docker / API)",
+      "cost_zh": "极低成本（免费素材 + 免费 TTS + 低价 LLM）",
+      "cost_en": "Ultra-low cost (free stock + free TTS + LLM API)",
+      "project_ids": [
+        "money-printer-turbo",
+        "narratoai",
+        "kokoro"
+      ],
+      "steps_zh": "1) 通用图文/语录赛道用 MoneyPrinterTurbo 输入主题一键成片；2) 影视解说赛道用 NarratoAI 自动看片写稿剪辑；3) 若想在无卡环境下离线生成高质英文配音，可无缝接入轻量模型 Kokoro-82M。",
+      "steps_en": "1) Spin up faceless shorts from a topic using MoneyPrinterTurbo; 2) Automate movie recaps via NarratoAI; 3) Plug in lightweight Kokoro-82M for fast offline CPU voiceovers."
+    },
+    {
+      "id": "local-gpu-ai-drama",
+      "icon": "🎞️",
+      "title_zh": "消费级显卡本地 AI 漫剧 / 故事片流",
+      "title_en": "Local GPU AI Micro-Drama Pipeline",
+      "audience_zh": "AI 短剧/漫剧创作者、有 12GB~24GB 显卡的本地党",
+      "audience_en": "AI micro-drama creators and self-hosters with 12GB–24GB+ GPUs",
+      "hardware_zh": "推荐 12GB~24GB+ 显存",
+      "hardware_en": "12GB–24GB+ VRAM recommended",
+      "cost_zh": "本地完全免费（零云端算力费）",
+      "cost_en": "Free local inference (zero cloud credits)",
+      "project_ids": [
+        "comfyui-videohelpersuite",
+        "wan2-1",
+        "cosyvoice",
+        "liveportrait"
+      ],
+      "steps_zh": "1) 在 ComfyUI 中搭配 VideoHelperSuite 与 Wan2.1 / LTX-Video 批量生成分镜视频；2) 用 CosyVoice 为不同角色生成带情绪控制的中文台词；3) 用 LivePortrait / MuseTalk 对齐角色嘴型与微表情，最后合轨出片。",
+      "steps_en": "1) Generate scene clips in ComfyUI with VideoHelperSuite + Wan2.1/LTX-Video; 2) Synthesize emotional character dialogue via CosyVoice; 3) Drive facial expressions and lip-sync with LivePortrait/MuseTalk."
+    }
+  ],
   "categories": [
     {
       "id": "short-video-automation",
@@ -45,6 +124,14 @@ window.AI_VIDEO_HUB_DATA = {
       "name_en": "Digital Humans & Lip-Sync",
       "desc_zh": "让静态人像开口说话或精准对齐口播音频嘴型，适合虚拟主播与多语种口播。",
       "desc_en": "Portrait animation and real-time audio-driven lip-synchronization for talking-head avatars."
+    },
+    {
+      "id": "audio-tts-voice",
+      "icon": "🔊",
+      "name_zh": "AI 配音与声音克隆",
+      "name_en": "AI Voice, TTS & Cloning",
+      "desc_zh": "视频的半条命是声音。精选开源高自然度语音合成（TTS）与少样本/零样本声音克隆工具。",
+      "desc_en": "Great audio makes great video. Open-source neural TTS, emotional speech synthesis, and voice cloning models."
     },
     {
       "id": "foundation-models",
@@ -565,8 +652,8 @@ window.AI_VIDEO_HUB_DATA = {
     {
       "id": "cogvideox",
       "name": "CogVideoX",
-      "repo": "THUDM/CogVideoX",
-      "url": "https://github.com/THUDM/CogVideoX",
+      "repo": "zai-org/CogVideo",
+      "url": "https://github.com/zai-org/CogVideo",
       "category": "foundation-models",
       "summary_zh": "智谱清言团队开源的文生视频与图生视频大模型，提供完整微调与推理代码，适合消费级/专业级显卡本地部署。",
       "summary_en": "Zhipu AI's open-source diffusion transformer models for text-to-video and image-to-video with full fine-tuning scripts.",
@@ -583,8 +670,9 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null
+      "stars": 13259,
+      "last_pushed": "2025-11-04",
+      "archived": false
     },
     {
       "id": "open-sora",
@@ -608,6 +696,134 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 29984,
       "last_pushed": "2026-04-09",
+      "archived": false
+    },
+    {
+      "id": "fish-speech",
+      "name": "Fish Speech",
+      "repo": "fishaudio/fish-speech",
+      "url": "https://github.com/fishaudio/fish-speech",
+      "category": "audio-tts-voice",
+      "summary_zh": "目前口碑顶级的开源多语种 TTS 与零样本声音克隆框架，中英日等语种自然度极高，适合高质量口播与解说配音。",
+      "summary_en": "State-of-the-art open-source multilingual TTS and zero-shot voice cloning framework with highly natural prosody.",
+      "hardware_zh": "推荐 8GB+ 显存（支持 Apple Silicon / CPU）",
+      "hardware_en": "8GB+ VRAM recommended (Apple Silicon / CPU supported)",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（本地推理）",
+      "cost_en": "Completely Free (local)",
+      "zh_support": "excellent",
+      "output_zh": "WAV / MP3 配音",
+      "output_en": "WAV / MP3 Audio",
+      "tags": [
+        "zh-friendly",
+        "voice-clone",
+        "docker"
+      ],
+      "recipe": null,
+      "stars": 34108,
+      "last_pushed": "2026-12-07",
+      "archived": false
+    },
+    {
+      "id": "cosyvoice",
+      "name": "CosyVoice",
+      "repo": "QwenAudio/CosyVoice",
+      "url": "https://github.com/QwenAudio/CosyVoice",
+      "category": "audio-tts-voice",
+      "summary_zh": "阿里通义实验室开源的多语种语音生成大模型，支持零样本声音克隆、跨语种合成以及自然语言指令控制情绪与方言。",
+      "summary_en": "Alibaba's multilingual speech generation model supporting zero-shot cloning, cross-lingual synthesis, and emotion/dialect instructions.",
+      "hardware_zh": "推荐 8GB+ 显存",
+      "hardware_en": "8GB+ VRAM recommended",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（Apache 2.0）",
+      "cost_en": "Completely Free (Apache 2.0)",
+      "zh_support": "excellent",
+      "output_zh": "WAV 配音音频",
+      "output_en": "WAV Audio",
+      "tags": [
+        "zh-friendly",
+        "voice-clone",
+        "docker"
+      ],
+      "recipe": null,
+      "stars": 24701,
+      "last_pushed": "2026-05-25",
+      "archived": false
+    },
+    {
+      "id": "f5-tts",
+      "name": "F5-TTS",
+      "repo": "SWivid/F5-TTS",
+      "url": "https://github.com/SWivid/F5-TTS",
+      "category": "audio-tts-voice",
+      "summary_zh": "基于流匹配与 DiT 架构的非自回归语音合成模型，零样本声音克隆速度快、吞字少，非常适合中英文解说配音。",
+      "summary_en": "Fast non-autoregressive flow-matching DiT text-to-speech model delivering crisp zero-shot voice cloning.",
+      "hardware_zh": "推荐 6GB~8GB+ 显存（CPU 可跑）",
+      "hardware_en": "6GB–8GB+ VRAM recommended (CPU supported)",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（MIT）",
+      "cost_en": "Completely Free (MIT)",
+      "zh_support": "excellent",
+      "output_zh": "WAV 配音音频",
+      "output_en": "WAV Audio",
+      "tags": [
+        "zh-friendly",
+        "voice-clone"
+      ],
+      "recipe": null,
+      "stars": 15747,
+      "last_pushed": "2026-12-08",
+      "archived": false
+    },
+    {
+      "id": "gpt-sovits",
+      "name": "GPT-SoVITS",
+      "repo": "RVC-Boss/GPT-SoVITS",
+      "url": "https://github.com/RVC-Boss/GPT-SoVITS",
+      "category": "audio-tts-voice",
+      "summary_zh": "开源社区生态最成熟的少样本声音克隆与语音转换 WebUI，仅需 5 秒参考或 1 分钟微调即可克隆逼真个人/角色音色。",
+      "summary_en": "Community-favorite few-shot voice cloning and TTS WebUI capable of realistic voice replication from just 1 minute of audio.",
+      "hardware_zh": "推荐 6GB~8GB+ 显存（推理支持 CPU）",
+      "hardware_en": "6GB–8GB+ VRAM recommended (CPU inference supported)",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（MIT）",
+      "cost_en": "Completely Free (MIT)",
+      "zh_support": "excellent",
+      "output_zh": "WAV 配音音频 / 定制音色模型",
+      "output_en": "WAV Audio / Custom Voice Model",
+      "tags": [
+        "zh-friendly",
+        "voice-clone",
+        "docker"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false
+    },
+    {
+      "id": "kokoro",
+      "name": "Kokoro-82M",
+      "repo": "hexgrad/kokoro",
+      "url": "https://github.com/hexgrad/kokoro",
+      "category": "audio-tts-voice",
+      "summary_zh": "仅 8200 万参数的超轻量开源 TTS 模型，无独立显卡仅靠普通 CPU 也能极速离线生成接近商业级的自然语音。",
+      "summary_en": "Ultra-lightweight 82M-parameter open-weight TTS model generating fast, studio-like speech even on plain CPUs.",
+      "hardware_zh": "无卡可用（CPU 极速推理）",
+      "hardware_en": "No GPU required (fast CPU inference)",
+      "gpu_tier": "no-gpu",
+      "cost_zh": "完全免费（Apache 2.0）",
+      "cost_en": "Completely Free (Apache 2.0)",
+      "zh_support": "good",
+      "output_zh": "WAV 配音音频",
+      "output_en": "WAV Audio",
+      "tags": [
+        "no-gpu",
+        "voice-clone"
+      ],
+      "recipe": null,
+      "stars": 10727,
+      "last_pushed": "2025-08-06",
       "archived": false
     }
   ]
