@@ -4,7 +4,7 @@
 
 **English** | [简体中文](./README.zh-CN.md) | [🌐 Interactive Web Catalog](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 Contributing](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-30-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-11-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-33-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-11-orange?style=flat-square)
 
 ---
 
@@ -23,12 +23,12 @@
 
 - [🧩 Workflow Blueprints (4)](#workflow-blueprints)
 - [🎬 Script-to-Video Automation (5)](#short-video-automation)
-- [🎙️ Subtitles, Dubbing & Clipping (4)](#subtitles-dubbing-clipping)
+- [🎙️ Subtitles, Dubbing & Clipping (5)](#subtitles-dubbing-clipping)
 - [🤖 Agent Skills, MCP & CapCut/Jianying (4)](#agent-mcp-jianying)
-- [💻 Programmatic Video & Open Editors (3)](#programmatic-and-editors)
+- [💻 Programmatic Video & Open Editors (4)](#programmatic-and-editors)
 - [🗣️ Digital Humans & Lip-Sync (3)](#digital-human-lipsync)
 - [🔊 AI Voice, TTS & Cloning (5)](#audio-tts-voice)
-- [🧠 Open-Weight Video Models (6)](#foundation-models)
+- [🧠 Open-Weight Video Models (7)](#foundation-models)
 - [🚀 Ready-to-Run Recipes (`recipes/`)](#-ready-to-run-recipes-recipes)
 - [🛠️ Contributing](#️-contributing)
 
@@ -89,6 +89,7 @@ _Precision subtitle generation, multilingual dubbing, silence removal, and smart
 | [**pyVideoTrans**](https://github.com/jianchang512/pyvideotrans) ⭐20.0k | Desktop-friendly open-source tool for batch video speech recognition, translation, voiceover dubbing, and subtitle burning. | No GPU required (CPU / GPU supported) | Dubbed MP4 / SRT | — |
 | [**FunClip**](https://github.com/modelscope/FunClip) ⭐6.7k | Alibaba FunASR-powered video clipper with accurate Chinese/English ASR, speaker diarization, and LLM highlight extraction. | CPU or 8GB VRAM | Clipped MP4 / SRT | — |
 | [**ai-video-editor**](https://github.com/ChinmayBhattt/ai-video-editor) | Local AI video-editing toolkit using faster-whisper and FFmpeg for automated silence/mistake removal and synced captions. | No GPU required (CPU / Apple Silicon) | Edited MP4 | — |
+| [**VideoCaptioner（卡卡字幕助手）**](https://github.com/WEIFENG2333/VideoCaptioner) ⭐16.8k | LLM-powered smart subtitle desktop tool automating speech recognition, semantic segmentation, correction, translation, and stylish subtitle burn-in. | No GPU required (CPU / API / GPU) | ASS / SRT Subtitles / Burned MP4 | — |
 
 <a id="agent-mcp-jianying"></a>
 ## 🤖 Agent Skills, MCP & CapCut/Jianying
@@ -112,6 +113,7 @@ _Code-driven motion graphics frameworks, open-source video editors, and ComfyUI 
 | [**Remotion**](https://github.com/remotion-dev/remotion) ⭐78.9k | The industry-standard React framework for programmatic, frame-accurate motion graphics—ideal for AI-coded product demos. | No GPU required (Node.js + Chromium) | MP4 / WebM / GIF | [🚀 Recipe](./recipes/remotion-starter/README.md) |
 | [**OpenCut**](https://github.com/OpenCut-app/OpenCut) ⭐100.3k | Free, open-source, privacy-first alternative to CapCut with multi-track timeline editing and zero watermarks. | No GPU required (Web / Desktop) | MP4 / Project File | — |
 | [**ComfyUI-VideoHelperSuite**](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) ⭐2.0k | Essential ComfyUI custom nodes for loading, batching, manipulating, and combining video frames and audio tracks. | Requires ComfyUI (12GB+ VRAM recommended) | MP4 / GIF / Image Sequence | — |
+| [**ComfyUI-WanVideoWrapper**](https://github.com/kijai/ComfyUI-WanVideoWrapper) ⭐6.9k | De-facto ComfyUI custom node wrapper for running Wan2.1/2.2 and SkyReels-V2 video models with quantization and memory optimizations. | Requires ComfyUI (12GB+ VRAM recommended) | MP4 Video Clip / ComfyUI Workflow | — |
 
 <a id="digital-human-lipsync"></a>
 ## 🗣️ Digital Humans & Lip-Sync
@@ -150,6 +152,7 @@ _Open-weight text-to-video and image-to-video foundation models for self-hosting
 | [**CogVideoX**](https://github.com/zai-org/CogVideo) ⭐13.3k | Zhipu AI's open-source diffusion transformer models for text-to-video and image-to-video with full fine-tuning scripts. | 12GB–24GB+ VRAM | MP4 Video Clip | — |
 | [**Open-Sora**](https://github.com/hpcaitech/Open-Sora) ⭐30.0k | Full-stack open-source video generation initiative providing data pipelines, training code, and model checkpoints. | 24GB+ VRAM recommended | MP4 Video Clip | — |
 | [**FramePack**](https://github.com/lllyasviel/FramePack) ⭐17.4k | Memory-efficient video diffusion framework by lllyasviel enabling 13B-class video generation on consumer GPUs with as little as 6GB VRAM. | As low as 6GB VRAM (consumer laptops) | MP4 Video Clip | — |
+| [**SkyReels-V2**](https://github.com/SkyworkAI/SkyReels-V2) ⭐7.9k | Open-source infinite-length film-generative video model built on Diffusion Forcing, supporting storyboarding and camera control. | 16GB–24GB+ VRAM recommended | MP4 Long Video Clip | — |
 
 ---
 

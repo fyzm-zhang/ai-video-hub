@@ -166,8 +166,8 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": "recipes/money-printer-turbo/README.md",
-      "stars": 148771,
-      "last_pushed": "2026-12-09",
+      "stars": 148785,
+      "last_pushed": "2026-12-11",
       "archived": false
     },
     {
@@ -191,7 +191,7 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 8258,
+      "stars": 8259,
       "last_pushed": "2025-02-10",
       "archived": false
     },
@@ -243,7 +243,7 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 12073,
+      "stars": 12077,
       "last_pushed": "2026-10-24",
       "archived": false
     },
@@ -370,7 +370,7 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": null,
-      "stars": 86961,
+      "stars": 86983,
       "last_pushed": "2026-12-09",
       "archived": false
     },
@@ -449,7 +449,7 @@ window.AI_VIDEO_HUB_DATA = {
       ],
       "recipe": null,
       "stars": 126,
-      "last_pushed": "2026-12-10",
+      "last_pushed": "2026-12-11",
       "archived": false
     },
     {
@@ -474,7 +474,7 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": "recipes/remotion-starter/README.md",
-      "stars": 78923,
+      "stars": 78941,
       "last_pushed": "2026-12-11",
       "archived": false
     },
@@ -498,7 +498,7 @@ window.AI_VIDEO_HUB_DATA = {
         "no-gpu"
       ],
       "recipe": null,
-      "stars": 100282,
+      "stars": 100291,
       "last_pushed": "2026-09-24",
       "archived": false
     },
@@ -547,7 +547,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 19728,
+      "stars": 19730,
       "last_pushed": "2026-06-01",
       "archived": false
     },
@@ -621,7 +621,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 12887,
+      "stars": 12888,
       "last_pushed": "2026-10-08",
       "archived": false
     },
@@ -645,7 +645,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 11666,
+      "stars": 11667,
       "last_pushed": "2026-11-02",
       "archived": false
     },
@@ -694,7 +694,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 29984,
+      "stars": 29985,
       "last_pushed": "2026-04-09",
       "archived": false
     },
@@ -720,7 +720,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 34112,
+      "stars": 34115,
       "last_pushed": "2026-12-07",
       "archived": false
     },
@@ -822,7 +822,7 @@ window.AI_VIDEO_HUB_DATA = {
         "voice-clone"
       ],
       "recipe": null,
-      "stars": 10734,
+      "stars": 10735,
       "last_pushed": "2025-08-06",
       "archived": false
     },
@@ -846,7 +846,7 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 17441,
+      "stars": 17442,
       "last_pushed": "2025-10-16",
       "archived": false
     },
@@ -873,7 +873,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 2620,
+      "stars": 2621,
       "last_pushed": "2025-03-12",
       "archived": false
     },
@@ -897,8 +897,83 @@ window.AI_VIDEO_HUB_DATA = {
         "zh-friendly"
       ],
       "recipe": null,
-      "stars": 4695,
+      "stars": 4697,
       "last_pushed": "2026-11-17",
+      "archived": false
+    },
+    {
+      "id": "videocaptioner",
+      "name": "VideoCaptioner（卡卡字幕助手）",
+      "repo": "WEIFENG2333/VideoCaptioner",
+      "url": "https://github.com/WEIFENG2333/VideoCaptioner",
+      "category": "subtitles-dubbing-clipping",
+      "summary_zh": "基于大语言模型的开源智能字幕助手，全自动完成语音识别、语义断句、错别字校正、多语种翻译与高颜值字幕压制。",
+      "summary_en": "LLM-powered smart subtitle desktop tool automating speech recognition, semantic segmentation, correction, translation, and stylish subtitle burn-in.",
+      "hardware_zh": "无卡可用（支持 CPU / 在线接口 / GPU）",
+      "hardware_en": "No GPU required (CPU / API / GPU)",
+      "gpu_tier": "no-gpu",
+      "cost_zh": "开源免费 + 可选 LLM API",
+      "cost_en": "Free + optional LLM API",
+      "zh_support": "excellent",
+      "output_zh": "ASS / SRT 字幕 / 压制 MP4",
+      "output_en": "ASS / SRT Subtitles / Burned MP4",
+      "tags": [
+        "no-gpu",
+        "zh-friendly",
+        "one-click"
+      ],
+      "recipe": null,
+      "stars": 16765,
+      "last_pushed": "2026-09-12",
+      "archived": false
+    },
+    {
+      "id": "comfyui-wanvideowrapper",
+      "name": "ComfyUI-WanVideoWrapper",
+      "repo": "kijai/ComfyUI-WanVideoWrapper",
+      "url": "https://github.com/kijai/ComfyUI-WanVideoWrapper",
+      "category": "programmatic-and-editors",
+      "summary_zh": "ComfyUI 社区运行 Wan2.1/2.2 与 SkyReels-V2 等视频大模型的事实标准节点封装，集成量化、TeaCache 加速与显存优化。",
+      "summary_en": "De-facto ComfyUI custom node wrapper for running Wan2.1/2.2 and SkyReels-V2 video models with quantization and memory optimizations.",
+      "hardware_zh": "需配合 ComfyUI（推荐 12GB+ 显存）",
+      "hardware_en": "Requires ComfyUI (12GB+ VRAM recommended)",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费",
+      "cost_en": "Completely Free",
+      "zh_support": "good",
+      "output_zh": "MP4 视频片段 / ComfyUI 工作流",
+      "output_en": "MP4 Video Clip / ComfyUI Workflow",
+      "tags": [
+        "comfyui"
+      ],
+      "recipe": null,
+      "stars": 6856,
+      "last_pushed": "2026-11-13",
+      "archived": false
+    },
+    {
+      "id": "skyreels-v2",
+      "name": "SkyReels-V2",
+      "repo": "SkyworkAI/SkyReels-V2",
+      "url": "https://github.com/SkyworkAI/SkyReels-V2",
+      "category": "foundation-models",
+      "summary_zh": "昆仑万维开源的无限时长电影级视频生成模型，采用 Diffusion Forcing 架构，支持故事板分镜、运镜控制与主体一致性生成。",
+      "summary_en": "Open-source infinite-length film-generative video model built on Diffusion Forcing, supporting storyboarding and camera control.",
+      "hardware_zh": "推荐 16GB~24GB+ 显存（支持量化/多卡）",
+      "hardware_en": "16GB–24GB+ VRAM recommended",
+      "gpu_tier": "high-gpu",
+      "cost_zh": "开源免费",
+      "cost_en": "Open-Weight",
+      "zh_support": "excellent",
+      "output_zh": "MP4 长视频片段",
+      "output_en": "MP4 Long Video Clip",
+      "tags": [
+        "zh-friendly",
+        "comfyui"
+      ],
+      "recipe": null,
+      "stars": 7866,
+      "last_pushed": "2026-01-29",
       "archived": false
     }
   ]
