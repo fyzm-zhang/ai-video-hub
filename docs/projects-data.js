@@ -166,7 +166,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": "recipes/money-printer-turbo/README.md",
-      "stars": 148677,
+      "stars": 148771,
       "last_pushed": "2026-12-09",
       "archived": false
     },
@@ -191,7 +191,7 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 8257,
+      "stars": 8258,
       "last_pushed": "2025-02-10",
       "archived": false
     },
@@ -217,7 +217,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 266,
+      "stars": 267,
       "last_pushed": "2026-04-10",
       "archived": false
     },
@@ -243,7 +243,7 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 12066,
+      "stars": 12073,
       "last_pushed": "2026-10-24",
       "archived": false
     },
@@ -269,7 +269,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": "recipes/videolingo-quick-start/README.md",
-      "stars": 19571,
+      "stars": 19581,
       "last_pushed": "2026-11-13",
       "archived": false
     },
@@ -295,8 +295,8 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 20024,
-      "last_pushed": "2026-12-10",
+      "stars": 20036,
+      "last_pushed": "2026-12-11",
       "archived": false
     },
     {
@@ -320,7 +320,7 @@ window.AI_VIDEO_HUB_DATA = {
         "zh-friendly"
       ],
       "recipe": null,
-      "stars": 6687,
+      "stars": 6692,
       "last_pushed": "2026-12-08",
       "archived": false
     },
@@ -370,7 +370,7 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": null,
-      "stars": 86810,
+      "stars": 86961,
       "last_pushed": "2026-12-09",
       "archived": false
     },
@@ -474,8 +474,8 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": "recipes/remotion-starter/README.md",
-      "stars": 78786,
-      "last_pushed": "2026-12-10",
+      "stars": 78923,
+      "last_pushed": "2026-12-11",
       "archived": false
     },
     {
@@ -498,7 +498,7 @@ window.AI_VIDEO_HUB_DATA = {
         "no-gpu"
       ],
       "recipe": null,
-      "stars": 100237,
+      "stars": 100282,
       "last_pushed": "2026-09-24",
       "archived": false
     },
@@ -522,7 +522,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 1960,
+      "stars": 1959,
       "last_pushed": "2026-11-24",
       "archived": false
     },
@@ -547,7 +547,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 19720,
+      "stars": 19728,
       "last_pushed": "2026-06-01",
       "archived": false
     },
@@ -571,7 +571,7 @@ window.AI_VIDEO_HUB_DATA = {
         "zh-friendly"
       ],
       "recipe": null,
-      "stars": 7190,
+      "stars": 7199,
       "last_pushed": "2026-11-30",
       "archived": false
     },
@@ -596,7 +596,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 17608,
+      "stars": 17618,
       "last_pushed": "2026-03-05",
       "archived": false
     },
@@ -621,7 +621,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 12886,
+      "stars": 12887,
       "last_pushed": "2026-10-08",
       "archived": false
     },
@@ -645,7 +645,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 11657,
+      "stars": 11666,
       "last_pushed": "2026-11-02",
       "archived": false
     },
@@ -670,7 +670,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 13259,
+      "stars": 13257,
       "last_pushed": "2025-11-04",
       "archived": false
     },
@@ -720,7 +720,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 34108,
+      "stars": 34112,
       "last_pushed": "2026-12-07",
       "archived": false
     },
@@ -746,8 +746,8 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 24701,
-      "last_pushed": "2026-05-25",
+      "stars": 24709,
+      "last_pushed": "2026-12-11",
       "archived": false
     },
     {
@@ -771,7 +771,7 @@ window.AI_VIDEO_HUB_DATA = {
         "voice-clone"
       ],
       "recipe": null,
-      "stars": 15747,
+      "stars": 15746,
       "last_pushed": "2026-12-08",
       "archived": false
     },
@@ -797,8 +797,8 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 178,
+      "last_pushed": "2026-11-11",
       "archived": false
     },
     {
@@ -822,8 +822,83 @@ window.AI_VIDEO_HUB_DATA = {
         "voice-clone"
       ],
       "recipe": null,
-      "stars": 10727,
+      "stars": 10734,
       "last_pushed": "2025-08-06",
+      "archived": false
+    },
+    {
+      "id": "framepack",
+      "name": "FramePack",
+      "repo": "lllyasviel/FramePack",
+      "url": "https://github.com/lllyasviel/FramePack",
+      "category": "foundation-models",
+      "summary_zh": "ControlNet/Fooocus 作者开源的低显存视频生成框架，通过上下文压缩与逐帧预测技术，仅需 6GB 显存即可本地运行 13B 级视频大模型。",
+      "summary_en": "Memory-efficient video diffusion framework by lllyasviel enabling 13B-class video generation on consumer GPUs with as little as 6GB VRAM.",
+      "hardware_zh": "最低 6GB 显存（消费级笔记本可跑）",
+      "hardware_en": "As low as 6GB VRAM (consumer laptops)",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（本地推理）",
+      "cost_en": "Completely Free (local)",
+      "zh_support": "good",
+      "output_zh": "MP4 长视频片段",
+      "output_en": "MP4 Video Clip",
+      "tags": [
+        "one-click"
+      ],
+      "recipe": null,
+      "stars": 17441,
+      "last_pushed": "2025-10-16",
+      "archived": false
+    },
+    {
+      "id": "story-flicks",
+      "name": "StoryFlicks",
+      "repo": "alecm20/story-flicks",
+      "url": "https://github.com/alecm20/story-flicks",
+      "category": "short-video-automation",
+      "summary_zh": "一键 AI 故事短视频生成器，集成 DeepSeek/OpenAI/Ollama 文案、分镜生图、多语种 TTS 配音与字幕，支持 Docker 快速部署。",
+      "summary_en": "One-click AI story video generator chaining LLMs (DeepSeek/OpenAI/Ollama), image generation, multilingual TTS, and captions via Docker.",
+      "hardware_zh": "无卡可用（纯 API / Docker）",
+      "hardware_en": "No GPU required (API / Docker)",
+      "gpu_tier": "no-gpu",
+      "cost_zh": "开源免费 + LLM / 绘图 API",
+      "cost_en": "Free + LLM / Image APIs",
+      "zh_support": "excellent",
+      "output_zh": "MP4 故事成片",
+      "output_en": "MP4 Story Video",
+      "tags": [
+        "no-gpu",
+        "zh-friendly",
+        "one-click",
+        "docker"
+      ],
+      "recipe": null,
+      "stars": 2620,
+      "last_pushed": "2025-03-12",
+      "archived": false
+    },
+    {
+      "id": "echomimic-v2",
+      "name": "EchoMimicV2",
+      "repo": "antgroup/echomimic_v2",
+      "url": "https://github.com/antgroup/echomimic_v2",
+      "category": "digital-human-lipsync",
+      "summary_zh": "蚂蚁集团开源的音频驱动半身数字人框架，可根据口播音频同步生成自然的表情、嘴型与手势动作。",
+      "summary_en": "Ant Group's open-source audio-driven half-body portrait animation model generating synced lip movements, facial expressions, and hand gestures.",
+      "hardware_zh": "推荐 12GB+ 显存",
+      "hardware_en": "12GB+ VRAM recommended",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（本地推理）",
+      "cost_en": "Completely Free (local)",
+      "zh_support": "excellent",
+      "output_zh": "MP4 半身数字人视频",
+      "output_en": "MP4 Talking Avatar",
+      "tags": [
+        "zh-friendly"
+      ],
+      "recipe": null,
+      "stars": 4695,
+      "last_pushed": "2026-11-17",
       "archived": false
     }
   ]

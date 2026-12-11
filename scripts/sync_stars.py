@@ -4,9 +4,12 @@
 支持环境变量 GITHUB_TOKEN 以提高 API 速率限制。
 """
 
+from __future__ import annotations
+
 import datetime
 import json
 import os
+import sys
 import urllib.error
 import urllib.request
 from pathlib import Path

@@ -4,7 +4,7 @@
 
 [English](./README.md) | **简体中文** | [🌐 在线筛选导航页](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 推荐项目 / 贡献指南](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-27-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-11-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-30-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-11-orange?style=flat-square)
 
 ---
 
@@ -22,13 +22,13 @@
 ## 📚 目录导航
 
 - [🧩 真实组合拳方案 / Workflow Blueprints (4)](#workflow-blueprints)
-- [🎬 文案 / 图文一键成片 (4)](#short-video-automation)
+- [🎬 文案 / 图文一键成片 (5)](#short-video-automation)
 - [🎙️ 口播精剪 / 字幕 / 视频翻译 (4)](#subtitles-dubbing-clipping)
 - [🤖 AI Agent / MCP / 剪映自动化 (4)](#agent-mcp-jianying)
 - [💻 代码动效 & 开源剪辑器 (3)](#programmatic-and-editors)
-- [🗣️ 数字人 & 嘴型同步 (2)](#digital-human-lipsync)
+- [🗣️ 数字人 & 嘴型同步 (3)](#digital-human-lipsync)
 - [🔊 AI 配音与声音克隆 (5)](#audio-tts-voice)
-- [🧠 开源底层视频生成模型 (5)](#foundation-models)
+- [🧠 开源底层视频生成模型 (6)](#foundation-models)
 - [🚀 一键启动食谱 (`recipes/`)](#-一键启动食谱-recipes)
 - [🛠️ 如何参与贡献](#️-如何参与贡献)
 
@@ -72,10 +72,11 @@ _输入主题、脚本或素材，全自动生成配音、字幕与成片，适�
 
 | 项目 | 一句话简介 | 硬件门槛 | 中文支持 | 输出形态 | 启动食谱 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [**MoneyPrinterTurbo**](https://github.com/harry0703/MoneyPrinterTurbo) ⭐148.7k | 输入一个关键词或主题，自动生成文案、匹配高清素材、配音与字幕，一键输出横/竖屏短视频。 | 无卡可用（纯 API / CPU） | ⭐⭐⭐ 极佳 | MP4 成片 | [🚀 食谱](./recipes/money-printer-turbo/README.md) |
+| [**MoneyPrinterTurbo**](https://github.com/harry0703/MoneyPrinterTurbo) ⭐148.8k | 输入一个关键词或主题，自动生成文案、匹配高清素材、配音与字幕，一键输出横/竖屏短视频。 | 无卡可用（纯 API / CPU） | ⭐⭐⭐ 极佳 | MP4 成片 | [🚀 食谱](./recipes/money-printer-turbo/README.md) |
 | [**ShortGPT**](https://github.com/RayVentura/ShortGPT) ⭐8.3k | 面向 TikTok / YouTube Shorts / Reels 的自动化视频生成框架，支持多语言配音与素材检索。 | 无卡可用（纯 API / CPU） | ⭐⭐ 良好 | MP4 成片 | — |
-| [**OpenReels**](https://github.com/tsensei/OpenReels) ⭐266 | 一条 Docker 或 CLI 命令将主题自动转化为可发布短视频，实时流式展示调研、脚本、配音与渲染进度。 | 无卡可用（纯 API / Docker） | ⭐ 基础 | MP4 成片 | — |
+| [**OpenReels**](https://github.com/tsensei/OpenReels) ⭐267 | 一条 Docker 或 CLI 命令将主题自动转化为可发布短视频，实时流式展示调研、脚本、配音与渲染进度。 | 无卡可用（纯 API / Docker） | ⭐ 基础 | MP4 成片 | — |
 | [**NarratoAI**](https://github.com/linyqh/NarratoAI) ⭐12.1k | 专注“影视解说”的一站式自动化工具，利用多模态大模型理解画面、撰写解说词、自动剪辑与配音。 | 无卡可用（调用多模态 API） | ⭐⭐⭐ 极佳 | MP4 成片 | — |
+| [**StoryFlicks**](https://github.com/alecm20/story-flicks) ⭐2.6k | 一键 AI 故事短视频生成器，集成 DeepSeek/OpenAI/Ollama 文案、分镜生图、多语种 TTS 配音与字幕，支持 Docker 快速部署。 | 无卡可用（纯 API / Docker） | ⭐⭐⭐ 极佳 | MP4 故事成片 | — |
 
 <a id="subtitles-dubbing-clipping"></a>
 ## 🎙️ 口播精剪 / 字幕 / 视频翻译
@@ -96,7 +97,7 @@ _让 Claude Code、Cursor 等 AI Agent 直接剪辑视频、操作时间线或�
 
 | 项目 | 一句话简介 | 硬件门槛 | 中文支持 | 输出形态 | 启动食谱 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [**OpenMontage**](https://github.com/OpenMontageInc/OpenMontage) ⭐86.8k | 开源 Agent 驱动的视频制作系统，内置数十条生产管线与海量 Agent Skills，可直接接入 Claude Code、Cursor 等。 | 无卡可用（Agent 编排 + API） | ⭐ 基础 | 成片 / 编排工程 | — |
+| [**OpenMontage**](https://github.com/OpenMontageInc/OpenMontage) ⭐87.0k | 开源 Agent 驱动的视频制作系统，内置数十条生产管线与海量 Agent Skills，可直接接入 Claude Code、Cursor 等。 | 无卡可用（Agent 编排 + API） | ⭐ 基础 | 成片 / 编排工程 | — |
 | [**mcp-video**](https://github.com/inematds/mcp-video) ⭐4 | 面向 AI Agent 的视频剪辑 MCP Server 与 CLI，封装近百个 FFmpeg、字幕、音频与画质检测工具。 | 无卡可用（本地 FFmpeg） | ⭐⭐ 良好 | MP4 成片 / 处理后素材 | — |
 | [**cutcli-cookbook**](https://github.com/xuliang2024/cutcli-cookbook) ⭐206 | 专为剪映 / CapCut 打造的 CLI 食谱与 JSON 模板库，让 Cursor、Claude Code 或 MCP 直接生成可二次编辑的剪映草稿。 | 无卡可用（需本机安装剪映/CapCut） | ⭐⭐⭐ 极佳 | 剪映 / CapCut 可编辑草稿 | — |
 | [**InsightCut**](https://github.com/SkyNotSilent/insightcut-jianying-image-video) ⭐126 | 本地优先的 AI 视频工作台，打通脚本转分镜、配音、图生视频、字幕排版并直接导出剪映草稿。 | 无卡可用（云端模型 API） | ⭐⭐⭐ 极佳 | 剪映草稿 / 成片 | — |
@@ -108,8 +109,8 @@ _用前端代码生成高精度动效视频，或开源替代剪映/CapCut、Com
 
 | 项目 | 一句话简介 | 硬件门槛 | 中文支持 | 输出形态 | 启动食谱 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [**Remotion**](https://github.com/remotion-dev/remotion) ⭐78.8k | 用 React / HTML / CSS 写代码生成帧级精准动效视频的行业标准框架，极其适合搭配 AI 写产品宣传片与数据可视化视频。 | 无卡可用（Node.js + Chrome 渲染） | ⭐⭐⭐ 极佳 | MP4 / WebM / GIF | [🚀 食谱](./recipes/remotion-starter/README.md) |
-| [**OpenCut**](https://github.com/OpenCut-app/OpenCut) ⭐100.2k | 开源免费、注重隐私的 CapCut / 剪映替代剪辑器，支持 Web 端与桌面端多轨时间线剪辑，无水印、无订阅限制。 | 无卡可用（现代浏览器即可） | ⭐⭐ 良好 | MP4 成片 / 工程文件 | — |
+| [**Remotion**](https://github.com/remotion-dev/remotion) ⭐78.9k | 用 React / HTML / CSS 写代码生成帧级精准动效视频的行业标准框架，极其适合搭配 AI 写产品宣传片与数据可视化视频。 | 无卡可用（Node.js + Chrome 渲染） | ⭐⭐⭐ 极佳 | MP4 / WebM / GIF | [🚀 食谱](./recipes/remotion-starter/README.md) |
+| [**OpenCut**](https://github.com/OpenCut-app/OpenCut) ⭐100.3k | 开源免费、注重隐私的 CapCut / 剪映替代剪辑器，支持 Web 端与桌面端多轨时间线剪辑，无水印、无订阅限制。 | 无卡可用（现代浏览器即可） | ⭐⭐ 良好 | MP4 成片 / 工程文件 | — |
 | [**ComfyUI-VideoHelperSuite**](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) ⭐2.0k | ComfyUI 视频工作流的必备节点套件，支持视频抽帧、合并、音画同步与批量编码，是本地节点流编排的基石。 | 需配合 ComfyUI（推荐 12GB+ 显存） | ⭐⭐ 良好 | MP4 / GIF / 帧序列 | — |
 
 <a id="digital-human-lipsync"></a>
@@ -121,6 +122,7 @@ _让静态人像开口说话或精准对齐口播音频嘴型，适合虚拟主�
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [**LivePortrait**](https://github.com/KwaiVGI/LivePortrait) ⭐19.7k | 快手开源的高效人像动画框架，支持用驱动视频精准控制静态照片的表情、眼神与头部动作，推理速度快且可控性强。 | 推荐 8GB+ 显存（支持 Apple Silicon） | ⭐⭐⭐ 极佳 | MP4 成片 | — |
 | [**MuseTalk**](https://github.com/TMElyralab/MuseTalk) ⭐7.2k | 腾讯音乐开源的实时高质量嘴型同步框架，支持中英日等多语种音频驱动数字人说话，适合实时播报与多语种口播。 | 推荐 8GB~12GB+ 显存 | ⭐⭐⭐ 极佳 | MP4 成片 | — |
+| [**EchoMimicV2**](https://github.com/antgroup/echomimic_v2) ⭐4.7k | 蚂蚁集团开源的音频驱动半身数字人框架，可根据口播音频同步生成自然的表情、嘴型与手势动作。 | 推荐 12GB+ 显存 | ⭐⭐⭐ 极佳 | MP4 半身数字人视频 | — |
 
 <a id="audio-tts-voice"></a>
 ## 🔊 AI 配音与声音克隆
@@ -132,7 +134,7 @@ _视频的半条命是声音。精选开源高自然度语音合成（TTS）与�
 | [**Fish Speech**](https://github.com/fishaudio/fish-speech) ⭐34.1k | 目前口碑顶级的开源多语种 TTS 与零样本声音克隆框架，中英日等语种自然度极高，适合高质量口播与解说配音。 | 推荐 8GB+ 显存（支持 Apple Silicon / CPU） | ⭐⭐⭐ 极佳 | WAV / MP3 配音 | — |
 | [**CosyVoice**](https://github.com/QwenAudio/CosyVoice) ⭐24.7k | 阿里通义实验室开源的多语种语音生成大模型，支持零样本声音克隆、跨语种合成以及自然语言指令控制情绪与方言。 | 推荐 8GB+ 显存 | ⭐⭐⭐ 极佳 | WAV 配音音频 | — |
 | [**F5-TTS**](https://github.com/SWivid/F5-TTS) ⭐15.7k | 基于流匹配与 DiT 架构的非自回归语音合成模型，零样本声音克隆速度快、吞字少，非常适合中英文解说配音。 | 推荐 6GB~8GB+ 显存（CPU 可跑） | ⭐⭐⭐ 极佳 | WAV 配音音频 | — |
-| [**GPT-SoVITS**](https://github.com/RVC-Boss/GPT-SoVITS) | 开源社区生态最成熟的少样本声音克隆与语音转换 WebUI，仅需 5 秒参考或 1 分钟微调即可克隆逼真个人/角色音色。 | 推荐 6GB~8GB+ 显存（推理支持 CPU） | ⭐⭐⭐ 极佳 | WAV 配音音频 / 定制音色模型 | — |
+| [**GPT-SoVITS**](https://github.com/RVC-Boss/GPT-SoVITS) ⭐178 | 开源社区生态最成熟的少样本声音克隆与语音转换 WebUI，仅需 5 秒参考或 1 分钟微调即可克隆逼真个人/角色音色。 | 推荐 6GB~8GB+ 显存（推理支持 CPU） | ⭐⭐⭐ 极佳 | WAV 配音音频 / 定制音色模型 | — |
 | [**Kokoro-82M**](https://github.com/hexgrad/kokoro) ⭐10.7k | 仅 8200 万参数的超轻量开源 TTS 模型，无独立显卡仅靠普通 CPU 也能极速离线生成接近商业级的自然语音。 | 无卡可用（CPU 极速推理） | ⭐⭐ 良好 | WAV 配音音频 | — |
 
 <a id="foundation-models"></a>
@@ -147,6 +149,7 @@ _可本地部署或微调的文生视频 / 图生视频基础大模型，适合�
 | [**LTX-Video**](https://github.com/Lightricks/LTX-Video) ⭐11.7k | Lightricks 开源的高速 DiT 视频生成模型，主打极速推理与低延迟实时预览，适合交互式迭代分镜。 | 12GB+ 显存即可流畅运行 | ⭐ 基础 | MP4 视频片段 | — |
 | [**CogVideoX**](https://github.com/zai-org/CogVideo) ⭐13.3k | 智谱清言团队开源的文生视频与图生视频大模型，提供完整微调与推理代码，适合消费级/专业级显卡本地部署。 | 12GB~24GB+ 显存 | ⭐⭐⭐ 极佳 | MP4 视频片段 | — |
 | [**Open-Sora**](https://github.com/hpcaitech/Open-Sora) ⭐30.0k | HPC-AI Tech 开源的全流程视频生成模型与训练框架，包含数据预处理、训练脚本与预训练权重，适合研究与定制训练。 | 推荐 24GB+ 显存 | ⭐⭐ 良好 | MP4 视频片段 | — |
+| [**FramePack**](https://github.com/lllyasviel/FramePack) ⭐17.4k | ControlNet/Fooocus 作者开源的低显存视频生成框架，通过上下文压缩与逐帧预测技术，仅需 6GB 显存即可本地运行 13B 级视频大模型。 | 最低 6GB 显存（消费级笔记本可跑） | ⭐⭐ 良好 | MP4 长视频片段 | — |
 
 ---
 

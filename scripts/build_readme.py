@@ -6,6 +6,8 @@
 3. docs/projects-data.js（供 GitHub Pages 与本地直接双击预览使用）
 """
 
+from __future__ import annotations
+
 import json
 from pathlib import Path
 
