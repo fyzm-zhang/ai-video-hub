@@ -4,7 +4,7 @@
 
 **English** | [简体中文](./README.zh-CN.md) | [🌐 Interactive Web Catalog](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 Contributing](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-33-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-11-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-36-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-12-orange?style=flat-square)
 
 ---
 
@@ -23,12 +23,12 @@
 
 - [🧩 Workflow Blueprints (4)](#workflow-blueprints)
 - [🎬 Script-to-Video Automation (5)](#short-video-automation)
-- [🎙️ Subtitles, Dubbing & Clipping (5)](#subtitles-dubbing-clipping)
+- [🎙️ Subtitles, Dubbing & Clipping (6)](#subtitles-dubbing-clipping)
 - [🤖 Agent Skills, MCP & CapCut/Jianying (4)](#agent-mcp-jianying)
 - [💻 Programmatic Video & Open Editors (4)](#programmatic-and-editors)
-- [🗣️ Digital Humans & Lip-Sync (3)](#digital-human-lipsync)
+- [🗣️ Digital Humans & Lip-Sync (4)](#digital-human-lipsync)
 - [🔊 AI Voice, TTS & Cloning (5)](#audio-tts-voice)
-- [🧠 Open-Weight Video Models (7)](#foundation-models)
+- [🧠 Open-Weight Video Models (8)](#foundation-models)
 - [🚀 Ready-to-Run Recipes (`recipes/`)](#-ready-to-run-recipes-recipes)
 - [🛠️ Contributing](#️-contributing)
 
@@ -72,7 +72,7 @@ _End-to-end pipelines turning a topic or script into voiced, captioned, publish-
 
 | Project | Summary | Hardware | Output | Recipe |
 | :--- | :--- | :--- | :--- | :--- |
-| [**MoneyPrinterTurbo**](https://github.com/harry0703/MoneyPrinterTurbo) ⭐148.8k | Generate vertical or horizontal short videos from a single topic with LLM scripts, stock footage, TTS, and subtitles. | No GPU required (API / CPU) | MP4 Video | [🚀 Recipe](./recipes/money-printer-turbo/README.md) |
+| [**MoneyPrinterTurbo**](https://github.com/harry0703/MoneyPrinterTurbo) ⭐148.9k | Generate vertical or horizontal short videos from a single topic with LLM scripts, stock footage, TTS, and subtitles. | No GPU required (API / CPU) | MP4 Video | [🚀 Recipe](./recipes/money-printer-turbo/README.md) |
 | [**ShortGPT**](https://github.com/RayVentura/ShortGPT) ⭐8.3k | Experimental AI content-automation framework for building automated TikTok, Reels, and YouTube Shorts pipelines. | No GPU required (API / CPU) | MP4 Video | — |
 | [**OpenReels**](https://github.com/tsensei/OpenReels) ⭐267 | Single Docker/CLI pipeline turning prompts into publish-ready shorts with live streaming progress in the browser. | No GPU required (API / Docker) | MP4 Video | — |
 | [**NarratoAI**](https://github.com/linyqh/NarratoAI) ⭐12.1k | All-in-one AI video commentary and movie-recap pipeline covering visual understanding, scripting, clipping, and voiceover. | No GPU required (Multimodal API) | MP4 Video | — |
@@ -86,10 +86,11 @@ _Precision subtitle generation, multilingual dubbing, silence removal, and smart
 | Project | Summary | Hardware | Output | Recipe |
 | :--- | :--- | :--- | :--- | :--- |
 | [**VideoLingo**](https://github.com/Huanshere/VideoLingo) ⭐19.6k | Netflix-level automated video subtitle translation and dubbing pipeline with word-level alignment and voice cloning. | CPU or 8GB+ VRAM recommended | Bilingual Subs / Dubbed MP4 | [🚀 Recipe](./recipes/videolingo-quick-start/README.md) |
-| [**pyVideoTrans**](https://github.com/jianchang512/pyvideotrans) ⭐20.0k | Desktop-friendly open-source tool for batch video speech recognition, translation, voiceover dubbing, and subtitle burning. | No GPU required (CPU / GPU supported) | Dubbed MP4 / SRT | — |
+| [**pyVideoTrans**](https://github.com/jianchang512/pyvideotrans) ⭐20.1k | Desktop-friendly open-source tool for batch video speech recognition, translation, voiceover dubbing, and subtitle burning. | No GPU required (CPU / GPU supported) | Dubbed MP4 / SRT | — |
 | [**FunClip**](https://github.com/modelscope/FunClip) ⭐6.7k | Alibaba FunASR-powered video clipper with accurate Chinese/English ASR, speaker diarization, and LLM highlight extraction. | CPU or 8GB VRAM | Clipped MP4 / SRT | — |
 | [**ai-video-editor**](https://github.com/ChinmayBhattt/ai-video-editor) | Local AI video-editing toolkit using faster-whisper and FFmpeg for automated silence/mistake removal and synced captions. | No GPU required (CPU / Apple Silicon) | Edited MP4 | — |
 | [**VideoCaptioner（卡卡字幕助手）**](https://github.com/WEIFENG2333/VideoCaptioner) ⭐16.8k | LLM-powered smart subtitle desktop tool automating speech recognition, semantic segmentation, correction, translation, and stylish subtitle burn-in. | No GPU required (CPU / API / GPU) | ASS / SRT Subtitles / Burned MP4 | — |
+| [**OpenCreator (原 KrillinAI)**](https://github.com/krillinai/OpenCreator) ⭐15.1k | Automated AI video translation, voice cloning, dubbing, and multi-platform localization workspace supporting 120+ languages. | No GPU required (CPU / Docker / API) | Localized MP4 / Subtitles | — |
 
 <a id="agent-mcp-jianying"></a>
 ## 🤖 Agent Skills, MCP & CapCut/Jianying
@@ -98,9 +99,9 @@ _MCP servers, agent skills, and CLI toolkits letting AI coding agents edit timel
 
 | Project | Summary | Hardware | Output | Recipe |
 | :--- | :--- | :--- | :--- | :--- |
-| [**OpenMontage**](https://github.com/OpenMontageInc/OpenMontage) ⭐87.0k | Open-source agentic video production system packed with pipelines and agent skills for Claude Code, Cursor, and Copilot. | No GPU required (Agent + API) | MP4 / Pipeline Project | — |
+| [**OpenMontage**](https://github.com/OpenMontageInc/OpenMontage) ⭐87.1k | Open-source agentic video production system packed with pipelines and agent skills for Claude Code, Cursor, and Copilot. | No GPU required (Agent + API) | MP4 / Pipeline Project | — |
 | [**mcp-video**](https://github.com/inematds/mcp-video) ⭐4 | Guardrailed MCP server, Python library, and CLI exposing ~100+ structured FFmpeg, subtitle, audio, and QA video tools. | No GPU required (local FFmpeg) | Processed MP4 / Assets | — |
-| [**cutcli-cookbook**](https://github.com/xuliang2024/cutcli-cookbook) ⭐206 | Cookbook, JSON templates, and CLI toolkit enabling AI agents to programmatically build editable CapCut / Jianying drafts. | No GPU required (requires CapCut/Jianying) | Editable CapCut / Jianying Draft | — |
+| [**cutcli-cookbook**](https://github.com/xuliang2024/cutcli-cookbook) ⭐189 | Cookbook, JSON templates, and CLI toolkit enabling AI agents to programmatically build editable CapCut / Jianying drafts. | No GPU required (requires CapCut/Jianying) | Editable CapCut / Jianying Draft | — |
 | [**InsightCut**](https://github.com/SkyNotSilent/insightcut-jianying-image-video) ⭐126 | Local-first AI video workbench covering script-to-storyboard, TTS, image-to-video, captions, and Jianying draft export. | No GPU required (Cloud APIs) | Jianying Draft / MP4 | — |
 
 <a id="programmatic-and-editors"></a>
@@ -110,7 +111,7 @@ _Code-driven motion graphics frameworks, open-source video editors, and ComfyUI 
 
 | Project | Summary | Hardware | Output | Recipe |
 | :--- | :--- | :--- | :--- | :--- |
-| [**Remotion**](https://github.com/remotion-dev/remotion) ⭐78.9k | The industry-standard React framework for programmatic, frame-accurate motion graphics—ideal for AI-coded product demos. | No GPU required (Node.js + Chromium) | MP4 / WebM / GIF | [🚀 Recipe](./recipes/remotion-starter/README.md) |
+| [**Remotion**](https://github.com/remotion-dev/remotion) ⭐79.1k | The industry-standard React framework for programmatic, frame-accurate motion graphics—ideal for AI-coded product demos. | No GPU required (Node.js + Chromium) | MP4 / WebM / GIF | [🚀 Recipe](./recipes/remotion-starter/README.md) |
 | [**OpenCut**](https://github.com/OpenCut-app/OpenCut) ⭐100.3k | Free, open-source, privacy-first alternative to CapCut with multi-track timeline editing and zero watermarks. | No GPU required (Web / Desktop) | MP4 / Project File | — |
 | [**ComfyUI-VideoHelperSuite**](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) ⭐2.0k | Essential ComfyUI custom nodes for loading, batching, manipulating, and combining video frames and audio tracks. | Requires ComfyUI (12GB+ VRAM recommended) | MP4 / GIF / Image Sequence | — |
 | [**ComfyUI-WanVideoWrapper**](https://github.com/kijai/ComfyUI-WanVideoWrapper) ⭐6.9k | De-facto ComfyUI custom node wrapper for running Wan2.1/2.2 and SkyReels-V2 video models with quantization and memory optimizations. | Requires ComfyUI (12GB+ VRAM recommended) | MP4 Video Clip / ComfyUI Workflow | — |
@@ -125,6 +126,7 @@ _Portrait animation and real-time audio-driven lip-synchronization for talking-h
 | [**LivePortrait**](https://github.com/KwaiVGI/LivePortrait) ⭐19.7k | Efficient portrait animation framework by Kwai with precise stitching, eye/lip retargeting, and fast inference. | 8GB+ VRAM recommended (Apple Silicon supported) | MP4 Video | — |
 | [**MuseTalk**](https://github.com/TMElyralab/MuseTalk) ⭐7.2k | Real-time high-quality lip-synchronization model supporting multilingual audio-driven talking heads. | 8GB–12GB+ VRAM recommended | MP4 Video | — |
 | [**EchoMimicV2**](https://github.com/antgroup/echomimic_v2) ⭐4.7k | Ant Group's open-source audio-driven half-body portrait animation model generating synced lip movements, facial expressions, and hand gestures. | 12GB+ VRAM recommended | MP4 Talking Avatar | — |
+| [**LatentSync**](https://github.com/bytedance/LatentSync) ⭐6.4k | ByteDance's end-to-end audio-conditioned latent diffusion framework for crisp, high-resolution video lip-synchronization. | 8GB–12GB+ VRAM recommended | Lip-Synced MP4 | — |
 
 <a id="audio-tts-voice"></a>
 ## 🔊 AI Voice, TTS & Cloning
@@ -136,8 +138,8 @@ _Great audio makes great video. Open-source neural TTS, emotional speech synthes
 | [**Fish Speech**](https://github.com/fishaudio/fish-speech) ⭐34.1k | State-of-the-art open-source multilingual TTS and zero-shot voice cloning framework with highly natural prosody. | 8GB+ VRAM recommended (Apple Silicon / CPU supported) | WAV / MP3 Audio | — |
 | [**CosyVoice**](https://github.com/QwenAudio/CosyVoice) ⭐24.7k | Alibaba's multilingual speech generation model supporting zero-shot cloning, cross-lingual synthesis, and emotion/dialect instructions. | 8GB+ VRAM recommended | WAV Audio | — |
 | [**F5-TTS**](https://github.com/SWivid/F5-TTS) ⭐15.7k | Fast non-autoregressive flow-matching DiT text-to-speech model delivering crisp zero-shot voice cloning. | 6GB–8GB+ VRAM recommended (CPU supported) | WAV Audio | — |
-| [**GPT-SoVITS**](https://github.com/RVC-Boss/GPT-SoVITS) ⭐178 | Community-favorite few-shot voice cloning and TTS WebUI capable of realistic voice replication from just 1 minute of audio. | 6GB–8GB+ VRAM recommended (CPU inference supported) | WAV Audio / Custom Voice Model | — |
-| [**Kokoro-82M**](https://github.com/hexgrad/kokoro) ⭐10.7k | Ultra-lightweight 82M-parameter open-weight TTS model generating fast, studio-like speech even on plain CPUs. | No GPU required (fast CPU inference) | WAV Audio | — |
+| [**GPT-SoVITS**](https://github.com/RVC-Boss/GPT-SoVITS) ⭐191 | Community-favorite few-shot voice cloning and TTS WebUI capable of realistic voice replication from just 1 minute of audio. | 6GB–8GB+ VRAM recommended (CPU inference supported) | WAV Audio / Custom Voice Model | — |
+| [**Kokoro-82M**](https://github.com/hexgrad/kokoro) ⭐10.8k | Ultra-lightweight 82M-parameter open-weight TTS model generating fast, studio-like speech even on plain CPUs. | No GPU required (fast CPU inference) | WAV Audio | — |
 
 <a id="foundation-models"></a>
 ## 🧠 Open-Weight Video Models
@@ -153,6 +155,7 @@ _Open-weight text-to-video and image-to-video foundation models for self-hosting
 | [**Open-Sora**](https://github.com/hpcaitech/Open-Sora) ⭐30.0k | Full-stack open-source video generation initiative providing data pipelines, training code, and model checkpoints. | 24GB+ VRAM recommended | MP4 Video Clip | — |
 | [**FramePack**](https://github.com/lllyasviel/FramePack) ⭐17.4k | Memory-efficient video diffusion framework by lllyasviel enabling 13B-class video generation on consumer GPUs with as little as 6GB VRAM. | As low as 6GB VRAM (consumer laptops) | MP4 Video Clip | — |
 | [**SkyReels-V2**](https://github.com/SkyworkAI/SkyReels-V2) ⭐7.9k | Open-source infinite-length film-generative video model built on Diffusion Forcing, supporting storyboarding and camera control. | 16GB–24GB+ VRAM recommended | MP4 Long Video Clip | — |
+| [**Wan2.2**](https://github.com/Wan-Video/Wan2.2) ⭐19.6k | Alibaba's next-gen MoE open-weight video model suite (5B TI2V to 27B MoE) supporting cinematic generation, audio-driven video, and character animation. | 12–24GB VRAM (5B) / 24GB+ (MoE) | 720p MP4 Video Clip | — |
 
 ---
 

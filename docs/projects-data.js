@@ -3,7 +3,7 @@ window.AI_VIDEO_HUB_DATA = {
   "meta": {
     "name": "ai-video-hub",
     "version": "0.2.0",
-    "updated_at": "2026-12-11"
+    "updated_at": "2026-12-12"
   },
   "blueprints": [
     {
@@ -166,8 +166,8 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": "recipes/money-printer-turbo/README.md",
-      "stars": 148785,
-      "last_pushed": "2026-12-11",
+      "stars": 148891,
+      "last_pushed": "2026-12-12",
       "archived": false
     },
     {
@@ -243,7 +243,7 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 12077,
+      "stars": 12083,
       "last_pushed": "2026-10-24",
       "archived": false
     },
@@ -269,7 +269,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": "recipes/videolingo-quick-start/README.md",
-      "stars": 19581,
+      "stars": 19590,
       "last_pushed": "2026-11-13",
       "archived": false
     },
@@ -295,8 +295,8 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 20036,
-      "last_pushed": "2026-12-11",
+      "stars": 20054,
+      "last_pushed": "2026-12-12",
       "archived": false
     },
     {
@@ -320,7 +320,7 @@ window.AI_VIDEO_HUB_DATA = {
         "zh-friendly"
       ],
       "recipe": null,
-      "stars": 6692,
+      "stars": 6694,
       "last_pushed": "2026-12-08",
       "archived": false
     },
@@ -370,8 +370,8 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": null,
-      "stars": 86983,
-      "last_pushed": "2026-12-09",
+      "stars": 87124,
+      "last_pushed": "2026-12-11",
       "archived": false
     },
     {
@@ -422,7 +422,7 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": null,
-      "stars": 206,
+      "stars": 189,
       "last_pushed": "2026-05-26",
       "archived": false
     },
@@ -474,8 +474,8 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": "recipes/remotion-starter/README.md",
-      "stars": 78941,
-      "last_pushed": "2026-12-11",
+      "stars": 79076,
+      "last_pushed": "2026-12-12",
       "archived": false
     },
     {
@@ -498,7 +498,7 @@ window.AI_VIDEO_HUB_DATA = {
         "no-gpu"
       ],
       "recipe": null,
-      "stars": 100291,
+      "stars": 100329,
       "last_pushed": "2026-09-24",
       "archived": false
     },
@@ -522,7 +522,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 1959,
+      "stars": 1960,
       "last_pushed": "2026-11-24",
       "archived": false
     },
@@ -547,7 +547,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 19730,
+      "stars": 19743,
       "last_pushed": "2026-06-01",
       "archived": false
     },
@@ -571,7 +571,7 @@ window.AI_VIDEO_HUB_DATA = {
         "zh-friendly"
       ],
       "recipe": null,
-      "stars": 7199,
+      "stars": 7204,
       "last_pushed": "2026-11-30",
       "archived": false
     },
@@ -596,7 +596,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 17618,
+      "stars": 17619,
       "last_pushed": "2026-03-05",
       "archived": false
     },
@@ -621,7 +621,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 12888,
+      "stars": 12891,
       "last_pushed": "2026-10-08",
       "archived": false
     },
@@ -645,7 +645,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 11667,
+      "stars": 11676,
       "last_pushed": "2026-11-02",
       "archived": false
     },
@@ -670,7 +670,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 13257,
+      "stars": 13256,
       "last_pushed": "2025-11-04",
       "archived": false
     },
@@ -694,7 +694,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 29985,
+      "stars": 29984,
       "last_pushed": "2026-04-09",
       "archived": false
     },
@@ -720,7 +720,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 34115,
+      "stars": 34123,
       "last_pushed": "2026-12-07",
       "archived": false
     },
@@ -746,7 +746,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 24709,
+      "stars": 24719,
       "last_pushed": "2026-12-11",
       "archived": false
     },
@@ -797,7 +797,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 178,
+      "stars": 191,
       "last_pushed": "2026-11-11",
       "archived": false
     },
@@ -822,7 +822,7 @@ window.AI_VIDEO_HUB_DATA = {
         "voice-clone"
       ],
       "recipe": null,
-      "stars": 10735,
+      "stars": 10755,
       "last_pushed": "2025-08-06",
       "archived": false
     },
@@ -846,7 +846,7 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 17442,
+      "stars": 17446,
       "last_pushed": "2025-10-16",
       "archived": false
     },
@@ -873,7 +873,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 2621,
+      "stars": 2622,
       "last_pushed": "2025-03-12",
       "archived": false
     },
@@ -897,7 +897,7 @@ window.AI_VIDEO_HUB_DATA = {
         "zh-friendly"
       ],
       "recipe": null,
-      "stars": 4697,
+      "stars": 4698,
       "last_pushed": "2026-11-17",
       "archived": false
     },
@@ -923,7 +923,7 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 16765,
+      "stars": 16770,
       "last_pushed": "2026-09-12",
       "archived": false
     },
@@ -972,8 +972,86 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 7866,
+      "stars": 7870,
       "last_pushed": "2026-01-29",
+      "archived": false
+    },
+    {
+      "id": "wan2-2",
+      "name": "Wan2.2",
+      "repo": "Wan-Video/Wan2.2",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "category": "foundation-models",
+      "summary_zh": "阿里云通义万相新一代 MoE 架构旗舰开源视频大模型，涵盖 5B 高效版与 27B MoE 旗舰版，支持电影级文/图生视频、音频驱动与角色动画。",
+      "summary_en": "Alibaba's next-gen MoE open-weight video model suite (5B TI2V to 27B MoE) supporting cinematic generation, audio-driven video, and character animation.",
+      "hardware_zh": "5B 需 12GB~24GB / 旗舰版需 24GB+ 显存",
+      "hardware_en": "12–24GB VRAM (5B) / 24GB+ (MoE)",
+      "gpu_tier": "high-gpu",
+      "cost_zh": "开源免费（Apache 2.0）",
+      "cost_en": "Open-Weight (Apache 2.0)",
+      "zh_support": "excellent",
+      "output_zh": "720p MP4 视频片段",
+      "output_en": "720p MP4 Video Clip",
+      "tags": [
+        "zh-friendly",
+        "comfyui"
+      ],
+      "recipe": null,
+      "stars": 19586,
+      "last_pushed": "2026-09-21",
+      "archived": false
+    },
+    {
+      "id": "latentsync",
+      "name": "LatentSync",
+      "repo": "bytedance/LatentSync",
+      "url": "https://github.com/bytedance/LatentSync",
+      "category": "digital-human-lipsync",
+      "summary_zh": "字节跳动开源的高清音频驱动对口型框架，基于潜在扩散模型端到端生成精准唇形与面部细节，支持 512x512 高清嘴部渲染。",
+      "summary_en": "ByteDance's end-to-end audio-conditioned latent diffusion framework for crisp, high-resolution video lip-synchronization.",
+      "hardware_zh": "推荐 8GB~12GB+ 显存",
+      "hardware_en": "8GB–12GB+ VRAM recommended",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（Apache 2.0）",
+      "cost_en": "Completely Free (Apache 2.0)",
+      "zh_support": "excellent",
+      "output_zh": "对口型 MP4 成片",
+      "output_en": "Lip-Synced MP4",
+      "tags": [
+        "zh-friendly",
+        "comfyui"
+      ],
+      "recipe": null,
+      "stars": 6395,
+      "last_pushed": "2025-06-20",
+      "archived": false
+    },
+    {
+      "id": "opencreator-krillinai",
+      "name": "OpenCreator (原 KrillinAI)",
+      "repo": "krillinai/OpenCreator",
+      "url": "https://github.com/krillinai/OpenCreator",
+      "category": "subtitles-dubbing-clipping",
+      "summary_zh": "全自动视频翻译、配音与多平台本地化创作工作台，支持 120+ 语种、声音克隆、智能排版与横竖屏自适应输出。",
+      "summary_en": "Automated AI video translation, voice cloning, dubbing, and multi-platform localization workspace supporting 120+ languages.",
+      "hardware_zh": "无卡可用（CPU / Docker / API）",
+      "hardware_en": "No GPU required (CPU / Docker / API)",
+      "gpu_tier": "no-gpu",
+      "cost_zh": "开源免费 + 可选模型 API",
+      "cost_en": "Free + optional APIs",
+      "zh_support": "excellent",
+      "output_zh": "多语种配音成片 / 字幕",
+      "output_en": "Localized MP4 / Subtitles",
+      "tags": [
+        "no-gpu",
+        "zh-friendly",
+        "one-click",
+        "docker",
+        "voice-clone"
+      ],
+      "recipe": null,
+      "stars": 15052,
+      "last_pushed": "2026-12-11",
       "archived": false
     }
   ]
