@@ -3,7 +3,7 @@ window.AI_VIDEO_HUB_DATA = {
   "meta": {
     "name": "ai-video-hub",
     "version": "0.2.0",
-    "updated_at": "2026-12-12"
+    "updated_at": "2026-12-13"
   },
   "blueprints": [
     {
@@ -166,8 +166,8 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": "recipes/money-printer-turbo/README.md",
-      "stars": 148891,
-      "last_pushed": "2026-12-12",
+      "stars": 149019,
+      "last_pushed": "2026-12-13",
       "archived": false
     },
     {
@@ -191,7 +191,7 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 8259,
+      "stars": 8260,
       "last_pushed": "2025-02-10",
       "archived": false
     },
@@ -243,7 +243,7 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 12083,
+      "stars": 12090,
       "last_pushed": "2026-10-24",
       "archived": false
     },
@@ -269,7 +269,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": "recipes/videolingo-quick-start/README.md",
-      "stars": 19590,
+      "stars": 19611,
       "last_pushed": "2026-11-13",
       "archived": false
     },
@@ -295,8 +295,8 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 20054,
-      "last_pushed": "2026-12-12",
+      "stars": 20065,
+      "last_pushed": "2026-12-13",
       "archived": false
     },
     {
@@ -320,7 +320,7 @@ window.AI_VIDEO_HUB_DATA = {
         "zh-friendly"
       ],
       "recipe": null,
-      "stars": 6694,
+      "stars": 6698,
       "last_pushed": "2026-12-08",
       "archived": false
     },
@@ -370,7 +370,7 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": null,
-      "stars": 87124,
+      "stars": 87335,
       "last_pushed": "2026-12-11",
       "archived": false
     },
@@ -474,8 +474,8 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": "recipes/remotion-starter/README.md",
-      "stars": 79076,
-      "last_pushed": "2026-12-12",
+      "stars": 79244,
+      "last_pushed": "2026-12-13",
       "archived": false
     },
     {
@@ -498,7 +498,7 @@ window.AI_VIDEO_HUB_DATA = {
         "no-gpu"
       ],
       "recipe": null,
-      "stars": 100329,
+      "stars": 100383,
       "last_pushed": "2026-09-24",
       "archived": false
     },
@@ -547,7 +547,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 19743,
+      "stars": 19752,
       "last_pushed": "2026-06-01",
       "archived": false
     },
@@ -571,7 +571,7 @@ window.AI_VIDEO_HUB_DATA = {
         "zh-friendly"
       ],
       "recipe": null,
-      "stars": 7204,
+      "stars": 7213,
       "last_pushed": "2026-11-30",
       "archived": false
     },
@@ -596,7 +596,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 17619,
+      "stars": 17626,
       "last_pushed": "2026-03-05",
       "archived": false
     },
@@ -621,7 +621,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 12891,
+      "stars": 12895,
       "last_pushed": "2026-10-08",
       "archived": false
     },
@@ -645,7 +645,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 11676,
+      "stars": 11683,
       "last_pushed": "2026-11-02",
       "archived": false
     },
@@ -670,7 +670,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 13256,
+      "stars": 13280,
       "last_pushed": "2025-11-04",
       "archived": false
     },
@@ -694,7 +694,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 29984,
+      "stars": 29981,
       "last_pushed": "2026-04-09",
       "archived": false
     },
@@ -720,7 +720,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 34123,
+      "stars": 34142,
       "last_pushed": "2026-12-07",
       "archived": false
     },
@@ -746,7 +746,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 24719,
+      "stars": 24733,
       "last_pushed": "2026-12-11",
       "archived": false
     },
@@ -771,7 +771,7 @@ window.AI_VIDEO_HUB_DATA = {
         "voice-clone"
       ],
       "recipe": null,
-      "stars": 15746,
+      "stars": 15748,
       "last_pushed": "2026-12-08",
       "archived": false
     },
@@ -797,7 +797,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 191,
+      "stars": 204,
       "last_pushed": "2026-11-11",
       "archived": false
     },
@@ -822,7 +822,7 @@ window.AI_VIDEO_HUB_DATA = {
         "voice-clone"
       ],
       "recipe": null,
-      "stars": 10755,
+      "stars": 10783,
       "last_pushed": "2025-08-06",
       "archived": false
     },
@@ -846,7 +846,7 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 17446,
+      "stars": 17449,
       "last_pushed": "2025-10-16",
       "archived": false
     },
@@ -1052,6 +1052,78 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 15052,
       "last_pushed": "2026-12-11",
+      "archived": false
+    },
+    {
+      "id": "chatterbox",
+      "name": "Chatterbox",
+      "repo": "resemble-ai/chatterbox",
+      "url": "https://github.com/resemble-ai/chatterbox",
+      "category": "audio-tts-voice",
+      "summary_zh": "Resemble AI 开源的 MIT 协议工业级多语种 TTS 与零样本声音克隆模型，首创情绪强度/表现力控制，非常适合视频旁白与角色配音。",
+      "summary_en": "Production-grade MIT-licensed open-source multilingual TTS and zero-shot voice cloning model featuring emotion exaggeration controls.",
+      "hardware_zh": "推荐 6GB~8GB+ 显存（支持 Apple Silicon / CPU）",
+      "hardware_en": "6GB–8GB+ VRAM recommended (Apple Silicon / CPU supported)",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（MIT）",
+      "cost_en": "Completely Free (MIT)",
+      "zh_support": "good",
+      "output_zh": "WAV 配音音频",
+      "output_en": "WAV Audio",
+      "tags": [
+        "voice-clone"
+      ],
+      "recipe": null,
+      "stars": 28727,
+      "last_pushed": "2026-11-04",
+      "archived": false
+    },
+    {
+      "id": "hunyuanvideo-avatar",
+      "name": "HunyuanVideo-Avatar",
+      "repo": "Tencent-Hunyuan/HunyuanVideo-Avatar",
+      "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-Avatar",
+      "category": "digital-human-lipsync",
+      "summary_zh": "腾讯混元开源的音频驱动高保真数字人生成框架，支持多角色对话视频、音频情绪控制与高度一致的人物形象保持。",
+      "summary_en": "Tencent's audio-driven high-fidelity digital human model supporting multi-character dialogue, emotion control, and strong identity consistency.",
+      "hardware_zh": "推荐 16GB~24GB+ 显存（支持 TeaCache 加速）",
+      "hardware_en": "16GB–24GB+ VRAM recommended (TeaCache supported)",
+      "gpu_tier": "high-gpu",
+      "cost_zh": "开源免费（本地推理）",
+      "cost_en": "Open-Weight (local)",
+      "zh_support": "excellent",
+      "output_zh": "高保真数字人 MP4",
+      "output_en": "High-Fidelity Avatar MP4",
+      "tags": [
+        "zh-friendly"
+      ],
+      "recipe": null,
+      "stars": 2236,
+      "last_pushed": "2025-12-16",
+      "archived": false
+    },
+    {
+      "id": "step-video-t2v",
+      "name": "Step-Video-T2V",
+      "repo": "stepfun-ai/Step-Video-T2V",
+      "url": "https://github.com/stepfun-ai/Step-Video-T2V",
+      "category": "foundation-models",
+      "summary_zh": "阶跃星辰开源的 300 亿参数中英双语文生视频大模型（MIT 协议），支持最高 204 帧长镜头生成，运动连贯与语义理解表现出色。",
+      "summary_en": "StepFun's 30B-parameter MIT-licensed bilingual text-to-video model capable of generating up to 204 frames with strong motion coherence.",
+      "hardware_zh": "多卡 / 高显存 GPU（适合算力集群与研究微调）",
+      "hardware_en": "High-VRAM / Multi-GPU recommended",
+      "gpu_tier": "high-gpu",
+      "cost_zh": "开源免费（MIT）",
+      "cost_en": "Open-Weight (MIT)",
+      "zh_support": "excellent",
+      "output_zh": "MP4 长镜头视频",
+      "output_en": "Long-Clip MP4 Video",
+      "tags": [
+        "zh-friendly"
+      ],
+      "recipe": null,
+      "stars": 3188,
+      "last_pushed": "2025-03-17",
       "archived": false
     }
   ]
