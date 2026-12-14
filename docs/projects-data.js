@@ -3,7 +3,7 @@ window.AI_VIDEO_HUB_DATA = {
   "meta": {
     "name": "ai-video-hub",
     "version": "0.2.0",
-    "updated_at": "2026-12-13"
+    "updated_at": "2026-12-15"
   },
   "blueprints": [
     {
@@ -166,8 +166,8 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": "recipes/money-printer-turbo/README.md",
-      "stars": 149019,
-      "last_pushed": "2026-12-13",
+      "stars": 149165,
+      "last_pushed": "2026-12-14",
       "archived": false
     },
     {
@@ -191,7 +191,7 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 8260,
+      "stars": 8262,
       "last_pushed": "2025-02-10",
       "archived": false
     },
@@ -217,7 +217,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 267,
+      "stars": 266,
       "last_pushed": "2026-04-10",
       "archived": false
     },
@@ -243,7 +243,7 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 12090,
+      "stars": 12099,
       "last_pushed": "2026-10-24",
       "archived": false
     },
@@ -269,7 +269,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": "recipes/videolingo-quick-start/README.md",
-      "stars": 19611,
+      "stars": 19629,
       "last_pushed": "2026-11-13",
       "archived": false
     },
@@ -295,8 +295,8 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 20065,
-      "last_pushed": "2026-12-13",
+      "stars": 20085,
+      "last_pushed": "2026-12-14",
       "archived": false
     },
     {
@@ -320,8 +320,8 @@ window.AI_VIDEO_HUB_DATA = {
         "zh-friendly"
       ],
       "recipe": null,
-      "stars": 6698,
-      "last_pushed": "2026-12-08",
+      "stars": 6703,
+      "last_pushed": "2026-12-14",
       "archived": false
     },
     {
@@ -370,7 +370,7 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": null,
-      "stars": 87335,
+      "stars": 87569,
       "last_pushed": "2026-12-11",
       "archived": false
     },
@@ -448,7 +448,7 @@ window.AI_VIDEO_HUB_DATA = {
         "jianying"
       ],
       "recipe": null,
-      "stars": 126,
+      "stars": 127,
       "last_pushed": "2026-12-11",
       "archived": false
     },
@@ -474,8 +474,8 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": "recipes/remotion-starter/README.md",
-      "stars": 79244,
-      "last_pushed": "2026-12-13",
+      "stars": 79468,
+      "last_pushed": "2026-12-14",
       "archived": false
     },
     {
@@ -498,7 +498,7 @@ window.AI_VIDEO_HUB_DATA = {
         "no-gpu"
       ],
       "recipe": null,
-      "stars": 100383,
+      "stars": 100443,
       "last_pushed": "2026-09-24",
       "archived": false
     },
@@ -522,7 +522,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 1960,
+      "stars": 1963,
       "last_pushed": "2026-11-24",
       "archived": false
     },
@@ -547,7 +547,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 19752,
+      "stars": 19763,
       "last_pushed": "2026-06-01",
       "archived": false
     },
@@ -571,7 +571,7 @@ window.AI_VIDEO_HUB_DATA = {
         "zh-friendly"
       ],
       "recipe": null,
-      "stars": 7213,
+      "stars": 7228,
       "last_pushed": "2026-11-30",
       "archived": false
     },
@@ -596,7 +596,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 17626,
+      "stars": 17642,
       "last_pushed": "2026-03-05",
       "archived": false
     },
@@ -621,7 +621,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 12895,
+      "stars": 12899,
       "last_pushed": "2026-10-08",
       "archived": false
     },
@@ -645,7 +645,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 11683,
+      "stars": 11693,
       "last_pushed": "2026-11-02",
       "archived": false
     },
@@ -670,7 +670,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 13280,
+      "stars": 13378,
       "last_pushed": "2025-11-04",
       "archived": false
     },
@@ -694,7 +694,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 29981,
+      "stars": 29984,
       "last_pushed": "2026-04-09",
       "archived": false
     },
@@ -720,7 +720,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 34142,
+      "stars": 34158,
       "last_pushed": "2026-12-07",
       "archived": false
     },
@@ -746,7 +746,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 24733,
+      "stars": 24753,
       "last_pushed": "2026-12-11",
       "archived": false
     },
@@ -771,7 +771,7 @@ window.AI_VIDEO_HUB_DATA = {
         "voice-clone"
       ],
       "recipe": null,
-      "stars": 15748,
+      "stars": 15752,
       "last_pushed": "2026-12-08",
       "archived": false
     },
@@ -797,7 +797,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 204,
+      "stars": 221,
       "last_pushed": "2026-11-11",
       "archived": false
     },
@@ -822,7 +822,7 @@ window.AI_VIDEO_HUB_DATA = {
         "voice-clone"
       ],
       "recipe": null,
-      "stars": 10783,
+      "stars": 10801,
       "last_pushed": "2025-08-06",
       "archived": false
     },
@@ -846,7 +846,7 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 17449,
+      "stars": 17451,
       "last_pushed": "2025-10-16",
       "archived": false
     },
@@ -873,7 +873,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 2622,
+      "stars": 2621,
       "last_pushed": "2025-03-12",
       "archived": false
     },
@@ -897,7 +897,7 @@ window.AI_VIDEO_HUB_DATA = {
         "zh-friendly"
       ],
       "recipe": null,
-      "stars": 4698,
+      "stars": 4701,
       "last_pushed": "2026-11-17",
       "archived": false
     },
@@ -923,7 +923,7 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 16770,
+      "stars": 16791,
       "last_pushed": "2026-09-12",
       "archived": false
     },
@@ -972,7 +972,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 7870,
+      "stars": 7872,
       "last_pushed": "2026-01-29",
       "archived": false
     },
@@ -997,7 +997,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 19586,
+      "stars": 19894,
       "last_pushed": "2026-09-21",
       "archived": false
     },
@@ -1022,7 +1022,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 6395,
+      "stars": 6404,
       "last_pushed": "2025-06-20",
       "archived": false
     },
@@ -1050,7 +1050,7 @@ window.AI_VIDEO_HUB_DATA = {
         "voice-clone"
       ],
       "recipe": null,
-      "stars": 15052,
+      "stars": 15078,
       "last_pushed": "2026-12-11",
       "archived": false
     },
@@ -1074,7 +1074,7 @@ window.AI_VIDEO_HUB_DATA = {
         "voice-clone"
       ],
       "recipe": null,
-      "stars": 28727,
+      "stars": 28758,
       "last_pushed": "2026-11-04",
       "archived": false
     },
@@ -1124,6 +1124,79 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 3188,
       "last_pushed": "2025-03-17",
+      "archived": false
+    },
+    {
+      "id": "vace",
+      "name": "VACE",
+      "repo": "ali-vilab/VACE",
+      "url": "https://github.com/ali-vilab/VACE",
+      "category": "foundation-models",
+      "summary_zh": "阿里通义开源的一体化视频生成与编辑大模型（基于 Wan2.1/LTX），支持参考图生视频、局部遮罩重绘、视频风格迁移与动作控制。",
+      "summary_en": "Alibaba's all-in-one open-source video creation and editing model supporting reference-to-video, masked inpainting, V2V editing, and motion control.",
+      "hardware_zh": "推荐 16GB~24GB+ 显存（支持 ComfyUI 节点）",
+      "hardware_en": "16GB–24GB+ VRAM recommended (ComfyUI supported)",
+      "gpu_tier": "high-gpu",
+      "cost_zh": "开源免费（Apache 2.0）",
+      "cost_en": "Open-Weight (Apache 2.0)",
+      "zh_support": "excellent",
+      "output_zh": "编辑/生成 MP4 视频",
+      "output_en": "Edited / Generated MP4",
+      "tags": [
+        "zh-friendly",
+        "comfyui"
+      ],
+      "recipe": null,
+      "stars": 4097,
+      "last_pushed": "2025-10-17",
+      "archived": false
+    },
+    {
+      "id": "dia-tts",
+      "name": "Dia TTS",
+      "repo": "nari-labs/dia",
+      "url": "https://github.com/nari-labs/dia",
+      "category": "audio-tts-voice",
+      "summary_zh": "Nari Labs 开源的 1.6B 对话级语音合成模型，一次推理即可生成超逼真的双人播客/情景对话音频，原生支持笑声、叹气等非语言情绪标签。",
+      "summary_en": "Nari Labs' 1.6B open-weight TTS model generating ultra-realistic multi-speaker dialogue in a single pass with non-verbal cues like laughter and sighs.",
+      "hardware_zh": "推荐 8GB~10GB+ 显存",
+      "hardware_en": "8GB–10GB+ VRAM recommended",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（Apache 2.0）",
+      "cost_en": "Completely Free (Apache 2.0)",
+      "zh_support": "basic",
+      "output_zh": "双人对话 WAV 音频",
+      "output_en": "Multi-Speaker WAV Audio",
+      "tags": [
+        "voice-clone"
+      ],
+      "recipe": null,
+      "stars": 19448,
+      "last_pushed": "2025-11-19",
+      "archived": false
+    },
+    {
+      "id": "orpheus-tts",
+      "name": "Orpheus-TTS",
+      "repo": "canopyai/Orpheus-TTS",
+      "url": "https://github.com/canopyai/Orpheus-TTS",
+      "category": "audio-tts-voice",
+      "summary_zh": "基于 Llama-3B 底座的开源情感语音合成与零样本声音克隆框架，支持低延迟流式输出与 `<laugh>`、`<sigh>` 等丰富情绪标签。",
+      "summary_en": "Llama-3B-based open-source emotive TTS and zero-shot voice cloning system with streaming low-latency inference and expressive tags.",
+      "hardware_zh": "推荐 8GB~12GB+ 显存",
+      "hardware_en": "8GB–12GB+ VRAM recommended",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（Apache 2.0）",
+      "cost_en": "Completely Free (Apache 2.0)",
+      "zh_support": "basic",
+      "output_zh": "情感配音 WAV 音频",
+      "output_en": "Emotive WAV Audio",
+      "tags": [
+        "voice-clone"
+      ],
+      "recipe": null,
+      "stars": 6432,
+      "last_pushed": "2025-12-05",
       "archived": false
     }
   ]
