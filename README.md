@@ -4,7 +4,7 @@
 
 **English** | [简体中文](./README.zh-CN.md) | [🌐 Interactive Web Catalog](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 Contributing](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-42-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-15-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-42-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-14-orange?style=flat-square)
 
 ---
 

@@ -3,7 +3,7 @@ window.AI_VIDEO_HUB_DATA = {
   "meta": {
     "name": "ai-video-hub",
     "version": "0.2.0",
-    "updated_at": "2026-12-15"
+    "updated_at": "2026-12-14"
   },
   "blueprints": [
     {
@@ -166,7 +166,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": "recipes/money-printer-turbo/README.md",
-      "stars": 149165,
+      "stars": 149166,
       "last_pushed": "2026-12-14",
       "archived": false
     },
@@ -269,7 +269,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": "recipes/videolingo-quick-start/README.md",
-      "stars": 19629,
+      "stars": 19630,
       "last_pushed": "2026-11-13",
       "archived": false
     },
@@ -370,7 +370,7 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": null,
-      "stars": 87569,
+      "stars": 87573,
       "last_pushed": "2026-12-11",
       "archived": false
     },
@@ -474,7 +474,7 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": "recipes/remotion-starter/README.md",
-      "stars": 79468,
+      "stars": 79470,
       "last_pushed": "2026-12-14",
       "archived": false
     },
@@ -498,7 +498,7 @@ window.AI_VIDEO_HUB_DATA = {
         "no-gpu"
       ],
       "recipe": null,
-      "stars": 100443,
+      "stars": 100445,
       "last_pushed": "2026-09-24",
       "archived": false
     },
@@ -596,7 +596,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 17642,
+      "stars": 17643,
       "last_pushed": "2026-03-05",
       "archived": false
     },
@@ -822,7 +822,7 @@ window.AI_VIDEO_HUB_DATA = {
         "voice-clone"
       ],
       "recipe": null,
-      "stars": 10801,
+      "stars": 10802,
       "last_pushed": "2025-08-06",
       "archived": false
     },
@@ -997,7 +997,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 19894,
+      "stars": 19898,
       "last_pushed": "2026-09-21",
       "archived": false
     },
@@ -1074,7 +1074,7 @@ window.AI_VIDEO_HUB_DATA = {
         "voice-clone"
       ],
       "recipe": null,
-      "stars": 28758,
+      "stars": 28759,
       "last_pushed": "2026-11-04",
       "archived": false
     },
