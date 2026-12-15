@@ -1221,8 +1221,8 @@ window.AI_VIDEO_HUB_DATA = {
         "jianying"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 5288,
+      "last_pushed": "2026-10-14",
       "archived": false
     },
     {
@@ -1246,8 +1246,8 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 6446,
+      "last_pushed": "2026-12-15",
       "archived": false
     },
     {
@@ -1271,8 +1271,33 @@ window.AI_VIDEO_HUB_DATA = {
         "zh-friendly"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 47126,
+      "last_pushed": "2026-12-14",
+      "archived": false
+    },
+    {
+      "id": "whisperx",
+      "name": "WhisperX",
+      "repo": "m-bain/whisperX",
+      "url": "https://github.com/m-bain/whisperX",
+      "category": "subtitles-dubbing-clipping",
+      "summary_zh": "基于 Faster-Whisper 的工业级语音识别与强制对齐引擎，支持精准到毫秒的逐字时间戳与多人说话人分离，是口播动效卡点与多人口播字幕的底层基石。",
+      "summary_en": "Fast automatic speech recognition with word-level timestamp alignment and speaker diarization—essential for kinetic captions and multi-speaker editing.",
+      "hardware_zh": "CPU 可跑 / 推荐 4GB~8GB 显存极速推理",
+      "hardware_en": "CPU or 4–8GB VRAM for ultra-fast inference",
+      "gpu_tier": "no-gpu",
+      "cost_zh": "完全免费（BSD-2-Clause）",
+      "cost_en": "Completely Free (BSD-2-Clause)",
+      "zh_support": "excellent",
+      "output_zh": "词级 JSON / SRT / VTT 字幕",
+      "output_en": "Word-Level JSON / SRT / VTT",
+      "tags": [
+        "no-gpu",
+        "zh-friendly"
+      ],
+      "recipe": null,
+      "stars": 26833,
+      "last_pushed": "2026-11-21",
       "archived": false
     }
   ]

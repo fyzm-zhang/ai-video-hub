@@ -4,7 +4,7 @@
 
 [English](./README.md) | **简体中文** | [🌐 在线筛选导航页](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 推荐项目 / 贡献指南](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-45-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-15-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-46-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-15-orange?style=flat-square)
 
 ---
 
@@ -23,7 +23,7 @@
 
 - [🧩 真实组合拳方案 / Workflow Blueprints (4)](#workflow-blueprints)
 - [🎬 文案 / 图文一键成片 (5)](#short-video-automation)
-- [🎙️ 口播精剪 / 字幕 / 视频翻译 (7)](#subtitles-dubbing-clipping)
+- [🎙️ 口播精剪 / 字幕 / 视频翻译 (8)](#subtitles-dubbing-clipping)
 - [🤖 AI Agent / MCP / 剪映自动化 (5)](#agent-mcp-jianying)
 - [💻 代码动效 & 开源剪辑器 (5)](#programmatic-and-editors)
 - [🗣️ 数字人 & 嘴型同步 (5)](#digital-human-lipsync)
@@ -91,7 +91,8 @@ _面向口播、播客、长视频的自动字幕对齐、多语种配音翻译�
 | [**ai-video-editor**](https://github.com/ChinmayBhattt/ai-video-editor) | 基于 faster-whisper 与 FFmpeg 的本地口播剪辑技能工具，自动去除静音气口、口误片段并同步字幕。 | 无卡可用（CPU / Apple Silicon 均可） | ⭐⭐ 良好 | 精剪 MP4 | — |
 | [**VideoCaptioner（卡卡字幕助手）**](https://github.com/WEIFENG2333/VideoCaptioner) ⭐16.8k | 基于大语言模型的开源智能字幕助手，全自动完成语音识别、语义断句、错别字校正、多语种翻译与高颜值字幕压制。 | 无卡可用（支持 CPU / 在线接口 / GPU） | ⭐⭐⭐ 极佳 | ASS / SRT 字幕 / 压制 MP4 | — |
 | [**OpenCreator (原 KrillinAI)**](https://github.com/krillinai/OpenCreator) ⭐15.1k | 全自动视频翻译、配音与多平台本地化创作工作台，支持 120+ 语种、声音克隆、智能排版与横竖屏自适应输出。 | 无卡可用（CPU / Docker / API） | ⭐⭐⭐ 极佳 | 多语种配音成片 / 字幕 | — |
-| [**Auto-Editor**](https://github.com/WyattBlue/auto-editor) | 极速命令行口播粗剪神器，按音频音量/画面动作自动切除静音气口与无效片段，并支持直接导出 Premiere、DaVinci、Final Cut 时间线。 | 无卡可用（纯 CPU 极速运行） | ⭐⭐ 良好 | 精剪 MP4 / PR·达芬奇·FCPX 时间线 | — |
+| [**Auto-Editor**](https://github.com/WyattBlue/auto-editor) ⭐6.4k | 极速命令行口播粗剪神器，按音频音量/画面动作自动切除静音气口与无效片段，并支持直接导出 Premiere、DaVinci、Final Cut 时间线。 | 无卡可用（纯 CPU 极速运行） | ⭐⭐ 良好 | 精剪 MP4 / PR·达芬奇·FCPX 时间线 | — |
+| [**WhisperX**](https://github.com/m-bain/whisperX) ⭐26.8k | 基于 Faster-Whisper 的工业级语音识别与强制对齐引擎，支持精准到毫秒的逐字时间戳与多人说话人分离，是口播动效卡点与多人口播字幕的底层基石。 | CPU 可跑 / 推荐 4GB~8GB 显存极速推理 | ⭐⭐⭐ 极佳 | 词级 JSON / SRT / VTT 字幕 | — |
 
 <a id="agent-mcp-jianying"></a>
 ## 🤖 AI Agent / MCP / 剪映自动化
@@ -104,7 +105,7 @@ _让 Claude Code、Cursor 等 AI Agent 直接剪辑视频、操作时间线或�
 | [**mcp-video**](https://github.com/inematds/mcp-video) ⭐4 | 面向 AI Agent 的视频剪辑 MCP Server 与 CLI，封装近百个 FFmpeg、字幕、音频与画质检测工具。 | 无卡可用（本地 FFmpeg） | ⭐⭐ 良好 | MP4 成片 / 处理后素材 | — |
 | [**cutcli-cookbook**](https://github.com/xuliang2024/cutcli-cookbook) ⭐189 | 专为剪映 / CapCut 打造的 CLI 食谱与 JSON 模板库，让 Cursor、Claude Code 或 MCP 直接生成可二次编辑的剪映草稿。 | 无卡可用（需本机安装剪映/CapCut） | ⭐⭐⭐ 极佳 | 剪映 / CapCut 可编辑草稿 | — |
 | [**InsightCut**](https://github.com/SkyNotSilent/insightcut-jianying-image-video) ⭐127 | 本地优先的 AI 视频工作台，打通脚本转分镜、配音、图生视频、字幕排版并直接导出剪映草稿。 | 无卡可用（云端模型 API） | ⭐⭐⭐ 极佳 | 剪映草稿 / 成片 | — |
-| [**pyJianYingDraft**](https://github.com/GuanYixuan/pyJianYingDraft) | 轻量灵活的 Python 剪映草稿生成库，支持用代码批量添加音视频轨道、字幕、关键帧、特效与转场，直接导出剪映可编辑草稿。 | 无卡可用（需本机安装剪映） | ⭐⭐⭐ 极佳 | 剪映可编辑草稿 | — |
+| [**pyJianYingDraft**](https://github.com/GuanYixuan/pyJianYingDraft) ⭐5.3k | 轻量灵活的 Python 剪映草稿生成库，支持用代码批量添加音视频轨道、字幕、关键帧、特效与转场，直接导出剪映可编辑草稿。 | 无卡可用（需本机安装剪映） | ⭐⭐⭐ 极佳 | 剪映可编辑草稿 | — |
 
 <a id="programmatic-and-editors"></a>
 ## 💻 代码动效 & 开源剪辑器
@@ -117,7 +118,7 @@ _用前端代码生成高精度动效视频，或开源替代剪映/CapCut、Com
 | [**OpenCut**](https://github.com/OpenCut-app/OpenCut) ⭐100.4k | 开源免费、注重隐私的 CapCut / 剪映替代剪辑器，支持 Web 端与桌面端多轨时间线剪辑，无水印、无订阅限制。 | 无卡可用（现代浏览器即可） | ⭐⭐ 良好 | MP4 成片 / 工程文件 | — |
 | [**ComfyUI-VideoHelperSuite**](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) ⭐2.0k | ComfyUI 视频工作流的必备节点套件，支持视频抽帧、合并、音画同步与批量编码，是本地节点流编排的基石。 | 需配合 ComfyUI（推荐 12GB+ 显存） | ⭐⭐ 良好 | MP4 / GIF / 帧序列 | — |
 | [**ComfyUI-WanVideoWrapper**](https://github.com/kijai/ComfyUI-WanVideoWrapper) ⭐6.9k | ComfyUI 社区运行 Wan2.1/2.2 与 SkyReels-V2 等视频大模型的事实标准节点封装，集成量化、TeaCache 加速与显存优化。 | 需配合 ComfyUI（推荐 12GB+ 显存） | ⭐⭐ 良好 | MP4 视频片段 / ComfyUI 工作流 | — |
-| [**LosslessCut**](https://github.com/mifi/lossless-cut) | 基于 FFmpeg 的跨平台开源无损剪辑“瑞士军刀”，无需重新编码即可秒级裁切、合并、抽轨与批量导出长视频素材。 | 无卡可用（Win / macOS / Linux 桌面端） | ⭐⭐⭐ 极佳 | 无损裁切 MP4 / 音视频轨道 | — |
+| [**LosslessCut**](https://github.com/mifi/lossless-cut) ⭐47.1k | 基于 FFmpeg 的跨平台开源无损剪辑“瑞士军刀”，无需重新编码即可秒级裁切、合并、抽轨与批量导出长视频素材。 | 无卡可用（Win / macOS / Linux 桌面端） | ⭐⭐⭐ 极佳 | 无损裁切 MP4 / 音视频轨道 | — |
 
 <a id="digital-human-lipsync"></a>
 ## 🗣️ 数字人 & 嘴型同步
