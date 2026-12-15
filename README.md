@@ -4,7 +4,7 @@
 
 **English** | [简体中文](./README.zh-CN.md) | [🌐 Interactive Web Catalog](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 Contributing](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-42-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-14-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-45-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-15-orange?style=flat-square)
 
 ---
 
@@ -23,9 +23,9 @@
 
 - [🧩 Workflow Blueprints (4)](#workflow-blueprints)
 - [🎬 Script-to-Video Automation (5)](#short-video-automation)
-- [🎙️ Subtitles, Dubbing & Clipping (6)](#subtitles-dubbing-clipping)
-- [🤖 Agent Skills, MCP & CapCut/Jianying (4)](#agent-mcp-jianying)
-- [💻 Programmatic Video & Open Editors (4)](#programmatic-and-editors)
+- [🎙️ Subtitles, Dubbing & Clipping (7)](#subtitles-dubbing-clipping)
+- [🤖 Agent Skills, MCP & CapCut/Jianying (5)](#agent-mcp-jianying)
+- [💻 Programmatic Video & Open Editors (5)](#programmatic-and-editors)
 - [🗣️ Digital Humans & Lip-Sync (5)](#digital-human-lipsync)
 - [🔊 AI Voice, TTS & Cloning (8)](#audio-tts-voice)
 - [🧠 Open-Weight Video Models (10)](#foundation-models)
@@ -91,6 +91,7 @@ _Precision subtitle generation, multilingual dubbing, silence removal, and smart
 | [**ai-video-editor**](https://github.com/ChinmayBhattt/ai-video-editor) | Local AI video-editing toolkit using faster-whisper and FFmpeg for automated silence/mistake removal and synced captions. | No GPU required (CPU / Apple Silicon) | Edited MP4 | — |
 | [**VideoCaptioner（卡卡字幕助手）**](https://github.com/WEIFENG2333/VideoCaptioner) ⭐16.8k | LLM-powered smart subtitle desktop tool automating speech recognition, semantic segmentation, correction, translation, and stylish subtitle burn-in. | No GPU required (CPU / API / GPU) | ASS / SRT Subtitles / Burned MP4 | — |
 | [**OpenCreator (原 KrillinAI)**](https://github.com/krillinai/OpenCreator) ⭐15.1k | Automated AI video translation, voice cloning, dubbing, and multi-platform localization workspace supporting 120+ languages. | No GPU required (CPU / Docker / API) | Localized MP4 / Subtitles | — |
+| [**Auto-Editor**](https://github.com/WyattBlue/auto-editor) | Fast CLI tool that automatically removes silent or inactive sections from video/audio and exports timelines for Premiere, DaVinci, and Final Cut. | No GPU required (fast CPU CLI) | Edited MP4 / NLE Timeline | — |
 
 <a id="agent-mcp-jianying"></a>
 ## 🤖 Agent Skills, MCP & CapCut/Jianying
@@ -103,6 +104,7 @@ _MCP servers, agent skills, and CLI toolkits letting AI coding agents edit timel
 | [**mcp-video**](https://github.com/inematds/mcp-video) ⭐4 | Guardrailed MCP server, Python library, and CLI exposing ~100+ structured FFmpeg, subtitle, audio, and QA video tools. | No GPU required (local FFmpeg) | Processed MP4 / Assets | — |
 | [**cutcli-cookbook**](https://github.com/xuliang2024/cutcli-cookbook) ⭐189 | Cookbook, JSON templates, and CLI toolkit enabling AI agents to programmatically build editable CapCut / Jianying drafts. | No GPU required (requires CapCut/Jianying) | Editable CapCut / Jianying Draft | — |
 | [**InsightCut**](https://github.com/SkyNotSilent/insightcut-jianying-image-video) ⭐127 | Local-first AI video workbench covering script-to-storyboard, TTS, image-to-video, captions, and Jianying draft export. | No GPU required (Cloud APIs) | Jianying Draft / MP4 | — |
+| [**pyJianYingDraft**](https://github.com/GuanYixuan/pyJianYingDraft) | Lightweight Python library for programmatically building editable Jianying/CapCut drafts with multi-track media, subtitles, keyframes, and effects. | No GPU required (requires Jianying/CapCut) | Editable Jianying Draft | — |
 
 <a id="programmatic-and-editors"></a>
 ## 💻 Programmatic Video & Open Editors
@@ -115,6 +117,7 @@ _Code-driven motion graphics frameworks, open-source video editors, and ComfyUI 
 | [**OpenCut**](https://github.com/OpenCut-app/OpenCut) ⭐100.4k | Free, open-source, privacy-first alternative to CapCut with multi-track timeline editing and zero watermarks. | No GPU required (Web / Desktop) | MP4 / Project File | — |
 | [**ComfyUI-VideoHelperSuite**](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) ⭐2.0k | Essential ComfyUI custom nodes for loading, batching, manipulating, and combining video frames and audio tracks. | Requires ComfyUI (12GB+ VRAM recommended) | MP4 / GIF / Image Sequence | — |
 | [**ComfyUI-WanVideoWrapper**](https://github.com/kijai/ComfyUI-WanVideoWrapper) ⭐6.9k | De-facto ComfyUI custom node wrapper for running Wan2.1/2.2 and SkyReels-V2 video models with quantization and memory optimizations. | Requires ComfyUI (12GB+ VRAM recommended) | MP4 Video Clip / ComfyUI Workflow | — |
+| [**LosslessCut**](https://github.com/mifi/lossless-cut) | Cross-platform FFmpeg-powered GUI Swiss Army knife for ultra-fast lossless trimming, cutting, merging, and track extraction without re-encoding. | No GPU required (Win / macOS / Linux) | Lossless MP4 / Media Tracks | — |
 
 <a id="digital-human-lipsync"></a>
 ## 🗣️ Digital Humans & Lip-Sync

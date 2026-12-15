@@ -2,7 +2,7 @@
   "meta": {
     "name": "ai-video-hub",
     "version": "0.2.0",
-    "updated_at": "2026-12-14"
+    "updated_at": "2026-12-15"
   },
   "blueprints": [
     {
@@ -1196,6 +1196,82 @@
       "recipe": null,
       "stars": 6432,
       "last_pushed": "2025-12-05",
+      "archived": false
+    },
+    {
+      "id": "pyjianyingdraft",
+      "name": "pyJianYingDraft",
+      "repo": "GuanYixuan/pyJianYingDraft",
+      "url": "https://github.com/GuanYixuan/pyJianYingDraft",
+      "category": "agent-mcp-jianying",
+      "summary_zh": "轻量灵活的 Python 剪映草稿生成库，支持用代码批量添加音视频轨道、字幕、关键帧、特效与转场，直接导出剪映可编辑草稿。",
+      "summary_en": "Lightweight Python library for programmatically building editable Jianying/CapCut drafts with multi-track media, subtitles, keyframes, and effects.",
+      "hardware_zh": "无卡可用（需本机安装剪映）",
+      "hardware_en": "No GPU required (requires Jianying/CapCut)",
+      "gpu_tier": "no-gpu",
+      "cost_zh": "完全免费（MIT）",
+      "cost_en": "Completely Free (MIT)",
+      "zh_support": "excellent",
+      "output_zh": "剪映可编辑草稿",
+      "output_en": "Editable Jianying Draft",
+      "tags": [
+        "no-gpu",
+        "zh-friendly",
+        "jianying"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false
+    },
+    {
+      "id": "auto-editor",
+      "name": "Auto-Editor",
+      "repo": "WyattBlue/auto-editor",
+      "url": "https://github.com/WyattBlue/auto-editor",
+      "category": "subtitles-dubbing-clipping",
+      "summary_zh": "极速命令行口播粗剪神器，按音频音量/画面动作自动切除静音气口与无效片段，并支持直接导出 Premiere、DaVinci、Final Cut 时间线。",
+      "summary_en": "Fast CLI tool that automatically removes silent or inactive sections from video/audio and exports timelines for Premiere, DaVinci, and Final Cut.",
+      "hardware_zh": "无卡可用（纯 CPU 极速运行）",
+      "hardware_en": "No GPU required (fast CPU CLI)",
+      "gpu_tier": "no-gpu",
+      "cost_zh": "完全免费（Unlicense）",
+      "cost_en": "Completely Free (Public Domain)",
+      "zh_support": "good",
+      "output_zh": "精剪 MP4 / PR·达芬奇·FCPX 时间线",
+      "output_en": "Edited MP4 / NLE Timeline",
+      "tags": [
+        "no-gpu",
+        "one-click"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false
+    },
+    {
+      "id": "lossless-cut",
+      "name": "LosslessCut",
+      "repo": "mifi/lossless-cut",
+      "url": "https://github.com/mifi/lossless-cut",
+      "category": "programmatic-and-editors",
+      "summary_zh": "基于 FFmpeg 的跨平台开源无损剪辑“瑞士军刀”，无需重新编码即可秒级裁切、合并、抽轨与批量导出长视频素材。",
+      "summary_en": "Cross-platform FFmpeg-powered GUI Swiss Army knife for ultra-fast lossless trimming, cutting, merging, and track extraction without re-encoding.",
+      "hardware_zh": "无卡可用（Win / macOS / Linux 桌面端）",
+      "hardware_en": "No GPU required (Win / macOS / Linux)",
+      "gpu_tier": "no-gpu",
+      "cost_zh": "开源免费（GPL-2.0）",
+      "cost_en": "Open Source Free (GPL-2.0)",
+      "zh_support": "excellent",
+      "output_zh": "无损裁切 MP4 / 音视频轨道",
+      "output_en": "Lossless MP4 / Media Tracks",
+      "tags": [
+        "no-gpu",
+        "zh-friendly"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
       "archived": false
     }
   ]
