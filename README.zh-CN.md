@@ -4,7 +4,7 @@
 
 [English](./README.md) | **简体中文** | [🌐 在线筛选导航页](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 推荐项目 / 贡献指南](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-46-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-15-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-47-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-16-orange?style=flat-square)
 
 ---
 
@@ -25,7 +25,7 @@
 - [🎬 文案 / 图文一键成片 (5)](#short-video-automation)
 - [🎙️ 口播精剪 / 字幕 / 视频翻译 (8)](#subtitles-dubbing-clipping)
 - [🤖 AI Agent / MCP / 剪映自动化 (5)](#agent-mcp-jianying)
-- [💻 代码动效 & 开源剪辑器 (5)](#programmatic-and-editors)
+- [💻 代码动效 & 开源剪辑器 (6)](#programmatic-and-editors)
 - [🗣️ 数字人 & 嘴型同步 (5)](#digital-human-lipsync)
 - [🔊 AI 配音与声音克隆 (8)](#audio-tts-voice)
 - [🧠 开源底层视频生成模型 (10)](#foundation-models)
@@ -119,6 +119,7 @@ _用前端代码生成高精度动效视频，或开源替代剪映/CapCut、Com
 | [**ComfyUI-VideoHelperSuite**](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) ⭐2.0k | ComfyUI 视频工作流的必备节点套件，支持视频抽帧、合并、音画同步与批量编码，是本地节点流编排的基石。 | 需配合 ComfyUI（推荐 12GB+ 显存） | ⭐⭐ 良好 | MP4 / GIF / 帧序列 | — |
 | [**ComfyUI-WanVideoWrapper**](https://github.com/kijai/ComfyUI-WanVideoWrapper) ⭐6.9k | ComfyUI 社区运行 Wan2.1/2.2 与 SkyReels-V2 等视频大模型的事实标准节点封装，集成量化、TeaCache 加速与显存优化。 | 需配合 ComfyUI（推荐 12GB+ 显存） | ⭐⭐ 良好 | MP4 视频片段 / ComfyUI 工作流 | — |
 | [**LosslessCut**](https://github.com/mifi/lossless-cut) ⭐47.1k | 基于 FFmpeg 的跨平台开源无损剪辑“瑞士军刀”，无需重新编码即可秒级裁切、合并、抽轨与批量导出长视频素材。 | 无卡可用（Win / macOS / Linux 桌面端） | ⭐⭐⭐ 极佳 | 无损裁切 MP4 / 音视频轨道 | — |
+| [**Video2X**](https://github.com/k4yt3x/video2x) ⭐23.1k | 开源机器学习视频超分放大与补帧框架，一键将 480p/720p 的低清或低帧率 AI 视频提升至 1080p/4K 并丝滑补帧。 | 推荐 4GB~8GB+ 显存（支持 Vulkan / CUDA / Docker） | ⭐⭐ 良好 | 超分 / 补帧高清 MP4 | — |
 
 <a id="digital-human-lipsync"></a>
 ## 🗣️ 数字人 & 嘴型同步

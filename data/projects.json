@@ -2,7 +2,7 @@
   "meta": {
     "name": "ai-video-hub",
     "version": "0.2.0",
-    "updated_at": "2026-12-15"
+    "updated_at": "2026-12-16"
   },
   "blueprints": [
     {
@@ -1297,6 +1297,31 @@
       "recipe": null,
       "stars": 26833,
       "last_pushed": "2026-11-21",
+      "archived": false
+    },
+    {
+      "id": "video2x",
+      "name": "Video2X",
+      "repo": "k4yt3x/video2x",
+      "url": "https://github.com/k4yt3x/video2x",
+      "category": "programmatic-and-editors",
+      "summary_zh": "开源机器学习视频超分放大与补帧框架，一键将 480p/720p 的低清或低帧率 AI 视频提升至 1080p/4K 并丝滑补帧。",
+      "summary_en": "Open-source machine-learning video super-resolution and frame interpolation framework—ideal for upscaling 480p/720p AI clips to crisp 1080p/4K.",
+      "hardware_zh": "推荐 4GB~8GB+ 显存（支持 Vulkan / CUDA / Docker）",
+      "hardware_en": "4GB–8GB+ VRAM recommended (Vulkan / CUDA / Docker)",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（AGPL-3.0）",
+      "cost_en": "Completely Free (AGPL-3.0)",
+      "zh_support": "good",
+      "output_zh": "超分 / 补帧高清 MP4",
+      "output_en": "Upscaled / Interpolated HD MP4",
+      "tags": [
+        "one-click",
+        "docker"
+      ],
+      "recipe": null,
+      "stars": 23129,
+      "last_pushed": "2026-03-07",
       "archived": false
     }
   ]
