@@ -1323,6 +1323,31 @@
       "stars": 23129,
       "last_pushed": "2026-03-07",
       "archived": false
+    },
+    {
+      "id": "orkas",
+      "name": "Orkas",
+      "repo": "Orkas-AI/Orkas",
+      "url": "https://github.com/Orkas-AI/Orkas",
+      "category": "subtitles-dubbing-clipping",
+      "summary_zh": "在 Orkas 桌面应用的内置 VideoStudio 中剪辑已有素材，提取片段并生成时间轴字幕。",
+      "summary_en": "Clip existing footage, extract highlights, and create timed captions with the built-in VideoStudio in the Orkas desktop app.",
+      "hardware_zh": "macOS / Windows，已有素材可用 CPU 编码，AI 功能依所选模型或服务",
+      "hardware_en": "macOS / Windows, CPU encoding for supplied footage, AI requirements depend on the configured model or service",
+      "gpu_tier": "no-gpu",
+      "cost_zh": "桌面应用开源免费，模型与可选服务可能收费",
+      "cost_en": "Free open-source desktop app, with possible model or optional service charges",
+      "zh_support": "good",
+      "output_zh": "MP4 / SRT 字幕",
+      "output_en": "MP4 / SRT subtitles",
+      "tags": [
+        "no-gpu",
+        "zh-friendly"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false
     }
   ]
 }
