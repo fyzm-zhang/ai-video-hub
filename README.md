@@ -4,7 +4,7 @@
 
 **English** | [简体中文](./README.zh-CN.md) | [🌐 Interactive Web Catalog](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 Contributing](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-47-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-16-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-48-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-16-orange?style=flat-square)
 
 ---
 
@@ -25,7 +25,7 @@
 - [🎬 Script-to-Video Automation (5)](#short-video-automation)
 - [🎙️ Subtitles, Dubbing & Clipping (8)](#subtitles-dubbing-clipping)
 - [🤖 Agent Skills, MCP & CapCut/Jianying (5)](#agent-mcp-jianying)
-- [💻 Programmatic Video & Open Editors (6)](#programmatic-and-editors)
+- [💻 Programmatic Video & Open Editors (7)](#programmatic-and-editors)
 - [🗣️ Digital Humans & Lip-Sync (5)](#digital-human-lipsync)
 - [🔊 AI Voice, TTS & Cloning (8)](#audio-tts-voice)
 - [🧠 Open-Weight Video Models (10)](#foundation-models)
@@ -120,6 +120,7 @@ _Code-driven motion graphics frameworks, open-source video editors, and ComfyUI 
 | [**ComfyUI-WanVideoWrapper**](https://github.com/kijai/ComfyUI-WanVideoWrapper) ⭐6.9k | De-facto ComfyUI custom node wrapper for running Wan2.1/2.2 and SkyReels-V2 video models with quantization and memory optimizations. | Requires ComfyUI (12GB+ VRAM recommended) | MP4 Video Clip / ComfyUI Workflow | — |
 | [**LosslessCut**](https://github.com/mifi/lossless-cut) ⭐47.1k | Cross-platform FFmpeg-powered GUI Swiss Army knife for ultra-fast lossless trimming, cutting, merging, and track extraction without re-encoding. | No GPU required (Win / macOS / Linux) | Lossless MP4 / Media Tracks | — |
 | [**Video2X**](https://github.com/k4yt3x/video2x) ⭐23.1k | Open-source machine-learning video super-resolution and frame interpolation framework—ideal for upscaling 480p/720p AI clips to crisp 1080p/4K. | 4GB–8GB+ VRAM recommended (Vulkan / CUDA / Docker) | Upscaled / Interpolated HD MP4 | — |
+| [**Manim (Community)**](https://github.com/ManimCommunity/manim) | Community-maintained Python animation engine behind 3Blue1Brown—widely paired with AI coding agents to generate math, tech, and explainer videos. | No GPU required (CPU / Python) | High-Precision MP4 / GIF | — |
 
 <a id="digital-human-lipsync"></a>
 ## 🗣️ Digital Humans & Lip-Sync

@@ -1323,6 +1323,32 @@
       "stars": 23129,
       "last_pushed": "2026-03-07",
       "archived": false
+    },
+    {
+      "id": "manim",
+      "name": "Manim (Community)",
+      "repo": "ManimCommunity/manim",
+      "url": "https://github.com/ManimCommunity/manim",
+      "category": "programmatic-and-editors",
+      "summary_zh": "源自 3Blue1Brown 的开源 Python 代码动画引擎，极其适合搭配 AI 编程助手自动生成数学、算法、财经与科技科普解说动画。",
+      "summary_en": "Community-maintained Python animation engine behind 3Blue1Brown—widely paired with AI coding agents to generate math, tech, and explainer videos.",
+      "hardware_zh": "无卡可用（纯 CPU / Python 渲染）",
+      "hardware_en": "No GPU required (CPU / Python)",
+      "gpu_tier": "no-gpu",
+      "cost_zh": "完全免费（MIT）",
+      "cost_en": "Completely Free (MIT)",
+      "zh_support": "good",
+      "output_zh": "高精度 MP4 / GIF 动画",
+      "output_en": "High-Precision MP4 / GIF",
+      "tags": [
+        "no-gpu",
+        "agent-mcp",
+        "docker"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false
     }
   ]
 }
