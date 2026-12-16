@@ -4,7 +4,7 @@
 
 **English** | [简体中文](./README.zh-CN.md) | [🌐 Interactive Web Catalog](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 Contributing](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-47-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-16-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-48-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-16-orange?style=flat-square)
 
 ---
 
@@ -23,7 +23,7 @@
 
 - [🧩 Workflow Blueprints (4)](#workflow-blueprints)
 - [🎬 Script-to-Video Automation (5)](#short-video-automation)
-- [🎙️ Subtitles, Dubbing & Clipping (8)](#subtitles-dubbing-clipping)
+- [🎙️ Subtitles, Dubbing & Clipping (9)](#subtitles-dubbing-clipping)
 - [🤖 Agent Skills, MCP & CapCut/Jianying (5)](#agent-mcp-jianying)
 - [💻 Programmatic Video & Open Editors (6)](#programmatic-and-editors)
 - [🗣️ Digital Humans & Lip-Sync (5)](#digital-human-lipsync)
@@ -93,6 +93,7 @@ _Precision subtitle generation, multilingual dubbing, silence removal, and smart
 | [**OpenCreator (原 KrillinAI)**](https://github.com/krillinai/OpenCreator) ⭐15.1k | Automated AI video translation, voice cloning, dubbing, and multi-platform localization workspace supporting 120+ languages. | No GPU required (CPU / Docker / API) | Localized MP4 / Subtitles | — |
 | [**Auto-Editor**](https://github.com/WyattBlue/auto-editor) ⭐6.4k | Fast CLI tool that automatically removes silent or inactive sections from video/audio and exports timelines for Premiere, DaVinci, and Final Cut. | No GPU required (fast CPU CLI) | Edited MP4 / NLE Timeline | — |
 | [**WhisperX**](https://github.com/m-bain/whisperX) ⭐26.8k | Fast automatic speech recognition with word-level timestamp alignment and speaker diarization—essential for kinetic captions and multi-speaker editing. | CPU or 4–8GB VRAM for ultra-fast inference | Word-Level JSON / SRT / VTT | — |
+| [**Orkas**](https://github.com/Orkas-AI/Orkas) | Clip existing footage, extract highlights, and create timed captions with the built-in VideoStudio in the Orkas desktop app. | macOS / Windows, CPU encoding for supplied footage, AI requirements depend on the configured model or service | MP4 / SRT subtitles | — |
 
 <a id="agent-mcp-jianying"></a>
 ## 🤖 Agent Skills, MCP & CapCut/Jianying

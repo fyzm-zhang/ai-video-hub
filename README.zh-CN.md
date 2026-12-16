@@ -4,7 +4,7 @@
 
 [English](./README.md) | **简体中文** | [🌐 在线筛选导航页](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 推荐项目 / 贡献指南](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-47-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-16-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-48-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-16-orange?style=flat-square)
 
 ---
 
@@ -23,7 +23,7 @@
 
 - [🧩 真实组合拳方案 / Workflow Blueprints (4)](#workflow-blueprints)
 - [🎬 文案 / 图文一键成片 (5)](#short-video-automation)
-- [🎙️ 口播精剪 / 字幕 / 视频翻译 (8)](#subtitles-dubbing-clipping)
+- [🎙️ 口播精剪 / 字幕 / 视频翻译 (9)](#subtitles-dubbing-clipping)
 - [🤖 AI Agent / MCP / 剪映自动化 (5)](#agent-mcp-jianying)
 - [💻 代码动效 & 开源剪辑器 (6)](#programmatic-and-editors)
 - [🗣️ 数字人 & 嘴型同步 (5)](#digital-human-lipsync)
@@ -93,6 +93,7 @@ _面向口播、播客、长视频的自动字幕对齐、多语种配音翻译�
 | [**OpenCreator (原 KrillinAI)**](https://github.com/krillinai/OpenCreator) ⭐15.1k | 全自动视频翻译、配音与多平台本地化创作工作台，支持 120+ 语种、声音克隆、智能排版与横竖屏自适应输出。 | 无卡可用（CPU / Docker / API） | ⭐⭐⭐ 极佳 | 多语种配音成片 / 字幕 | — |
 | [**Auto-Editor**](https://github.com/WyattBlue/auto-editor) ⭐6.4k | 极速命令行口播粗剪神器，按音频音量/画面动作自动切除静音气口与无效片段，并支持直接导出 Premiere、DaVinci、Final Cut 时间线。 | 无卡可用（纯 CPU 极速运行） | ⭐⭐ 良好 | 精剪 MP4 / PR·达芬奇·FCPX 时间线 | — |
 | [**WhisperX**](https://github.com/m-bain/whisperX) ⭐26.8k | 基于 Faster-Whisper 的工业级语音识别与强制对齐引擎，支持精准到毫秒的逐字时间戳与多人说话人分离，是口播动效卡点与多人口播字幕的底层基石。 | CPU 可跑 / 推荐 4GB~8GB 显存极速推理 | ⭐⭐⭐ 极佳 | 词级 JSON / SRT / VTT 字幕 | — |
+| [**Orkas**](https://github.com/Orkas-AI/Orkas) | 在 Orkas 桌面应用的内置 VideoStudio 中剪辑已有素材，提取片段并生成时间轴字幕。 | macOS / Windows，已有素材可用 CPU 编码，AI 功能依所选模型或服务 | ⭐⭐ 良好 | MP4 / SRT 字幕 | — |
 
 <a id="agent-mcp-jianying"></a>
 ## 🤖 AI Agent / MCP / 剪映自动化
