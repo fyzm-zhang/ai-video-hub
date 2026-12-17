@@ -4,7 +4,7 @@
 
 **English** | [简体中文](./README.zh-CN.md) | [🌐 Interactive Web Catalog](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 Contributing](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-48-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-16-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-50-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-17-orange?style=flat-square)
 
 ---
 
@@ -22,12 +22,12 @@
 ## 📚 Categories
 
 - [🧩 Workflow Blueprints (4)](#workflow-blueprints)
-- [🎬 Script-to-Video Automation (5)](#short-video-automation)
+- [🎬 Script-to-Video Automation (6)](#short-video-automation)
 - [🎙️ Subtitles, Dubbing & Clipping (8)](#subtitles-dubbing-clipping)
 - [🤖 Agent Skills, MCP & CapCut/Jianying (5)](#agent-mcp-jianying)
 - [💻 Programmatic Video & Open Editors (7)](#programmatic-and-editors)
 - [🗣️ Digital Humans & Lip-Sync (5)](#digital-human-lipsync)
-- [🔊 AI Voice, TTS & Cloning (8)](#audio-tts-voice)
+- [🔊 AI Voice, TTS & Cloning (9)](#audio-tts-voice)
 - [🧠 Open-Weight Video Models (10)](#foundation-models)
 - [🚀 Ready-to-Run Recipes (`recipes/`)](#-ready-to-run-recipes-recipes)
 - [🛠️ Contributing](#️-contributing)
@@ -77,6 +77,7 @@ _End-to-end pipelines turning a topic or script into voiced, captioned, publish-
 | [**OpenReels**](https://github.com/tsensei/OpenReels) ⭐266 | Single Docker/CLI pipeline turning prompts into publish-ready shorts with live streaming progress in the browser. | No GPU required (API / Docker) | MP4 Video | — |
 | [**NarratoAI**](https://github.com/linyqh/NarratoAI) ⭐12.1k | All-in-one AI video commentary and movie-recap pipeline covering visual understanding, scripting, clipping, and voiceover. | No GPU required (Multimodal API) | MP4 Video | — |
 | [**StoryFlicks**](https://github.com/alecm20/story-flicks) ⭐2.6k | One-click AI story video generator chaining LLMs (DeepSeek/OpenAI/Ollama), image generation, multilingual TTS, and captions via Docker. | No GPU required (API / Docker) | MP4 Story Video | — |
+| [**StoryDiffusion**](https://github.com/HVision-NKU/StoryDiffusion) | Consistent self-attention framework for long-range comic storyboards and character-consistent story video generation. | 12GB–16GB+ VRAM recommended | Consistent Storyboards / MP4 | — |
 
 <a id="subtitles-dubbing-clipping"></a>
 ## 🎙️ Subtitles, Dubbing & Clipping
@@ -150,6 +151,7 @@ _Great audio makes great video. Open-source neural TTS, emotional speech synthes
 | [**Chatterbox**](https://github.com/resemble-ai/chatterbox) ⭐28.8k | Production-grade MIT-licensed open-source multilingual TTS and zero-shot voice cloning model featuring emotion exaggeration controls. | 6GB–8GB+ VRAM recommended (Apple Silicon / CPU supported) | WAV Audio | — |
 | [**Dia TTS**](https://github.com/nari-labs/dia) ⭐19.4k | Nari Labs' 1.6B open-weight TTS model generating ultra-realistic multi-speaker dialogue in a single pass with non-verbal cues like laughter and sighs. | 8GB–10GB+ VRAM recommended | Multi-Speaker WAV Audio | — |
 | [**Orpheus-TTS**](https://github.com/canopyai/Orpheus-TTS) ⭐6.4k | Llama-3B-based open-source emotive TTS and zero-shot voice cloning system with streaming low-latency inference and expressive tags. | 8GB–12GB+ VRAM recommended | Emotive WAV Audio | — |
+| [**ACE-Step 1.5**](https://github.com/ACE-Music/ACE-Step-1.5) | Open-source music generation foundation model co-developed by ACE Studio and StepFun—ideal for generating royalty-free BGM and soundtracks locally. | 8GB–12GB+ VRAM recommended | Royalty-Free BGM / Song WAV | — |
 
 <a id="foundation-models"></a>
 ## 🧠 Open-Weight Video Models

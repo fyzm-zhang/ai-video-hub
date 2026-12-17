@@ -3,7 +3,7 @@ window.AI_VIDEO_HUB_DATA = {
   "meta": {
     "name": "ai-video-hub",
     "version": "0.2.0",
-    "updated_at": "2026-12-16"
+    "updated_at": "2026-12-17"
   },
   "blueprints": [
     {
@@ -1345,6 +1345,55 @@ window.AI_VIDEO_HUB_DATA = {
         "no-gpu",
         "agent-mcp",
         "docker"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false
+    },
+    {
+      "id": "ace-step-1-5",
+      "name": "ACE-Step 1.5",
+      "repo": "ACE-Music/ACE-Step-1.5",
+      "url": "https://github.com/ACE-Music/ACE-Step-1.5",
+      "category": "audio-tts-voice",
+      "summary_zh": "ACE Studio 与阶跃星辰联合开源的音乐生成基础大模型，支持本地免费生成高质量无版权背景音乐（BGM）与人声歌曲，彻底规避短视频配乐版权风险。",
+      "summary_en": "Open-source music generation foundation model co-developed by ACE Studio and StepFun—ideal for generating royalty-free BGM and soundtracks locally.",
+      "hardware_zh": "推荐 8GB~12GB+ 显存",
+      "hardware_en": "8GB–12GB+ VRAM recommended",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（开源本地推理）",
+      "cost_en": "Completely Free (local)",
+      "zh_support": "excellent",
+      "output_zh": "无版权 BGM / 歌曲 WAV",
+      "output_en": "Royalty-Free BGM / Song WAV",
+      "tags": [
+        "zh-friendly",
+        "voice-clone"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false
+    },
+    {
+      "id": "storydiffusion",
+      "name": "StoryDiffusion",
+      "repo": "HVision-NKU/StoryDiffusion",
+      "url": "https://github.com/HVision-NKU/StoryDiffusion",
+      "category": "short-video-automation",
+      "summary_zh": "南开大学开源的一贯性故事分镜与长序列视频生成框架，通过一致自注意力机制保持多镜头主角形象稳定，非常适合 AI 漫剧与绘本故事创作。",
+      "summary_en": "Consistent self-attention framework for long-range comic storyboards and character-consistent story video generation.",
+      "hardware_zh": "推荐 12GB~16GB+ 显存",
+      "hardware_en": "12GB–16GB+ VRAM recommended",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（开源本地推理）",
+      "cost_en": "Completely Free (local)",
+      "zh_support": "good",
+      "output_zh": "连贯分镜图 / 故事 MP4",
+      "output_en": "Consistent Storyboards / MP4",
+      "tags": [
+        "comfyui"
       ],
       "recipe": null,
       "stars": null,

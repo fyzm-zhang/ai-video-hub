@@ -4,7 +4,7 @@
 
 [English](./README.md) | **简体中文** | [🌐 在线筛选导航页](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 推荐项目 / 贡献指南](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-48-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-16-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-50-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-17-orange?style=flat-square)
 
 ---
 
@@ -22,12 +22,12 @@
 ## 📚 目录导航
 
 - [🧩 真实组合拳方案 / Workflow Blueprints (4)](#workflow-blueprints)
-- [🎬 文案 / 图文一键成片 (5)](#short-video-automation)
+- [🎬 文案 / 图文一键成片 (6)](#short-video-automation)
 - [🎙️ 口播精剪 / 字幕 / 视频翻译 (8)](#subtitles-dubbing-clipping)
 - [🤖 AI Agent / MCP / 剪映自动化 (5)](#agent-mcp-jianying)
 - [💻 代码动效 & 开源剪辑器 (7)](#programmatic-and-editors)
 - [🗣️ 数字人 & 嘴型同步 (5)](#digital-human-lipsync)
-- [🔊 AI 配音与声音克隆 (8)](#audio-tts-voice)
+- [🔊 AI 配音与声音克隆 (9)](#audio-tts-voice)
 - [🧠 开源底层视频生成模型 (10)](#foundation-models)
 - [🚀 一键启动食谱 (`recipes/`)](#-一键启动食谱-recipes)
 - [🛠️ 如何参与贡献](#️-如何参与贡献)
@@ -77,6 +77,7 @@ _输入主题、脚本或素材，全自动生成配音、字幕与成片，适�
 | [**OpenReels**](https://github.com/tsensei/OpenReels) ⭐266 | 一条 Docker 或 CLI 命令将主题自动转化为可发布短视频，实时流式展示调研、脚本、配音与渲染进度。 | 无卡可用（纯 API / Docker） | ⭐ 基础 | MP4 成片 | — |
 | [**NarratoAI**](https://github.com/linyqh/NarratoAI) ⭐12.1k | 专注“影视解说”的一站式自动化工具，利用多模态大模型理解画面、撰写解说词、自动剪辑与配音。 | 无卡可用（调用多模态 API） | ⭐⭐⭐ 极佳 | MP4 成片 | — |
 | [**StoryFlicks**](https://github.com/alecm20/story-flicks) ⭐2.6k | 一键 AI 故事短视频生成器，集成 DeepSeek/OpenAI/Ollama 文案、分镜生图、多语种 TTS 配音与字幕，支持 Docker 快速部署。 | 无卡可用（纯 API / Docker） | ⭐⭐⭐ 极佳 | MP4 故事成片 | — |
+| [**StoryDiffusion**](https://github.com/HVision-NKU/StoryDiffusion) | 南开大学开源的一贯性故事分镜与长序列视频生成框架，通过一致自注意力机制保持多镜头主角形象稳定，非常适合 AI 漫剧与绘本故事创作。 | 推荐 12GB~16GB+ 显存 | ⭐⭐ 良好 | 连贯分镜图 / 故事 MP4 | — |
 
 <a id="subtitles-dubbing-clipping"></a>
 ## 🎙️ 口播精剪 / 字幕 / 视频翻译
@@ -150,6 +151,7 @@ _视频的半条命是声音。精选开源高自然度语音合成（TTS）与�
 | [**Chatterbox**](https://github.com/resemble-ai/chatterbox) ⭐28.8k | Resemble AI 开源的 MIT 协议工业级多语种 TTS 与零样本声音克隆模型，首创情绪强度/表现力控制，非常适合视频旁白与角色配音。 | 推荐 6GB~8GB+ 显存（支持 Apple Silicon / CPU） | ⭐⭐ 良好 | WAV 配音音频 | — |
 | [**Dia TTS**](https://github.com/nari-labs/dia) ⭐19.4k | Nari Labs 开源的 1.6B 对话级语音合成模型，一次推理即可生成超逼真的双人播客/情景对话音频，原生支持笑声、叹气等非语言情绪标签。 | 推荐 8GB~10GB+ 显存 | ⭐ 基础 | 双人对话 WAV 音频 | — |
 | [**Orpheus-TTS**](https://github.com/canopyai/Orpheus-TTS) ⭐6.4k | 基于 Llama-3B 底座的开源情感语音合成与零样本声音克隆框架，支持低延迟流式输出与 `<laugh>`、`<sigh>` 等丰富情绪标签。 | 推荐 8GB~12GB+ 显存 | ⭐ 基础 | 情感配音 WAV 音频 | — |
+| [**ACE-Step 1.5**](https://github.com/ACE-Music/ACE-Step-1.5) | ACE Studio 与阶跃星辰联合开源的音乐生成基础大模型，支持本地免费生成高质量无版权背景音乐（BGM）与人声歌曲，彻底规避短视频配乐版权风险。 | 推荐 8GB~12GB+ 显存 | ⭐⭐⭐ 极佳 | 无版权 BGM / 歌曲 WAV | — |
 
 <a id="foundation-models"></a>
 ## 🧠 开源底层视频生成模型
