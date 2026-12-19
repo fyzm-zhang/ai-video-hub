@@ -2,7 +2,7 @@
   "meta": {
     "name": "ai-video-hub",
     "version": "0.2.0",
-    "updated_at": "2026-12-17"
+    "updated_at": "2026-12-19"
   },
   "blueprints": [
     {
@@ -1346,8 +1346,8 @@
         "docker"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 44458,
+      "last_pushed": "2026-12-17",
       "archived": false
     },
     {
@@ -1371,8 +1371,8 @@
         "voice-clone"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 16242,
+      "last_pushed": "2026-12-14",
       "archived": false
     },
     {
@@ -1395,8 +1395,59 @@
         "comfyui"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 6513,
+      "last_pushed": "2024-09-26",
+      "archived": false
+    },
+    {
+      "id": "yt-dlp",
+      "name": "yt-dlp",
+      "repo": "yt-dlp/yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "category": "subtitles-dubbing-clipping",
+      "summary_zh": "开源全网音视频与字幕下载神器，支持 YouTube、B站等上千个平台，是海外视频二创、B-roll 采集与 AI 字幕翻译流水线的标准入口。",
+      "summary_en": "Feature-rich CLI media and subtitle downloader supporting 1,000+ sites—the standard ingestion tool for AI video repurposing and dubbing pipelines.",
+      "hardware_zh": "无卡可用（纯 CPU 命令行）",
+      "hardware_en": "No GPU required (CLI)",
+      "gpu_tier": "no-gpu",
+      "cost_zh": "完全免费（Unlicense）",
+      "cost_en": "Completely Free (Public Domain)",
+      "zh_support": "excellent",
+      "output_zh": "MP4 / 音频 / 原始字幕",
+      "output_en": "MP4 / Audio / Subtitles",
+      "tags": [
+        "no-gpu",
+        "zh-friendly",
+        "one-click"
+      ],
+      "recipe": null,
+      "stars": 216573,
+      "last_pushed": "2026-12-18",
+      "archived": false
+    },
+    {
+      "id": "moviepy",
+      "name": "MoviePy",
+      "repo": "Zulko/moviepy",
+      "url": "https://github.com/Zulko/moviepy",
+      "category": "programmatic-and-editors",
+      "summary_zh": "经典的 Python 编程式视频剪辑与合成库，支持脚本化剪切、拼接、字幕叠加、画中画与音频混音，被广泛用作 AI 视频自动化流水线的渲染引擎。",
+      "summary_en": "Popular Python library for programmatic video editing, compositing, captions, and audio mixing—widely used as the assembly layer in AI video pipelines.",
+      "hardware_zh": "无卡可用（Python + FFmpeg）",
+      "hardware_en": "No GPU required (Python + FFmpeg)",
+      "gpu_tier": "no-gpu",
+      "cost_zh": "完全免费（MIT）",
+      "cost_en": "Completely Free (MIT)",
+      "zh_support": "good",
+      "output_zh": "MP4 / GIF 成片",
+      "output_en": "MP4 / GIF Video",
+      "tags": [
+        "no-gpu",
+        "agent-mcp"
+      ],
+      "recipe": null,
+      "stars": 15349,
+      "last_pushed": "2026-08-26",
       "archived": false
     }
   ]

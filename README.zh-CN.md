@@ -4,7 +4,7 @@
 
 [English](./README.md) | **简体中文** | [🌐 在线筛选导航页](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 推荐项目 / 贡献指南](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-50-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-17-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-52-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-19-orange?style=flat-square)
 
 ---
 
@@ -23,9 +23,9 @@
 
 - [🧩 真实组合拳方案 / Workflow Blueprints (4)](#workflow-blueprints)
 - [🎬 文案 / 图文一键成片 (6)](#short-video-automation)
-- [🎙️ 口播精剪 / 字幕 / 视频翻译 (8)](#subtitles-dubbing-clipping)
+- [🎙️ 口播精剪 / 字幕 / 视频翻译 (9)](#subtitles-dubbing-clipping)
 - [🤖 AI Agent / MCP / 剪映自动化 (5)](#agent-mcp-jianying)
-- [💻 代码动效 & 开源剪辑器 (7)](#programmatic-and-editors)
+- [💻 代码动效 & 开源剪辑器 (8)](#programmatic-and-editors)
 - [🗣️ 数字人 & 嘴型同步 (5)](#digital-human-lipsync)
 - [🔊 AI 配音与声音克隆 (9)](#audio-tts-voice)
 - [🧠 开源底层视频生成模型 (10)](#foundation-models)
@@ -77,7 +77,7 @@ _输入主题、脚本或素材，全自动生成配音、字幕与成片，适�
 | [**OpenReels**](https://github.com/tsensei/OpenReels) ⭐266 | 一条 Docker 或 CLI 命令将主题自动转化为可发布短视频，实时流式展示调研、脚本、配音与渲染进度。 | 无卡可用（纯 API / Docker） | ⭐ 基础 | MP4 成片 | — |
 | [**NarratoAI**](https://github.com/linyqh/NarratoAI) ⭐12.1k | 专注“影视解说”的一站式自动化工具，利用多模态大模型理解画面、撰写解说词、自动剪辑与配音。 | 无卡可用（调用多模态 API） | ⭐⭐⭐ 极佳 | MP4 成片 | — |
 | [**StoryFlicks**](https://github.com/alecm20/story-flicks) ⭐2.6k | 一键 AI 故事短视频生成器，集成 DeepSeek/OpenAI/Ollama 文案、分镜生图、多语种 TTS 配音与字幕，支持 Docker 快速部署。 | 无卡可用（纯 API / Docker） | ⭐⭐⭐ 极佳 | MP4 故事成片 | — |
-| [**StoryDiffusion**](https://github.com/HVision-NKU/StoryDiffusion) | 南开大学开源的一贯性故事分镜与长序列视频生成框架，通过一致自注意力机制保持多镜头主角形象稳定，非常适合 AI 漫剧与绘本故事创作。 | 推荐 12GB~16GB+ 显存 | ⭐⭐ 良好 | 连贯分镜图 / 故事 MP4 | — |
+| [**StoryDiffusion**](https://github.com/HVision-NKU/StoryDiffusion) ⭐6.5k | 南开大学开源的一贯性故事分镜与长序列视频生成框架，通过一致自注意力机制保持多镜头主角形象稳定，非常适合 AI 漫剧与绘本故事创作。 | 推荐 12GB~16GB+ 显存 | ⭐⭐ 良好 | 连贯分镜图 / 故事 MP4 | — |
 
 <a id="subtitles-dubbing-clipping"></a>
 ## 🎙️ 口播精剪 / 字幕 / 视频翻译
@@ -94,6 +94,7 @@ _面向口播、播客、长视频的自动字幕对齐、多语种配音翻译�
 | [**OpenCreator (原 KrillinAI)**](https://github.com/krillinai/OpenCreator) ⭐15.1k | 全自动视频翻译、配音与多平台本地化创作工作台，支持 120+ 语种、声音克隆、智能排版与横竖屏自适应输出。 | 无卡可用（CPU / Docker / API） | ⭐⭐⭐ 极佳 | 多语种配音成片 / 字幕 | — |
 | [**Auto-Editor**](https://github.com/WyattBlue/auto-editor) ⭐6.4k | 极速命令行口播粗剪神器，按音频音量/画面动作自动切除静音气口与无效片段，并支持直接导出 Premiere、DaVinci、Final Cut 时间线。 | 无卡可用（纯 CPU 极速运行） | ⭐⭐ 良好 | 精剪 MP4 / PR·达芬奇·FCPX 时间线 | — |
 | [**WhisperX**](https://github.com/m-bain/whisperX) ⭐26.8k | 基于 Faster-Whisper 的工业级语音识别与强制对齐引擎，支持精准到毫秒的逐字时间戳与多人说话人分离，是口播动效卡点与多人口播字幕的底层基石。 | CPU 可跑 / 推荐 4GB~8GB 显存极速推理 | ⭐⭐⭐ 极佳 | 词级 JSON / SRT / VTT 字幕 | — |
+| [**yt-dlp**](https://github.com/yt-dlp/yt-dlp) ⭐216.6k | 开源全网音视频与字幕下载神器，支持 YouTube、B站等上千个平台，是海外视频二创、B-roll 采集与 AI 字幕翻译流水线的标准入口。 | 无卡可用（纯 CPU 命令行） | ⭐⭐⭐ 极佳 | MP4 / 音频 / 原始字幕 | — |
 
 <a id="agent-mcp-jianying"></a>
 ## 🤖 AI Agent / MCP / 剪映自动化
@@ -121,7 +122,8 @@ _用前端代码生成高精度动效视频，或开源替代剪映/CapCut、Com
 | [**ComfyUI-WanVideoWrapper**](https://github.com/kijai/ComfyUI-WanVideoWrapper) ⭐6.9k | ComfyUI 社区运行 Wan2.1/2.2 与 SkyReels-V2 等视频大模型的事实标准节点封装，集成量化、TeaCache 加速与显存优化。 | 需配合 ComfyUI（推荐 12GB+ 显存） | ⭐⭐ 良好 | MP4 视频片段 / ComfyUI 工作流 | — |
 | [**LosslessCut**](https://github.com/mifi/lossless-cut) ⭐47.1k | 基于 FFmpeg 的跨平台开源无损剪辑“瑞士军刀”，无需重新编码即可秒级裁切、合并、抽轨与批量导出长视频素材。 | 无卡可用（Win / macOS / Linux 桌面端） | ⭐⭐⭐ 极佳 | 无损裁切 MP4 / 音视频轨道 | — |
 | [**Video2X**](https://github.com/k4yt3x/video2x) ⭐23.1k | 开源机器学习视频超分放大与补帧框架，一键将 480p/720p 的低清或低帧率 AI 视频提升至 1080p/4K 并丝滑补帧。 | 推荐 4GB~8GB+ 显存（支持 Vulkan / CUDA / Docker） | ⭐⭐ 良好 | 超分 / 补帧高清 MP4 | — |
-| [**Manim (Community)**](https://github.com/ManimCommunity/manim) | 源自 3Blue1Brown 的开源 Python 代码动画引擎，极其适合搭配 AI 编程助手自动生成数学、算法、财经与科技科普解说动画。 | 无卡可用（纯 CPU / Python 渲染） | ⭐⭐ 良好 | 高精度 MP4 / GIF 动画 | — |
+| [**Manim (Community)**](https://github.com/ManimCommunity/manim) ⭐44.5k | 源自 3Blue1Brown 的开源 Python 代码动画引擎，极其适合搭配 AI 编程助手自动生成数学、算法、财经与科技科普解说动画。 | 无卡可用（纯 CPU / Python 渲染） | ⭐⭐ 良好 | 高精度 MP4 / GIF 动画 | — |
+| [**MoviePy**](https://github.com/Zulko/moviepy) ⭐15.3k | 经典的 Python 编程式视频剪辑与合成库，支持脚本化剪切、拼接、字幕叠加、画中画与音频混音，被广泛用作 AI 视频自动化流水线的渲染引擎。 | 无卡可用（Python + FFmpeg） | ⭐⭐ 良好 | MP4 / GIF 成片 | — |
 
 <a id="digital-human-lipsync"></a>
 ## 🗣️ 数字人 & 嘴型同步
@@ -151,7 +153,7 @@ _视频的半条命是声音。精选开源高自然度语音合成（TTS）与�
 | [**Chatterbox**](https://github.com/resemble-ai/chatterbox) ⭐28.8k | Resemble AI 开源的 MIT 协议工业级多语种 TTS 与零样本声音克隆模型，首创情绪强度/表现力控制，非常适合视频旁白与角色配音。 | 推荐 6GB~8GB+ 显存（支持 Apple Silicon / CPU） | ⭐⭐ 良好 | WAV 配音音频 | — |
 | [**Dia TTS**](https://github.com/nari-labs/dia) ⭐19.4k | Nari Labs 开源的 1.6B 对话级语音合成模型，一次推理即可生成超逼真的双人播客/情景对话音频，原生支持笑声、叹气等非语言情绪标签。 | 推荐 8GB~10GB+ 显存 | ⭐ 基础 | 双人对话 WAV 音频 | — |
 | [**Orpheus-TTS**](https://github.com/canopyai/Orpheus-TTS) ⭐6.4k | 基于 Llama-3B 底座的开源情感语音合成与零样本声音克隆框架，支持低延迟流式输出与 `<laugh>`、`<sigh>` 等丰富情绪标签。 | 推荐 8GB~12GB+ 显存 | ⭐ 基础 | 情感配音 WAV 音频 | — |
-| [**ACE-Step 1.5**](https://github.com/ACE-Music/ACE-Step-1.5) | ACE Studio 与阶跃星辰联合开源的音乐生成基础大模型，支持本地免费生成高质量无版权背景音乐（BGM）与人声歌曲，彻底规避短视频配乐版权风险。 | 推荐 8GB~12GB+ 显存 | ⭐⭐⭐ 极佳 | 无版权 BGM / 歌曲 WAV | — |
+| [**ACE-Step 1.5**](https://github.com/ACE-Music/ACE-Step-1.5) ⭐16.2k | ACE Studio 与阶跃星辰联合开源的音乐生成基础大模型，支持本地免费生成高质量无版权背景音乐（BGM）与人声歌曲，彻底规避短视频配乐版权风险。 | 推荐 8GB~12GB+ 显存 | ⭐⭐⭐ 极佳 | 无版权 BGM / 歌曲 WAV | — |
 
 <a id="foundation-models"></a>
 ## 🧠 开源底层视频生成模型
