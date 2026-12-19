@@ -1450,6 +1450,30 @@ window.AI_VIDEO_HUB_DATA = {
       "stars": 15349,
       "last_pushed": "2026-08-26",
       "archived": false
+    },
+    {
+      "id": "comfyui-ltxvideo",
+      "name": "ComfyUI-LTXVideo",
+      "repo": "Lightricks/ComfyUI-LTXVideo",
+      "url": "https://github.com/Lightricks/ComfyUI-LTXVideo",
+      "category": "programmatic-and-editors",
+      "summary_zh": "Lightricks 官方维护的 ComfyUI 节点扩展，开箱即用支持 LTX-Video 极速文/图生视频、首尾帧控制与实时分镜迭代工作流。",
+      "summary_en": "Official ComfyUI custom nodes by Lightricks for LTX-Video—supporting fast T2V/I2V, keyframe conditioning, and interactive storyboard workflows.",
+      "hardware_zh": "需配合 ComfyUI（推荐 12GB+ 显存）",
+      "hardware_en": "Requires ComfyUI (12GB+ VRAM recommended)",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（开源）",
+      "cost_en": "Completely Free (Open Source)",
+      "zh_support": "basic",
+      "output_zh": "MP4 视频片段 / ComfyUI 工作流",
+      "output_en": "MP4 Video Clip / ComfyUI Workflow",
+      "tags": [
+        "comfyui"
+      ],
+      "recipe": null,
+      "stars": 4338,
+      "last_pushed": "2026-11-12",
+      "archived": false
     }
   ]
 };

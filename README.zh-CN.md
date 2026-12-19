@@ -4,7 +4,7 @@
 
 [English](./README.md) | **简体中文** | [🌐 在线筛选导航页](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 推荐项目 / 贡献指南](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-52-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-19-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-53-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-19-orange?style=flat-square)
 
 ---
 
@@ -25,7 +25,7 @@
 - [🎬 文案 / 图文一键成片 (6)](#short-video-automation)
 - [🎙️ 口播精剪 / 字幕 / 视频翻译 (9)](#subtitles-dubbing-clipping)
 - [🤖 AI Agent / MCP / 剪映自动化 (5)](#agent-mcp-jianying)
-- [💻 代码动效 & 开源剪辑器 (8)](#programmatic-and-editors)
+- [💻 代码动效 & 开源剪辑器 (9)](#programmatic-and-editors)
 - [🗣️ 数字人 & 嘴型同步 (5)](#digital-human-lipsync)
 - [🔊 AI 配音与声音克隆 (9)](#audio-tts-voice)
 - [🧠 开源底层视频生成模型 (10)](#foundation-models)
@@ -124,6 +124,7 @@ _用前端代码生成高精度动效视频，或开源替代剪映/CapCut、Com
 | [**Video2X**](https://github.com/k4yt3x/video2x) ⭐23.1k | 开源机器学习视频超分放大与补帧框架，一键将 480p/720p 的低清或低帧率 AI 视频提升至 1080p/4K 并丝滑补帧。 | 推荐 4GB~8GB+ 显存（支持 Vulkan / CUDA / Docker） | ⭐⭐ 良好 | 超分 / 补帧高清 MP4 | — |
 | [**Manim (Community)**](https://github.com/ManimCommunity/manim) ⭐44.5k | 源自 3Blue1Brown 的开源 Python 代码动画引擎，极其适合搭配 AI 编程助手自动生成数学、算法、财经与科技科普解说动画。 | 无卡可用（纯 CPU / Python 渲染） | ⭐⭐ 良好 | 高精度 MP4 / GIF 动画 | — |
 | [**MoviePy**](https://github.com/Zulko/moviepy) ⭐15.3k | 经典的 Python 编程式视频剪辑与合成库，支持脚本化剪切、拼接、字幕叠加、画中画与音频混音，被广泛用作 AI 视频自动化流水线的渲染引擎。 | 无卡可用（Python + FFmpeg） | ⭐⭐ 良好 | MP4 / GIF 成片 | — |
+| [**ComfyUI-LTXVideo**](https://github.com/Lightricks/ComfyUI-LTXVideo) ⭐4.3k | Lightricks 官方维护的 ComfyUI 节点扩展，开箱即用支持 LTX-Video 极速文/图生视频、首尾帧控制与实时分镜迭代工作流。 | 需配合 ComfyUI（推荐 12GB+ 显存） | ⭐ 基础 | MP4 视频片段 / ComfyUI 工作流 | — |
 
 <a id="digital-human-lipsync"></a>
 ## 🗣️ 数字人 & 嘴型同步
