@@ -4,7 +4,7 @@
 
 [English](./README.md) | **简体中文** | [🌐 在线筛选导航页](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 推荐项目 / 贡献指南](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-53-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-19-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-55-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-20-orange?style=flat-square)
 
 ---
 
@@ -26,8 +26,8 @@
 - [🎙️ 口播精剪 / 字幕 / 视频翻译 (9)](#subtitles-dubbing-clipping)
 - [🤖 AI Agent / MCP / 剪映自动化 (5)](#agent-mcp-jianying)
 - [💻 代码动效 & 开源剪辑器 (9)](#programmatic-and-editors)
-- [🗣️ 数字人 & 嘴型同步 (5)](#digital-human-lipsync)
-- [🔊 AI 配音与声音克隆 (9)](#audio-tts-voice)
+- [🗣️ 数字人 & 嘴型同步 (6)](#digital-human-lipsync)
+- [🔊 AI 配音与声音克隆 (10)](#audio-tts-voice)
 - [🧠 开源底层视频生成模型 (10)](#foundation-models)
 - [🚀 一键启动食谱 (`recipes/`)](#-一键启动食谱-recipes)
 - [🛠️ 如何参与贡献](#️-如何参与贡献)
@@ -138,6 +138,7 @@ _让静态人像开口说话或精准对齐口播音频嘴型，适合虚拟主�
 | [**EchoMimicV2**](https://github.com/antgroup/echomimic_v2) ⭐4.7k | 蚂蚁集团开源的音频驱动半身数字人框架，可根据口播音频同步生成自然的表情、嘴型与手势动作。 | 推荐 12GB+ 显存 | ⭐⭐⭐ 极佳 | MP4 半身数字人视频 | — |
 | [**LatentSync**](https://github.com/bytedance/LatentSync) ⭐6.4k | 字节跳动开源的高清音频驱动对口型框架，基于潜在扩散模型端到端生成精准唇形与面部细节，支持 512x512 高清嘴部渲染。 | 推荐 8GB~12GB+ 显存 | ⭐⭐⭐ 极佳 | 对口型 MP4 成片 | — |
 | [**HunyuanVideo-Avatar**](https://github.com/Tencent-Hunyuan/HunyuanVideo-Avatar) ⭐2.2k | 腾讯混元开源的音频驱动高保真数字人生成框架，支持多角色对话视频、音频情绪控制与高度一致的人物形象保持。 | 推荐 16GB~24GB+ 显存（支持 TeaCache 加速） | ⭐⭐⭐ 极佳 | 高保真数字人 MP4 | — |
+| [**InfiniteTalk**](https://github.com/MeiGen-AI/InfiniteTalk) ⭐8.6k | 美团 MeiGen 开源的无限时长音频驱动数字人框架，长视频中依然保持精准嘴型、表情与身体动作一致，适合长口播与播客虚拟主播。 | 推荐 16GB~24GB+ 显存（支持量化 / ComfyUI） | ⭐⭐⭐ 极佳 | 长时数字人口播 MP4 | — |
 
 <a id="audio-tts-voice"></a>
 ## 🔊 AI 配音与声音克隆
@@ -155,6 +156,7 @@ _视频的半条命是声音。精选开源高自然度语音合成（TTS）与�
 | [**Dia TTS**](https://github.com/nari-labs/dia) ⭐19.4k | Nari Labs 开源的 1.6B 对话级语音合成模型，一次推理即可生成超逼真的双人播客/情景对话音频，原生支持笑声、叹气等非语言情绪标签。 | 推荐 8GB~10GB+ 显存 | ⭐ 基础 | 双人对话 WAV 音频 | — |
 | [**Orpheus-TTS**](https://github.com/canopyai/Orpheus-TTS) ⭐6.4k | 基于 Llama-3B 底座的开源情感语音合成与零样本声音克隆框架，支持低延迟流式输出与 `<laugh>`、`<sigh>` 等丰富情绪标签。 | 推荐 8GB~12GB+ 显存 | ⭐ 基础 | 情感配音 WAV 音频 | — |
 | [**ACE-Step 1.5**](https://github.com/ACE-Music/ACE-Step-1.5) ⭐16.2k | ACE Studio 与阶跃星辰联合开源的音乐生成基础大模型，支持本地免费生成高质量无版权背景音乐（BGM）与人声歌曲，彻底规避短视频配乐版权风险。 | 推荐 8GB~12GB+ 显存 | ⭐⭐⭐ 极佳 | 无版权 BGM / 歌曲 WAV | — |
+| [**MMAudio**](https://github.com/hkchengrex/MMAudio) ⭐2.4k | CVPR 2025 开源视频转音频模型：读取画面内容自动生成精准同步的音效与环境音，为无声 AI 视频一键补上拟音。 | 推荐 6GB~8GB+ 显存 | ⭐⭐ 良好 | 同步音效 WAV / 配音效 MP4 | — |
 
 <a id="foundation-models"></a>
 ## 🧠 开源底层视频生成模型

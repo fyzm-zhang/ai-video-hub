@@ -4,7 +4,7 @@
 
 **English** | [简体中文](./README.zh-CN.md) | [🌐 Interactive Web Catalog](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 Contributing](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-53-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-19-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-55-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-20-orange?style=flat-square)
 
 ---
 
@@ -26,8 +26,8 @@
 - [🎙️ Subtitles, Dubbing & Clipping (9)](#subtitles-dubbing-clipping)
 - [🤖 Agent Skills, MCP & CapCut/Jianying (5)](#agent-mcp-jianying)
 - [💻 Programmatic Video & Open Editors (9)](#programmatic-and-editors)
-- [🗣️ Digital Humans & Lip-Sync (5)](#digital-human-lipsync)
-- [🔊 AI Voice, TTS & Cloning (9)](#audio-tts-voice)
+- [🗣️ Digital Humans & Lip-Sync (6)](#digital-human-lipsync)
+- [🔊 AI Voice, TTS & Cloning (10)](#audio-tts-voice)
 - [🧠 Open-Weight Video Models (10)](#foundation-models)
 - [🚀 Ready-to-Run Recipes (`recipes/`)](#-ready-to-run-recipes-recipes)
 - [🛠️ Contributing](#️-contributing)
@@ -138,6 +138,7 @@ _Portrait animation and real-time audio-driven lip-synchronization for talking-h
 | [**EchoMimicV2**](https://github.com/antgroup/echomimic_v2) ⭐4.7k | Ant Group's open-source audio-driven half-body portrait animation model generating synced lip movements, facial expressions, and hand gestures. | 12GB+ VRAM recommended | MP4 Talking Avatar | — |
 | [**LatentSync**](https://github.com/bytedance/LatentSync) ⭐6.4k | ByteDance's end-to-end audio-conditioned latent diffusion framework for crisp, high-resolution video lip-synchronization. | 8GB–12GB+ VRAM recommended | Lip-Synced MP4 | — |
 | [**HunyuanVideo-Avatar**](https://github.com/Tencent-Hunyuan/HunyuanVideo-Avatar) ⭐2.2k | Tencent's audio-driven high-fidelity digital human model supporting multi-character dialogue, emotion control, and strong identity consistency. | 16GB–24GB+ VRAM recommended (TeaCache supported) | High-Fidelity Avatar MP4 | — |
+| [**InfiniteTalk**](https://github.com/MeiGen-AI/InfiniteTalk) ⭐8.6k | Unlimited-length audio-driven talking video framework with accurate lip-sync and consistent expressions and body motion for long-form content. | 16GB–24GB+ VRAM recommended (quantized / ComfyUI) | Long-Form Talking Avatar MP4 | — |
 
 <a id="audio-tts-voice"></a>
 ## 🔊 AI Voice, TTS & Cloning
@@ -155,6 +156,7 @@ _Great audio makes great video. Open-source neural TTS, emotional speech synthes
 | [**Dia TTS**](https://github.com/nari-labs/dia) ⭐19.4k | Nari Labs' 1.6B open-weight TTS model generating ultra-realistic multi-speaker dialogue in a single pass with non-verbal cues like laughter and sighs. | 8GB–10GB+ VRAM recommended | Multi-Speaker WAV Audio | — |
 | [**Orpheus-TTS**](https://github.com/canopyai/Orpheus-TTS) ⭐6.4k | Llama-3B-based open-source emotive TTS and zero-shot voice cloning system with streaming low-latency inference and expressive tags. | 8GB–12GB+ VRAM recommended | Emotive WAV Audio | — |
 | [**ACE-Step 1.5**](https://github.com/ACE-Music/ACE-Step-1.5) ⭐16.2k | Open-source music generation foundation model co-developed by ACE Studio and StepFun—ideal for generating royalty-free BGM and soundtracks locally. | 8GB–12GB+ VRAM recommended | Royalty-Free BGM / Song WAV | — |
+| [**MMAudio**](https://github.com/hkchengrex/MMAudio) ⭐2.4k | CVPR 2025 video-to-audio model that generates tightly synchronized sound effects and ambience for silent AI-generated clips. | 6GB–8GB+ VRAM recommended | Synced SFX WAV / MP4 | — |
 
 <a id="foundation-models"></a>
 ## 🧠 Open-Weight Video Models

@@ -2,7 +2,7 @@
   "meta": {
     "name": "ai-video-hub",
     "version": "0.2.0",
-    "updated_at": "2026-12-19"
+    "updated_at": "2026-12-20"
   },
   "blueprints": [
     {
@@ -1472,6 +1472,55 @@
       "recipe": null,
       "stars": 4338,
       "last_pushed": "2026-11-12",
+      "archived": false
+    },
+    {
+      "id": "mmaudio",
+      "name": "MMAudio",
+      "repo": "hkchengrex/MMAudio",
+      "url": "https://github.com/hkchengrex/MMAudio",
+      "category": "audio-tts-voice",
+      "summary_zh": "CVPR 2025 开源视频转音频模型：读取画面内容自动生成精准同步的音效与环境音，为无声 AI 视频一键补上拟音。",
+      "summary_en": "CVPR 2025 video-to-audio model that generates tightly synchronized sound effects and ambience for silent AI-generated clips.",
+      "hardware_zh": "推荐 6GB~8GB+ 显存",
+      "hardware_en": "6GB–8GB+ VRAM recommended",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（本地推理）",
+      "cost_en": "Completely Free (local)",
+      "zh_support": "good",
+      "output_zh": "同步音效 WAV / 配音效 MP4",
+      "output_en": "Synced SFX WAV / MP4",
+      "tags": [
+        "comfyui"
+      ],
+      "recipe": null,
+      "stars": 2409,
+      "last_pushed": "2026-02-23",
+      "archived": false
+    },
+    {
+      "id": "infinitetalk",
+      "name": "InfiniteTalk",
+      "repo": "MeiGen-AI/InfiniteTalk",
+      "url": "https://github.com/MeiGen-AI/InfiniteTalk",
+      "category": "digital-human-lipsync",
+      "summary_zh": "美团 MeiGen 开源的无限时长音频驱动数字人框架，长视频中依然保持精准嘴型、表情与身体动作一致，适合长口播与播客虚拟主播。",
+      "summary_en": "Unlimited-length audio-driven talking video framework with accurate lip-sync and consistent expressions and body motion for long-form content.",
+      "hardware_zh": "推荐 16GB~24GB+ 显存（支持量化 / ComfyUI）",
+      "hardware_en": "16GB–24GB+ VRAM recommended (quantized / ComfyUI)",
+      "gpu_tier": "high-gpu",
+      "cost_zh": "开源免费（本地推理）",
+      "cost_en": "Open-Weight (local)",
+      "zh_support": "excellent",
+      "output_zh": "长时数字人口播 MP4",
+      "output_en": "Long-Form Talking Avatar MP4",
+      "tags": [
+        "zh-friendly",
+        "comfyui"
+      ],
+      "recipe": null,
+      "stars": 8560,
+      "last_pushed": "2026-05-22",
       "archived": false
     }
   ]
