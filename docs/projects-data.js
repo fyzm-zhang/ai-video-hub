@@ -3,7 +3,7 @@ window.AI_VIDEO_HUB_DATA = {
   "meta": {
     "name": "ai-video-hub",
     "version": "0.2.0",
-    "updated_at": "2026-12-20"
+    "updated_at": "2026-12-21"
   },
   "blueprints": [
     {
@@ -166,8 +166,8 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": "recipes/money-printer-turbo/README.md",
-      "stars": 149166,
-      "last_pushed": "2026-12-14",
+      "stars": 150022,
+      "last_pushed": "2026-12-21",
       "archived": false
     },
     {
@@ -191,7 +191,7 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 8262,
+      "stars": 8276,
       "last_pushed": "2025-02-10",
       "archived": false
     },
@@ -217,7 +217,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 266,
+      "stars": 275,
       "last_pushed": "2026-04-10",
       "archived": false
     },
@@ -243,7 +243,7 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 12099,
+      "stars": 12161,
       "last_pushed": "2026-10-24",
       "archived": false
     },
@@ -269,8 +269,8 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": "recipes/videolingo-quick-start/README.md",
-      "stars": 19630,
-      "last_pushed": "2026-11-13",
+      "stars": 19730,
+      "last_pushed": "2026-12-17",
       "archived": false
     },
     {
@@ -295,8 +295,8 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 20085,
-      "last_pushed": "2026-12-14",
+      "stars": 20154,
+      "last_pushed": "2026-12-20",
       "archived": false
     },
     {
@@ -320,8 +320,8 @@ window.AI_VIDEO_HUB_DATA = {
         "zh-friendly"
       ],
       "recipe": null,
-      "stars": 6703,
-      "last_pushed": "2026-12-14",
+      "stars": 6719,
+      "last_pushed": "2026-12-21",
       "archived": false
     },
     {
@@ -370,8 +370,8 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": null,
-      "stars": 87573,
-      "last_pushed": "2026-12-11",
+      "stars": 90055,
+      "last_pushed": "2026-12-18",
       "archived": false
     },
     {
@@ -395,7 +395,7 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": null,
-      "stars": 4,
+      "stars": 5,
       "last_pushed": "2026-06-23",
       "archived": false
     },
@@ -448,7 +448,7 @@ window.AI_VIDEO_HUB_DATA = {
         "jianying"
       ],
       "recipe": null,
-      "stars": 127,
+      "stars": 114,
       "last_pushed": "2026-12-11",
       "archived": false
     },
@@ -474,8 +474,8 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": "recipes/remotion-starter/README.md",
-      "stars": 79470,
-      "last_pushed": "2026-12-14",
+      "stars": 80587,
+      "last_pushed": "2026-12-20",
       "archived": false
     },
     {
@@ -498,7 +498,7 @@ window.AI_VIDEO_HUB_DATA = {
         "no-gpu"
       ],
       "recipe": null,
-      "stars": 100445,
+      "stars": 100778,
       "last_pushed": "2026-09-24",
       "archived": false
     },
@@ -522,8 +522,8 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 1963,
-      "last_pushed": "2026-11-24",
+      "stars": 1971,
+      "last_pushed": "2026-12-17",
       "archived": false
     },
     {
@@ -547,7 +547,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 19763,
+      "stars": 19814,
       "last_pushed": "2026-06-01",
       "archived": false
     },
@@ -571,8 +571,8 @@ window.AI_VIDEO_HUB_DATA = {
         "zh-friendly"
       ],
       "recipe": null,
-      "stars": 7228,
-      "last_pushed": "2026-11-30",
+      "stars": 7283,
+      "last_pushed": "2026-12-17",
       "archived": false
     },
     {
@@ -596,7 +596,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 17643,
+      "stars": 17766,
       "last_pushed": "2026-03-05",
       "archived": false
     },
@@ -621,7 +621,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 12899,
+      "stars": 12951,
       "last_pushed": "2026-10-08",
       "archived": false
     },
@@ -645,7 +645,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 11693,
+      "stars": 11781,
       "last_pushed": "2026-11-02",
       "archived": false
     },
@@ -670,7 +670,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 13378,
+      "stars": 13412,
       "last_pushed": "2025-11-04",
       "archived": false
     },
@@ -694,7 +694,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 29984,
+      "stars": 30004,
       "last_pushed": "2026-04-09",
       "archived": false
     },
@@ -720,7 +720,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 34158,
+      "stars": 34254,
       "last_pushed": "2026-12-07",
       "archived": false
     },
@@ -746,7 +746,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 24753,
+      "stars": 24817,
       "last_pushed": "2026-12-11",
       "archived": false
     },
@@ -771,8 +771,8 @@ window.AI_VIDEO_HUB_DATA = {
         "voice-clone"
       ],
       "recipe": null,
-      "stars": 15752,
-      "last_pushed": "2026-12-08",
+      "stars": 15787,
+      "last_pushed": "2026-12-18",
       "archived": false
     },
     {
@@ -797,7 +797,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 221,
+      "stars": 289,
       "last_pushed": "2026-11-11",
       "archived": false
     },
@@ -822,7 +822,7 @@ window.AI_VIDEO_HUB_DATA = {
         "voice-clone"
       ],
       "recipe": null,
-      "stars": 10802,
+      "stars": 10939,
       "last_pushed": "2025-08-06",
       "archived": false
     },
@@ -846,7 +846,7 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 17451,
+      "stars": 17498,
       "last_pushed": "2025-10-16",
       "archived": false
     },
@@ -873,7 +873,7 @@ window.AI_VIDEO_HUB_DATA = {
         "docker"
       ],
       "recipe": null,
-      "stars": 2621,
+      "stars": 2622,
       "last_pushed": "2025-03-12",
       "archived": false
     },
@@ -897,7 +897,7 @@ window.AI_VIDEO_HUB_DATA = {
         "zh-friendly"
       ],
       "recipe": null,
-      "stars": 4701,
+      "stars": 4705,
       "last_pushed": "2026-11-17",
       "archived": false
     },
@@ -923,7 +923,7 @@ window.AI_VIDEO_HUB_DATA = {
         "one-click"
       ],
       "recipe": null,
-      "stars": 16791,
+      "stars": 16832,
       "last_pushed": "2026-09-12",
       "archived": false
     },
@@ -947,7 +947,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 6856,
+      "stars": 6877,
       "last_pushed": "2026-11-13",
       "archived": false
     },
@@ -972,7 +972,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 7872,
+      "stars": 7887,
       "last_pushed": "2026-01-29",
       "archived": false
     },
@@ -997,7 +997,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 19898,
+      "stars": 20415,
       "last_pushed": "2026-09-21",
       "archived": false
     },
@@ -1022,7 +1022,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 6404,
+      "stars": 6422,
       "last_pushed": "2025-06-20",
       "archived": false
     },
@@ -1050,8 +1050,8 @@ window.AI_VIDEO_HUB_DATA = {
         "voice-clone"
       ],
       "recipe": null,
-      "stars": 15078,
-      "last_pushed": "2026-12-11",
+      "stars": 15148,
+      "last_pushed": "2026-12-21",
       "archived": false
     },
     {
@@ -1074,7 +1074,7 @@ window.AI_VIDEO_HUB_DATA = {
         "voice-clone"
       ],
       "recipe": null,
-      "stars": 28759,
+      "stars": 29048,
       "last_pushed": "2026-11-04",
       "archived": false
     },
@@ -1098,7 +1098,7 @@ window.AI_VIDEO_HUB_DATA = {
         "zh-friendly"
       ],
       "recipe": null,
-      "stars": 2236,
+      "stars": 2238,
       "last_pushed": "2025-12-16",
       "archived": false
     },
@@ -1122,7 +1122,7 @@ window.AI_VIDEO_HUB_DATA = {
         "zh-friendly"
       ],
       "recipe": null,
-      "stars": 3188,
+      "stars": 3187,
       "last_pushed": "2025-03-17",
       "archived": false
     },
@@ -1147,7 +1147,7 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": 4097,
+      "stars": 4103,
       "last_pushed": "2025-10-17",
       "archived": false
     },
@@ -1171,7 +1171,7 @@ window.AI_VIDEO_HUB_DATA = {
         "voice-clone"
       ],
       "recipe": null,
-      "stars": 19448,
+      "stars": 19447,
       "last_pushed": "2025-11-19",
       "archived": false
     },
@@ -1195,7 +1195,7 @@ window.AI_VIDEO_HUB_DATA = {
         "voice-clone"
       ],
       "recipe": null,
-      "stars": 6432,
+      "stars": 6439,
       "last_pushed": "2025-12-05",
       "archived": false
     },
