@@ -72,7 +72,7 @@ _输入主题、脚本或素材，全自动生成配音、字幕与成片，适�
 
 | 项目 | 一句话简介 | 硬件门槛 | 中文支持 | 输出形态 | 启动食谱 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [**MoneyPrinterTurbo**](https://github.com/harry0703/MoneyPrinterTurbo) ⭐150.0k | 输入一个关键词或主题，自动生成文案、匹配高清素材、配音与字幕，一键输出横/竖屏短视频。 | 无卡可用（纯 API / CPU） | ⭐⭐⭐ 极佳 | MP4 成片 | [🚀 食谱](./recipes/money-printer-turbo/README.md) |
+| [**MoneyPrinterTurbo**](https://github.com/harry0703/MoneyPrinterTurbo) ⭐150.1k | 输入一个关键词或主题，自动生成文案、匹配高清素材、配音与字幕，一键输出横/竖屏短视频。 | 无卡可用（纯 API / CPU） | ⭐⭐⭐ 极佳 | MP4 成片 | [🚀 食谱](./recipes/money-printer-turbo/README.md) |
 | [**ShortGPT**](https://github.com/RayVentura/ShortGPT) ⭐8.3k | 面向 TikTok / YouTube Shorts / Reels 的自动化视频生成框架，支持多语言配音与素材检索。 | 无卡可用（纯 API / CPU） | ⭐⭐ 良好 | MP4 成片 | — |
 | [**OpenReels**](https://github.com/tsensei/OpenReels) ⭐275 | 一条 Docker 或 CLI 命令将主题自动转化为可发布短视频，实时流式展示调研、脚本、配音与渲染进度。 | 无卡可用（纯 API / Docker） | ⭐ 基础 | MP4 成片 | — |
 | [**NarratoAI**](https://github.com/linyqh/NarratoAI) ⭐12.2k | 专注“影视解说”的一站式自动化工具，利用多模态大模型理解画面、撰写解说词、自动剪辑与配音。 | 无卡可用（调用多模态 API） | ⭐⭐⭐ 极佳 | MP4 成片 | — |
@@ -91,10 +91,10 @@ _面向口播、播客、长视频的自动字幕对齐、多语种配音翻译�
 | [**FunClip**](https://github.com/modelscope/FunClip) ⭐6.7k | 阿里通义开源的自动化视频剪辑工具，集成 FunASR 中文高精度识别，支持按文字、说话人或 LLM 智能切片。 | CPU 可跑 / 8GB 显存更流畅 | ⭐⭐⭐ 极佳 | 切片成片 / SRT 字幕 | — |
 | [**ai-video-editor**](https://github.com/ChinmayBhattt/ai-video-editor) | 基于 faster-whisper 与 FFmpeg 的本地口播剪辑技能工具，自动去除静音气口、口误片段并同步字幕。 | 无卡可用（CPU / Apple Silicon 均可） | ⭐⭐ 良好 | 精剪 MP4 | — |
 | [**VideoCaptioner（卡卡字幕助手）**](https://github.com/WEIFENG2333/VideoCaptioner) ⭐16.8k | 基于大语言模型的开源智能字幕助手，全自动完成语音识别、语义断句、错别字校正、多语种翻译与高颜值字幕压制。 | 无卡可用（支持 CPU / 在线接口 / GPU） | ⭐⭐⭐ 极佳 | ASS / SRT 字幕 / 压制 MP4 | — |
-| [**OpenCreator (原 KrillinAI)**](https://github.com/krillinai/OpenCreator) ⭐15.1k | 全自动视频翻译、配音与多平台本地化创作工作台，支持 120+ 语种、声音克隆、智能排版与横竖屏自适应输出。 | 无卡可用（CPU / Docker / API） | ⭐⭐⭐ 极佳 | 多语种配音成片 / 字幕 | — |
-| [**Auto-Editor**](https://github.com/WyattBlue/auto-editor) ⭐6.4k | 极速命令行口播粗剪神器，按音频音量/画面动作自动切除静音气口与无效片段，并支持直接导出 Premiere、DaVinci、Final Cut 时间线。 | 无卡可用（纯 CPU 极速运行） | ⭐⭐ 良好 | 精剪 MP4 / PR·达芬奇·FCPX 时间线 | — |
-| [**WhisperX**](https://github.com/m-bain/whisperX) ⭐26.8k | 基于 Faster-Whisper 的工业级语音识别与强制对齐引擎，支持精准到毫秒的逐字时间戳与多人说话人分离，是口播动效卡点与多人口播字幕的底层基石。 | CPU 可跑 / 推荐 4GB~8GB 显存极速推理 | ⭐⭐⭐ 极佳 | 词级 JSON / SRT / VTT 字幕 | — |
-| [**yt-dlp**](https://github.com/yt-dlp/yt-dlp) ⭐216.6k | 开源全网音视频与字幕下载神器，支持 YouTube、B站等上千个平台，是海外视频二创、B-roll 采集与 AI 字幕翻译流水线的标准入口。 | 无卡可用（纯 CPU 命令行） | ⭐⭐⭐ 极佳 | MP4 / 音频 / 原始字幕 | — |
+| [**OpenCreator (原 KrillinAI)**](https://github.com/krillinai/OpenCreator) ⭐15.2k | 全自动视频翻译、配音与多平台本地化创作工作台，支持 120+ 语种、声音克隆、智能排版与横竖屏自适应输出。 | 无卡可用（CPU / Docker / API） | ⭐⭐⭐ 极佳 | 多语种配音成片 / 字幕 | — |
+| [**Auto-Editor**](https://github.com/WyattBlue/auto-editor) ⭐6.5k | 极速命令行口播粗剪神器，按音频音量/画面动作自动切除静音气口与无效片段，并支持直接导出 Premiere、DaVinci、Final Cut 时间线。 | 无卡可用（纯 CPU 极速运行） | ⭐⭐ 良好 | 精剪 MP4 / PR·达芬奇·FCPX 时间线 | — |
+| [**WhisperX**](https://github.com/m-bain/whisperX) ⭐27.0k | 基于 Faster-Whisper 的工业级语音识别与强制对齐引擎，支持精准到毫秒的逐字时间戳与多人说话人分离，是口播动效卡点与多人口播字幕的底层基石。 | CPU 可跑 / 推荐 4GB~8GB 显存极速推理 | ⭐⭐⭐ 极佳 | 词级 JSON / SRT / VTT 字幕 | — |
+| [**yt-dlp**](https://github.com/yt-dlp/yt-dlp) ⭐217.2k | 开源全网音视频与字幕下载神器，支持 YouTube、B站等上千个平台，是海外视频二创、B-roll 采集与 AI 字幕翻译流水线的标准入口。 | 无卡可用（纯 CPU 命令行） | ⭐⭐⭐ 极佳 | MP4 / 音频 / 原始字幕 | — |
 
 <a id="agent-mcp-jianying"></a>
 ## 🤖 AI Agent / MCP / 剪映自动化
@@ -120,10 +120,10 @@ _用前端代码生成高精度动效视频，或开源替代剪映/CapCut、Com
 | [**OpenCut**](https://github.com/OpenCut-app/OpenCut) ⭐100.8k | 开源免费、注重隐私的 CapCut / 剪映替代剪辑器，支持 Web 端与桌面端多轨时间线剪辑，无水印、无订阅限制。 | 无卡可用（现代浏览器即可） | ⭐⭐ 良好 | MP4 成片 / 工程文件 | — |
 | [**ComfyUI-VideoHelperSuite**](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) ⭐2.0k | ComfyUI 视频工作流的必备节点套件，支持视频抽帧、合并、音画同步与批量编码，是本地节点流编排的基石。 | 需配合 ComfyUI（推荐 12GB+ 显存） | ⭐⭐ 良好 | MP4 / GIF / 帧序列 | — |
 | [**ComfyUI-WanVideoWrapper**](https://github.com/kijai/ComfyUI-WanVideoWrapper) ⭐6.9k | ComfyUI 社区运行 Wan2.1/2.2 与 SkyReels-V2 等视频大模型的事实标准节点封装，集成量化、TeaCache 加速与显存优化。 | 需配合 ComfyUI（推荐 12GB+ 显存） | ⭐⭐ 良好 | MP4 视频片段 / ComfyUI 工作流 | — |
-| [**LosslessCut**](https://github.com/mifi/lossless-cut) ⭐47.1k | 基于 FFmpeg 的跨平台开源无损剪辑“瑞士军刀”，无需重新编码即可秒级裁切、合并、抽轨与批量导出长视频素材。 | 无卡可用（Win / macOS / Linux 桌面端） | ⭐⭐⭐ 极佳 | 无损裁切 MP4 / 音视频轨道 | — |
-| [**Video2X**](https://github.com/k4yt3x/video2x) ⭐23.1k | 开源机器学习视频超分放大与补帧框架，一键将 480p/720p 的低清或低帧率 AI 视频提升至 1080p/4K 并丝滑补帧。 | 推荐 4GB~8GB+ 显存（支持 Vulkan / CUDA / Docker） | ⭐⭐ 良好 | 超分 / 补帧高清 MP4 | — |
-| [**Manim (Community)**](https://github.com/ManimCommunity/manim) ⭐44.5k | 源自 3Blue1Brown 的开源 Python 代码动画引擎，极其适合搭配 AI 编程助手自动生成数学、算法、财经与科技科普解说动画。 | 无卡可用（纯 CPU / Python 渲染） | ⭐⭐ 良好 | 高精度 MP4 / GIF 动画 | — |
-| [**MoviePy**](https://github.com/Zulko/moviepy) ⭐15.3k | 经典的 Python 编程式视频剪辑与合成库，支持脚本化剪切、拼接、字幕叠加、画中画与音频混音，被广泛用作 AI 视频自动化流水线的渲染引擎。 | 无卡可用（Python + FFmpeg） | ⭐⭐ 良好 | MP4 / GIF 成片 | — |
+| [**LosslessCut**](https://github.com/mifi/lossless-cut) ⭐47.4k | 基于 FFmpeg 的跨平台开源无损剪辑“瑞士军刀”，无需重新编码即可秒级裁切、合并、抽轨与批量导出长视频素材。 | 无卡可用（Win / macOS / Linux 桌面端） | ⭐⭐⭐ 极佳 | 无损裁切 MP4 / 音视频轨道 | — |
+| [**Video2X**](https://github.com/k4yt3x/video2x) ⭐23.2k | 开源机器学习视频超分放大与补帧框架，一键将 480p/720p 的低清或低帧率 AI 视频提升至 1080p/4K 并丝滑补帧。 | 推荐 4GB~8GB+ 显存（支持 Vulkan / CUDA / Docker） | ⭐⭐ 良好 | 超分 / 补帧高清 MP4 | — |
+| [**Manim (Community)**](https://github.com/ManimCommunity/manim) ⭐44.6k | 源自 3Blue1Brown 的开源 Python 代码动画引擎，极其适合搭配 AI 编程助手自动生成数学、算法、财经与科技科普解说动画。 | 无卡可用（纯 CPU / Python 渲染） | ⭐⭐ 良好 | 高精度 MP4 / GIF 动画 | — |
+| [**MoviePy**](https://github.com/Zulko/moviepy) ⭐15.4k | 经典的 Python 编程式视频剪辑与合成库，支持脚本化剪切、拼接、字幕叠加、画中画与音频混音，被广泛用作 AI 视频自动化流水线的渲染引擎。 | 无卡可用（Python + FFmpeg） | ⭐⭐ 良好 | MP4 / GIF 成片 | — |
 | [**ComfyUI-LTXVideo**](https://github.com/Lightricks/ComfyUI-LTXVideo) ⭐4.3k | Lightricks 官方维护的 ComfyUI 节点扩展，开箱即用支持 LTX-Video 极速文/图生视频、首尾帧控制与实时分镜迭代工作流。 | 需配合 ComfyUI（推荐 12GB+ 显存） | ⭐ 基础 | MP4 视频片段 / ComfyUI 工作流 | — |
 
 <a id="digital-human-lipsync"></a>
@@ -150,12 +150,12 @@ _视频的半条命是声音。精选开源高自然度语音合成（TTS）与�
 | [**Fish Speech**](https://github.com/fishaudio/fish-speech) ⭐34.3k | 目前口碑顶级的开源多语种 TTS 与零样本声音克隆框架，中英日等语种自然度极高，适合高质量口播与解说配音。 | 推荐 8GB+ 显存（支持 Apple Silicon / CPU） | ⭐⭐⭐ 极佳 | WAV / MP3 配音 | — |
 | [**CosyVoice**](https://github.com/QwenAudio/CosyVoice) ⭐24.8k | 阿里通义实验室开源的多语种语音生成大模型，支持零样本声音克隆、跨语种合成以及自然语言指令控制情绪与方言。 | 推荐 8GB+ 显存 | ⭐⭐⭐ 极佳 | WAV 配音音频 | — |
 | [**F5-TTS**](https://github.com/SWivid/F5-TTS) ⭐15.8k | 基于流匹配与 DiT 架构的非自回归语音合成模型，零样本声音克隆速度快、吞字少，非常适合中英文解说配音。 | 推荐 6GB~8GB+ 显存（CPU 可跑） | ⭐⭐⭐ 极佳 | WAV 配音音频 | — |
-| [**GPT-SoVITS**](https://github.com/RVC-Boss/GPT-SoVITS) ⭐289 | 开源社区生态最成熟的少样本声音克隆与语音转换 WebUI，仅需 5 秒参考或 1 分钟微调即可克隆逼真个人/角色音色。 | 推荐 6GB~8GB+ 显存（推理支持 CPU） | ⭐⭐⭐ 极佳 | WAV 配音音频 / 定制音色模型 | — |
+| [**GPT-SoVITS**](https://github.com/RVC-Boss/GPT-SoVITS) ⭐290 | 开源社区生态最成熟的少样本声音克隆与语音转换 WebUI，仅需 5 秒参考或 1 分钟微调即可克隆逼真个人/角色音色。 | 推荐 6GB~8GB+ 显存（推理支持 CPU） | ⭐⭐⭐ 极佳 | WAV 配音音频 / 定制音色模型 | — |
 | [**Kokoro-82M**](https://github.com/hexgrad/kokoro) ⭐10.9k | 仅 8200 万参数的超轻量开源 TTS 模型，无独立显卡仅靠普通 CPU 也能极速离线生成接近商业级的自然语音。 | 无卡可用（CPU 极速推理） | ⭐⭐ 良好 | WAV 配音音频 | — |
-| [**Chatterbox**](https://github.com/resemble-ai/chatterbox) ⭐29.0k | Resemble AI 开源的 MIT 协议工业级多语种 TTS 与零样本声音克隆模型，首创情绪强度/表现力控制，非常适合视频旁白与角色配音。 | 推荐 6GB~8GB+ 显存（支持 Apple Silicon / CPU） | ⭐⭐ 良好 | WAV 配音音频 | — |
+| [**Chatterbox**](https://github.com/resemble-ai/chatterbox) ⭐29.1k | Resemble AI 开源的 MIT 协议工业级多语种 TTS 与零样本声音克隆模型，首创情绪强度/表现力控制，非常适合视频旁白与角色配音。 | 推荐 6GB~8GB+ 显存（支持 Apple Silicon / CPU） | ⭐⭐ 良好 | WAV 配音音频 | — |
 | [**Dia TTS**](https://github.com/nari-labs/dia) ⭐19.4k | Nari Labs 开源的 1.6B 对话级语音合成模型，一次推理即可生成超逼真的双人播客/情景对话音频，原生支持笑声、叹气等非语言情绪标签。 | 推荐 8GB~10GB+ 显存 | ⭐ 基础 | 双人对话 WAV 音频 | — |
 | [**Orpheus-TTS**](https://github.com/canopyai/Orpheus-TTS) ⭐6.4k | 基于 Llama-3B 底座的开源情感语音合成与零样本声音克隆框架，支持低延迟流式输出与 `<laugh>`、`<sigh>` 等丰富情绪标签。 | 推荐 8GB~12GB+ 显存 | ⭐ 基础 | 情感配音 WAV 音频 | — |
-| [**ACE-Step 1.5**](https://github.com/ACE-Music/ACE-Step-1.5) ⭐16.2k | ACE Studio 与阶跃星辰联合开源的音乐生成基础大模型，支持本地免费生成高质量无版权背景音乐（BGM）与人声歌曲，彻底规避短视频配乐版权风险。 | 推荐 8GB~12GB+ 显存 | ⭐⭐⭐ 极佳 | 无版权 BGM / 歌曲 WAV | — |
+| [**ACE-Step 1.5**](https://github.com/ACE-Music/ACE-Step-1.5) ⭐16.4k | ACE Studio 与阶跃星辰联合开源的音乐生成基础大模型，支持本地免费生成高质量无版权背景音乐（BGM）与人声歌曲，彻底规避短视频配乐版权风险。 | 推荐 8GB~12GB+ 显存 | ⭐⭐⭐ 极佳 | 无版权 BGM / 歌曲 WAV | — |
 | [**MMAudio**](https://github.com/hkchengrex/MMAudio) ⭐2.4k | CVPR 2025 开源视频转音频模型：读取画面内容自动生成精准同步的音效与环境音，为无声 AI 视频一键补上拟音。 | 推荐 6GB~8GB+ 显存 | ⭐⭐ 良好 | 同步音效 WAV / 配音效 MP4 | — |
 
 <a id="foundation-models"></a>
