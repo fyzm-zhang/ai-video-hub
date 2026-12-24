@@ -4,7 +4,7 @@
 
 [English](./README.md) | **简体中文** | [🌐 在线筛选导航页](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 推荐项目 / 贡献指南](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-55-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-21-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-58-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-24-orange?style=flat-square)
 
 ---
 
@@ -24,11 +24,11 @@
 - [🧩 真实组合拳方案 / Workflow Blueprints (4)](#workflow-blueprints)
 - [🎬 文案 / 图文一键成片 (6)](#short-video-automation)
 - [🎙️ 口播精剪 / 字幕 / 视频翻译 (9)](#subtitles-dubbing-clipping)
-- [🤖 AI Agent / MCP / 剪映自动化 (5)](#agent-mcp-jianying)
+- [🤖 AI Agent / MCP / 剪映自动化 (6)](#agent-mcp-jianying)
 - [💻 代码动效 & 开源剪辑器 (9)](#programmatic-and-editors)
 - [🗣️ 数字人 & 嘴型同步 (6)](#digital-human-lipsync)
-- [🔊 AI 配音与声音克隆 (10)](#audio-tts-voice)
-- [🧠 开源底层视频生成模型 (10)](#foundation-models)
+- [🔊 AI 配音与声音克隆 (11)](#audio-tts-voice)
+- [🧠 开源底层视频生成模型 (11)](#foundation-models)
 - [🚀 一键启动食谱 (`recipes/`)](#-一键启动食谱-recipes)
 - [🛠️ 如何参与贡献](#️-如何参与贡献)
 
@@ -108,6 +108,7 @@ _让 Claude Code、Cursor 等 AI Agent 直接剪辑视频、操作时间线或�
 | [**cutcli-cookbook**](https://github.com/xuliang2024/cutcli-cookbook) ⭐189 | 专为剪映 / CapCut 打造的 CLI 食谱与 JSON 模板库，让 Cursor、Claude Code 或 MCP 直接生成可二次编辑的剪映草稿。 | 无卡可用（需本机安装剪映/CapCut） | ⭐⭐⭐ 极佳 | 剪映 / CapCut 可编辑草稿 | — |
 | [**InsightCut**](https://github.com/SkyNotSilent/insightcut-jianying-image-video) ⭐114 | 本地优先的 AI 视频工作台，打通脚本转分镜、配音、图生视频、字幕排版并直接导出剪映草稿。 | 无卡可用（云端模型 API） | ⭐⭐⭐ 极佳 | 剪映草稿 / 成片 | — |
 | [**pyJianYingDraft**](https://github.com/GuanYixuan/pyJianYingDraft) ⭐5.3k | 轻量灵活的 Python 剪映草稿生成库，支持用代码批量添加音视频轨道、字幕、关键帧、特效与转场，直接导出剪映可编辑草稿。 | 无卡可用（需本机安装剪映） | ⭐⭐⭐ 极佳 | 剪映可编辑草稿 | — |
+| [**VectCutAPI**](https://github.com/sun-guannan/VectCutAPI) | 面向剪映 / CapCut 的开源自动化剪辑 API 与 MCP 服务，支持程序化生成多轨时间线、特效、字幕与草稿，让 AI Agent 直接驱动视频剪辑流水线。 | 无卡可用（需本机安装剪映/CapCut） | ⭐⭐⭐ 极佳 | 剪映 / CapCut 可编辑草稿 | — |
 
 <a id="programmatic-and-editors"></a>
 ## 💻 代码动效 & 开源剪辑器
@@ -157,6 +158,7 @@ _视频的半条命是声音。精选开源高自然度语音合成（TTS）与�
 | [**Orpheus-TTS**](https://github.com/canopyai/Orpheus-TTS) ⭐6.4k | 基于 Llama-3B 底座的开源情感语音合成与零样本声音克隆框架，支持低延迟流式输出与 `<laugh>`、`<sigh>` 等丰富情绪标签。 | 推荐 8GB~12GB+ 显存 | ⭐ 基础 | 情感配音 WAV 音频 | — |
 | [**ACE-Step 1.5**](https://github.com/ACE-Music/ACE-Step-1.5) ⭐16.4k | ACE Studio 与阶跃星辰联合开源的音乐生成基础大模型，支持本地免费生成高质量无版权背景音乐（BGM）与人声歌曲，彻底规避短视频配乐版权风险。 | 推荐 8GB~12GB+ 显存 | ⭐⭐⭐ 极佳 | 无版权 BGM / 歌曲 WAV | — |
 | [**MMAudio**](https://github.com/hkchengrex/MMAudio) ⭐2.4k | CVPR 2025 开源视频转音频模型：读取画面内容自动生成精准同步的音效与环境音，为无声 AI 视频一键补上拟音。 | 推荐 6GB~8GB+ 显存 | ⭐⭐ 良好 | 同步音效 WAV / 配音效 MP4 | — |
+| [**IndexTTS**](https://github.com/index-tts/index-tts) | B站开源的工业级高可控零样本 TTS 与声音克隆系统，支持音色与情绪解耦控制、精准语速/时长对齐，中文口播与多语种配音表现极佳。 | 推荐 8GB+ 显存 | ⭐⭐⭐ 极佳 | 高自然度 WAV 配音 | — |
 
 <a id="foundation-models"></a>
 ## 🧠 开源底层视频生成模型
@@ -175,6 +177,7 @@ _可本地部署或微调的文生视频 / 图生视频基础大模型，适合�
 | [**Wan2.2**](https://github.com/Wan-Video/Wan2.2) ⭐20.4k | 阿里云通义万相新一代 MoE 架构旗舰开源视频大模型，涵盖 5B 高效版与 27B MoE 旗舰版，支持电影级文/图生视频、音频驱动与角色动画。 | 5B 需 12GB~24GB / 旗舰版需 24GB+ 显存 | ⭐⭐⭐ 极佳 | 720p MP4 视频片段 | — |
 | [**Step-Video-T2V**](https://github.com/stepfun-ai/Step-Video-T2V) ⭐3.2k | 阶跃星辰开源的 300 亿参数中英双语文生视频大模型（MIT 协议），支持最高 204 帧长镜头生成，运动连贯与语义理解表现出色。 | 多卡 / 高显存 GPU（适合算力集群与研究微调） | ⭐⭐⭐ 极佳 | MP4 长镜头视频 | — |
 | [**VACE**](https://github.com/ali-vilab/VACE) ⭐4.1k | 阿里通义开源的一体化视频生成与编辑大模型（基于 Wan2.1/LTX），支持参考图生视频、局部遮罩重绘、视频风格迁移与动作控制。 | 推荐 16GB~24GB+ 显存（支持 ComfyUI 节点） | ⭐⭐⭐ 极佳 | 编辑/生成 MP4 视频 | — |
+| [**HunyuanVideo-1.5**](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) | 腾讯混元开源的轻量高效 8.3B 文/图生视频大模型，采用 SSTA 注意力与步数蒸馏优化，在消费级单卡（如 RTX 4090）上即可高效推理与 LoRA 微调。 | 推荐 16GB~24GB 显存（消费级单卡友好） | ⭐⭐⭐ 极佳 | 高清 MP4 视频片段 | — |
 
 ---
 

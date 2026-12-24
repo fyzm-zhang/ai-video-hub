@@ -4,7 +4,7 @@
 
 **English** | [简体中文](./README.zh-CN.md) | [🌐 Interactive Web Catalog](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 Contributing](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-55-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-21-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-58-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-4-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-24-orange?style=flat-square)
 
 ---
 
@@ -24,11 +24,11 @@
 - [🧩 Workflow Blueprints (4)](#workflow-blueprints)
 - [🎬 Script-to-Video Automation (6)](#short-video-automation)
 - [🎙️ Subtitles, Dubbing & Clipping (9)](#subtitles-dubbing-clipping)
-- [🤖 Agent Skills, MCP & CapCut/Jianying (5)](#agent-mcp-jianying)
+- [🤖 Agent Skills, MCP & CapCut/Jianying (6)](#agent-mcp-jianying)
 - [💻 Programmatic Video & Open Editors (9)](#programmatic-and-editors)
 - [🗣️ Digital Humans & Lip-Sync (6)](#digital-human-lipsync)
-- [🔊 AI Voice, TTS & Cloning (10)](#audio-tts-voice)
-- [🧠 Open-Weight Video Models (10)](#foundation-models)
+- [🔊 AI Voice, TTS & Cloning (11)](#audio-tts-voice)
+- [🧠 Open-Weight Video Models (11)](#foundation-models)
 - [🚀 Ready-to-Run Recipes (`recipes/`)](#-ready-to-run-recipes-recipes)
 - [🛠️ Contributing](#️-contributing)
 
@@ -108,6 +108,7 @@ _MCP servers, agent skills, and CLI toolkits letting AI coding agents edit timel
 | [**cutcli-cookbook**](https://github.com/xuliang2024/cutcli-cookbook) ⭐189 | Cookbook, JSON templates, and CLI toolkit enabling AI agents to programmatically build editable CapCut / Jianying drafts. | No GPU required (requires CapCut/Jianying) | Editable CapCut / Jianying Draft | — |
 | [**InsightCut**](https://github.com/SkyNotSilent/insightcut-jianying-image-video) ⭐114 | Local-first AI video workbench covering script-to-storyboard, TTS, image-to-video, captions, and Jianying draft export. | No GPU required (Cloud APIs) | Jianying Draft / MP4 | — |
 | [**pyJianYingDraft**](https://github.com/GuanYixuan/pyJianYingDraft) ⭐5.3k | Lightweight Python library for programmatically building editable Jianying/CapCut drafts with multi-track media, subtitles, keyframes, and effects. | No GPU required (requires Jianying/CapCut) | Editable Jianying Draft | — |
+| [**VectCutAPI**](https://github.com/sun-guannan/VectCutAPI) | Open-source programmatic API and MCP server for CapCut/Jianying draft automation, letting AI agents assemble multi-track timelines, captions, and effects. | No GPU required (requires CapCut/Jianying) | Editable CapCut / Jianying Draft | — |
 
 <a id="programmatic-and-editors"></a>
 ## 💻 Programmatic Video & Open Editors
@@ -157,6 +158,7 @@ _Great audio makes great video. Open-source neural TTS, emotional speech synthes
 | [**Orpheus-TTS**](https://github.com/canopyai/Orpheus-TTS) ⭐6.4k | Llama-3B-based open-source emotive TTS and zero-shot voice cloning system with streaming low-latency inference and expressive tags. | 8GB–12GB+ VRAM recommended | Emotive WAV Audio | — |
 | [**ACE-Step 1.5**](https://github.com/ACE-Music/ACE-Step-1.5) ⭐16.4k | Open-source music generation foundation model co-developed by ACE Studio and StepFun—ideal for generating royalty-free BGM and soundtracks locally. | 8GB–12GB+ VRAM recommended | Royalty-Free BGM / Song WAV | — |
 | [**MMAudio**](https://github.com/hkchengrex/MMAudio) ⭐2.4k | CVPR 2025 video-to-audio model that generates tightly synchronized sound effects and ambience for silent AI-generated clips. | 6GB–8GB+ VRAM recommended | Synced SFX WAV / MP4 | — |
+| [**IndexTTS**](https://github.com/index-tts/index-tts) | Industrial-grade zero-shot TTS and voice cloning system by Bilibili/IndexTeam featuring decoupled emotion/timbre control and precise duration control. | 8GB+ VRAM recommended | Natural WAV Voiceover | — |
 
 <a id="foundation-models"></a>
 ## 🧠 Open-Weight Video Models
@@ -175,6 +177,7 @@ _Open-weight text-to-video and image-to-video foundation models for self-hosting
 | [**Wan2.2**](https://github.com/Wan-Video/Wan2.2) ⭐20.4k | Alibaba's next-gen MoE open-weight video model suite (5B TI2V to 27B MoE) supporting cinematic generation, audio-driven video, and character animation. | 12–24GB VRAM (5B) / 24GB+ (MoE) | 720p MP4 Video Clip | — |
 | [**Step-Video-T2V**](https://github.com/stepfun-ai/Step-Video-T2V) ⭐3.2k | StepFun's 30B-parameter MIT-licensed bilingual text-to-video model capable of generating up to 204 frames with strong motion coherence. | High-VRAM / Multi-GPU recommended | Long-Clip MP4 Video | — |
 | [**VACE**](https://github.com/ali-vilab/VACE) ⭐4.1k | Alibaba's all-in-one open-source video creation and editing model supporting reference-to-video, masked inpainting, V2V editing, and motion control. | 16GB–24GB+ VRAM recommended (ComfyUI supported) | Edited / Generated MP4 | — |
+| [**HunyuanVideo-1.5**](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) | Tencent's lightweight 8.3B T2V/I2V foundation model optimized with SSTA attention and step distillation for consumer single-GPU inference and LoRA fine-tuning. | 16GB–24GB VRAM recommended (consumer GPU friendly) | HD MP4 Video Clip | — |
 
 ---
 

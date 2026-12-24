@@ -2,7 +2,7 @@
   "meta": {
     "name": "ai-video-hub",
     "version": "0.2.0",
-    "updated_at": "2026-12-21"
+    "updated_at": "2026-12-24"
   },
   "blueprints": [
     {
@@ -1521,6 +1521,83 @@
       "recipe": null,
       "stars": 8580,
       "last_pushed": "2026-05-22",
+      "archived": false
+    },
+    {
+      "id": "index-tts",
+      "name": "IndexTTS",
+      "repo": "index-tts/index-tts",
+      "url": "https://github.com/index-tts/index-tts",
+      "category": "audio-tts-voice",
+      "summary_zh": "B站开源的工业级高可控零样本 TTS 与声音克隆系统，支持音色与情绪解耦控制、精准语速/时长对齐，中文口播与多语种配音表现极佳。",
+      "summary_en": "Industrial-grade zero-shot TTS and voice cloning system by Bilibili/IndexTeam featuring decoupled emotion/timbre control and precise duration control.",
+      "hardware_zh": "推荐 8GB+ 显存",
+      "hardware_en": "8GB+ VRAM recommended",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（开源本地推理）",
+      "cost_en": "Completely Free (local)",
+      "zh_support": "excellent",
+      "output_zh": "高自然度 WAV 配音",
+      "output_en": "Natural WAV Voiceover",
+      "tags": [
+        "zh-friendly",
+        "voice-clone"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false
+    },
+    {
+      "id": "hunyuanvideo-1-5",
+      "name": "HunyuanVideo-1.5",
+      "repo": "Tencent-Hunyuan/HunyuanVideo-1.5",
+      "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5",
+      "category": "foundation-models",
+      "summary_zh": "腾讯混元开源的轻量高效 8.3B 文/图生视频大模型，采用 SSTA 注意力与步数蒸馏优化，在消费级单卡（如 RTX 4090）上即可高效推理与 LoRA 微调。",
+      "summary_en": "Tencent's lightweight 8.3B T2V/I2V foundation model optimized with SSTA attention and step distillation for consumer single-GPU inference and LoRA fine-tuning.",
+      "hardware_zh": "推荐 16GB~24GB 显存（消费级单卡友好）",
+      "hardware_en": "16GB–24GB VRAM recommended (consumer GPU friendly)",
+      "gpu_tier": "high-gpu",
+      "cost_zh": "开源免费",
+      "cost_en": "Open-Weight",
+      "zh_support": "excellent",
+      "output_zh": "高清 MP4 视频片段",
+      "output_en": "HD MP4 Video Clip",
+      "tags": [
+        "zh-friendly",
+        "comfyui"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false
+    },
+    {
+      "id": "vectcutapi",
+      "name": "VectCutAPI",
+      "repo": "sun-guannan/VectCutAPI",
+      "url": "https://github.com/sun-guannan/VectCutAPI",
+      "category": "agent-mcp-jianying",
+      "summary_zh": "面向剪映 / CapCut 的开源自动化剪辑 API 与 MCP 服务，支持程序化生成多轨时间线、特效、字幕与草稿，让 AI Agent 直接驱动视频剪辑流水线。",
+      "summary_en": "Open-source programmatic API and MCP server for CapCut/Jianying draft automation, letting AI agents assemble multi-track timelines, captions, and effects.",
+      "hardware_zh": "无卡可用（需本机安装剪映/CapCut）",
+      "hardware_en": "No GPU required (requires CapCut/Jianying)",
+      "gpu_tier": "no-gpu",
+      "cost_zh": "开源免费",
+      "cost_en": "Open Source Free",
+      "zh_support": "excellent",
+      "output_zh": "剪映 / CapCut 可编辑草稿",
+      "output_en": "Editable CapCut / Jianying Draft",
+      "tags": [
+        "no-gpu",
+        "zh-friendly",
+        "jianying",
+        "agent-mcp"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
       "archived": false
     }
   ]
