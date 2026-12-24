@@ -32,6 +32,23 @@ def format_stars(stars):
     return str(stars)
 
 
+def format_secondary_edit(sec: list[str] | None, lang: str = "zh") -> str:
+    if not sec:
+        return "仅成片/素材" if lang == "zh" else "Output only"
+    labels_zh = {
+        "comfyui": "🧩 ComfyUI",
+        "jianying": "✂️ 剪映草稿",
+        "nle": "🎞️ NLE/字幕轨",
+    }
+    labels_en = {
+        "comfyui": "🧩 ComfyUI",
+        "jianying": "✂️ CapCut/Jianying",
+        "nle": "🎞️ NLE/Timeline",
+    }
+    mapping = labels_zh if lang == "zh" else labels_en
+    return " / ".join(mapping.get(k, k) for k in sec)
+
+
 def build_blueprints_zh(blueprints: list, project_map: dict) -> list[str]:
     if not blueprints:
         return []
@@ -117,8 +134,9 @@ def build_readme_zh(data: dict) -> str:
         "| 我想给海外视频做高质量双语字幕和配音 | **VideoLingo** / **pyVideoTrans** | CPU 或 8GB 显存 |",
         "| 我想克隆自己的声音或生成超自然中文配音 | **CosyVoice** / **Fish Speech** / **Kokoro-82M** | CPU 或 6GB~8GB 显存 |",
         "| 我想让 Cursor / Claude Code 直接帮我剪片、出剪映草稿 | **cutcli-cookbook** / **mcp-video** | 无卡可用 |",
-        "| 我想用代码做高颜值产品宣传片 / 数据动效 | **Remotion** | 无卡可用 |",
-        "| 我有 8GB~24GB 显卡，想本地免费生成视频片段 | **Wan2.1** / **LTX-Video** / **HunyuanVideo** | 8GB~24GB+ 显存 |",
+        "| 我想用代码做高颜值产品宣传片 / 数据动效 | **Remotion** / **Manim** | 无卡可用 |",
+        "| 生成后的素材需要修复、布光统一、多段衔接再进剪映 | **CodeFormer** + **Light-A-Video** + **ComfyUI-Frame-Interpolation** + **pyJianYingDraft** | 8GB~16GB 显存 |",
+        "| 我有 8GB~24GB 显卡，想本地免费生成视频片段 | **Wan2.2** / **HunyuanVideo-1.5** / **LTX-Video** | 8GB~24GB+ 显存 |",
         "",
         "## 📚 目录导航",
         "",
@@ -145,15 +163,15 @@ def build_readme_zh(data: dict) -> str:
             "",
             f"_{cat['desc_zh']}_",
             "",
-            "| 项目 | 一句话简介 | 硬件门槛 | 中文支持 | 输出形态 | 启动食谱 |",
+            "| 项目 | 一句话简介 | 硬件门槛 | 输出形态 | 二次编辑支持 | 启动食谱 |",
             "| :--- | :--- | :--- | :--- | :--- | :--- |",
         ])
         for p in cat_projects:
-            zh_label = ZH_SUPPORT_MAP.get(p["zh_support"], ("—", "—"))[0]
+            sec_label = format_secondary_edit(p.get("secondary_edit"), "zh")
             recipe_cell = f"[🚀 食谱](./{p['recipe']})" if p.get("recipe") else "—"
             star_str = f" ⭐{format_stars(p.get('stars'))}" if p.get("stars") else ""
             lines.append(
-                f"| [**{p['name']}**]({p['url']}){star_str} | {p['summary_zh']} | {p['hardware_zh']} | {zh_label} | {p['output_zh']} | {recipe_cell} |"
+                f"| [**{p['name']}**]({p['url']}){star_str} | {p['summary_zh']} | {p['hardware_zh']} | {p['output_zh']} | {sec_label} | {recipe_cell} |"
             )
         lines.append("")
 
@@ -213,8 +231,9 @@ def build_readme_en(data: dict) -> str:
         "| High-quality video translation, subtitles & dubbing | **VideoLingo** / **pyVideoTrans** | CPU or 8GB VRAM |",
         "| Open-source voiceover & voice cloning (TTS) | **Fish Speech** / **CosyVoice** / **Kokoro-82M** | CPU or 6–8GB VRAM |",
         "| Let Claude Code / Cursor edit videos or CapCut drafts | **OpenMontage** / **mcp-video** / **cutcli-cookbook** | No GPU |",
-        "| Code-driven product launch & motion graphics videos | **Remotion** | No GPU |",
-        "| Self-hosted local video generation on your own GPU | **Wan2.1** / **LTX-Video** / **HunyuanVideo** | 8GB–24GB+ VRAM |",
+        "| Code-driven product launch & motion graphics videos | **Remotion** / **Manim** | No GPU |",
+        "| Post-gen polish: restore, relight, stitch & edit in CapCut | **CodeFormer** + **Light-A-Video** + **ComfyUI-Frame-Interpolation** + **pyJianYingDraft** | 8–16GB VRAM |",
+        "| Self-hosted local video generation on your own GPU | **Wan2.2** / **HunyuanVideo-1.5** / **LTX-Video** | 8GB–24GB+ VRAM |",
         "",
         "## 📚 Categories",
         "",
@@ -241,14 +260,15 @@ def build_readme_en(data: dict) -> str:
             "",
             f"_{cat['desc_en']}_",
             "",
-            "| Project | Summary | Hardware | Output | Recipe |",
-            "| :--- | :--- | :--- | :--- | :--- |",
+            "| Project | Summary | Hardware | Output | Secondary Edit | Recipe |",
+            "| :--- | :--- | :--- | :--- | :--- | :--- |",
         ])
         for p in cat_projects:
+            sec_label = format_secondary_edit(p.get("secondary_edit"), "en")
             recipe_cell = f"[🚀 Recipe](./{p['recipe']})" if p.get("recipe") else "—"
             star_str = f" ⭐{format_stars(p.get('stars'))}" if p.get("stars") else ""
             lines.append(
-                f"| [**{p['name']}**]({p['url']}){star_str} | {p['summary_en']} | {p['hardware_en']} | {p['output_en']} | {recipe_cell} |"
+                f"| [**{p['name']}**]({p['url']}){star_str} | {p['summary_en']} | {p['hardware_en']} | {p['output_en']} | {sec_label} | {recipe_cell} |"
             )
         lines.append("")
 

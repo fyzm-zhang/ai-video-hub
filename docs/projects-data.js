@@ -2,7 +2,7 @@
 window.AI_VIDEO_HUB_DATA = {
   "meta": {
     "name": "ai-video-hub",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "updated_at": "2026-12-24"
   },
   "blueprints": [
@@ -82,6 +82,27 @@ window.AI_VIDEO_HUB_DATA = {
       ],
       "steps_zh": "1) 在 ComfyUI 中搭配 VideoHelperSuite 与 Wan2.1 / LTX-Video 批量生成分镜视频；2) 用 CosyVoice 为不同角色生成带情绪控制的中文台词；3) 用 LivePortrait / MuseTalk 对齐角色嘴型与微表情，最后合轨出片。",
       "steps_en": "1) Generate scene clips in ComfyUI with VideoHelperSuite + Wan2.1/LTX-Video; 2) Synthesize emotional character dialogue via CosyVoice; 3) Drive facial expressions and lip-sync with LivePortrait/MuseTalk."
+    },
+    {
+      "id": "post-gen-polish",
+      "icon": "✨",
+      "title_zh": "生成后精修流：素材修复 → 布光统一 → 多段衔接 → 进剪映",
+      "title_en": "Post-Gen Polish: Restore → Relight → Stitch → CapCut/Jianying",
+      "audience_zh": "解决 AI 视频“生成后串不起来”痛点的中高级创作者与后期流程",
+      "audience_en": "Creators fixing post-generation artifacts, mismatched lighting, and jarring clip transitions",
+      "hardware_zh": "推荐 8GB~16GB+ 显存（ComfyUI + 剪映协同）",
+      "hardware_en": "8GB–16GB+ VRAM recommended (ComfyUI + CapCut/NLE)",
+      "cost_zh": "完全免费（全开源本地运行）",
+      "cost_en": "100% Free (local open-source)",
+      "project_ids": [
+        "codeformer",
+        "light-a-video",
+        "comfyui-frame-interpolation",
+        "video2x",
+        "pyjianyingdraft"
+      ],
+      "steps_zh": "1) 先用 CodeFormer 修复生成画面中崩坏的人脸与细节；2) 用 Light-A-Video 或 IC-Light 统一多段镜头的色温与布光方向；3) 在 ComfyUI 中用 Frame-Interpolation（RIFE/FILM）与 VideoHelperSuite 做多段无缝补帧衔接，并用 Video2X 超分拉满画质；4) 最后通过 pyJianYingDraft / VectCutAPI 批量导入剪映草稿完成调色、转场与终剪。",
+      "steps_en": "1) Fix facial/detail artifacts with CodeFormer; 2) Unify lighting across clips using Light-A-Video or IC-Light; 3) Smoothly stitch and interpolate multi-clip transitions in ComfyUI with Frame-Interpolation + Video2X upscaling; 4) Export into an editable CapCut/Jianying draft via pyJianYingDraft or VectCutAPI for final cut."
     }
   ],
   "categories": [
@@ -168,7 +189,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": "recipes/money-printer-turbo/README.md",
       "stars": 150067,
       "last_pushed": "2026-12-21",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "shortgpt",
@@ -193,7 +215,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 8276,
       "last_pushed": "2025-02-10",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "openreels",
@@ -219,7 +242,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 275,
       "last_pushed": "2026-04-10",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "narratoai",
@@ -245,7 +269,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 12172,
       "last_pushed": "2026-10-24",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "videolingo",
@@ -271,7 +296,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": "recipes/videolingo-quick-start/README.md",
       "stars": 19738,
       "last_pushed": "2026-12-17",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "nle"
+      ]
     },
     {
       "id": "pyvideotrans",
@@ -297,7 +325,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 20156,
       "last_pushed": "2026-12-21",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "nle"
+      ]
     },
     {
       "id": "funclip",
@@ -322,7 +353,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 6720,
       "last_pushed": "2026-12-21",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "nle"
+      ]
     },
     {
       "id": "ai-video-editor",
@@ -347,7 +381,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 0,
       "last_pushed": "2026-12-06",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "openmontage",
@@ -372,7 +407,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 90091,
       "last_pushed": "2026-12-18",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "mcp-video",
@@ -397,7 +433,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 5,
       "last_pushed": "2026-06-23",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "cutcli-cookbook",
@@ -424,7 +461,11 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 189,
       "last_pushed": "2026-05-26",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "jianying",
+        "nle"
+      ]
     },
     {
       "id": "insightcut",
@@ -450,7 +491,11 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 114,
       "last_pushed": "2026-12-11",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "jianying",
+        "nle"
+      ]
     },
     {
       "id": "remotion",
@@ -476,7 +521,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": "recipes/remotion-starter/README.md",
       "stars": 80637,
       "last_pushed": "2026-12-20",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "nle"
+      ]
     },
     {
       "id": "opencut",
@@ -500,7 +548,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 100791,
       "last_pushed": "2026-09-24",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "nle"
+      ]
     },
     {
       "id": "comfyui-videohelpersuite",
@@ -524,7 +575,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 1971,
       "last_pushed": "2026-12-17",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
     },
     {
       "id": "liveportrait",
@@ -549,7 +603,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 19818,
       "last_pushed": "2026-06-01",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
     },
     {
       "id": "musetalk",
@@ -573,7 +630,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 7285,
       "last_pushed": "2026-12-17",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
     },
     {
       "id": "wan2-1",
@@ -598,7 +658,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 17766,
       "last_pushed": "2026-03-05",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
     },
     {
       "id": "hunyuanvideo",
@@ -623,7 +686,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 12951,
       "last_pushed": "2026-10-08",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
     },
     {
       "id": "ltx-video",
@@ -647,7 +713,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 11782,
       "last_pushed": "2026-11-02",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
     },
     {
       "id": "cogvideox",
@@ -672,7 +741,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 13413,
       "last_pushed": "2025-11-04",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
     },
     {
       "id": "open-sora",
@@ -696,7 +768,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 30004,
       "last_pushed": "2026-04-09",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "fish-speech",
@@ -722,7 +795,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 34259,
       "last_pushed": "2026-12-07",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "cosyvoice",
@@ -748,7 +822,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 24824,
       "last_pushed": "2026-12-11",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "f5-tts",
@@ -773,7 +848,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 15790,
       "last_pushed": "2026-12-18",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "gpt-sovits",
@@ -799,7 +875,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 290,
       "last_pushed": "2026-11-11",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "kokoro",
@@ -824,7 +901,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 10942,
       "last_pushed": "2025-08-06",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "framepack",
@@ -848,7 +926,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 17499,
       "last_pushed": "2025-10-16",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
     },
     {
       "id": "story-flicks",
@@ -875,7 +956,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 2622,
       "last_pushed": "2025-03-12",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "echomimic-v2",
@@ -899,7 +981,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 4705,
       "last_pushed": "2026-11-17",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
     },
     {
       "id": "videocaptioner",
@@ -925,7 +1010,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 16834,
       "last_pushed": "2026-09-12",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "nle"
+      ]
     },
     {
       "id": "comfyui-wanvideowrapper",
@@ -949,7 +1037,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 6877,
       "last_pushed": "2026-11-13",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
     },
     {
       "id": "skyreels-v2",
@@ -974,7 +1065,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 7887,
       "last_pushed": "2026-01-29",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
     },
     {
       "id": "wan2-2",
@@ -999,7 +1093,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 20427,
       "last_pushed": "2026-09-21",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
     },
     {
       "id": "latentsync",
@@ -1024,7 +1121,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 6422,
       "last_pushed": "2025-06-20",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
     },
     {
       "id": "opencreator-krillinai",
@@ -1052,7 +1152,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 15151,
       "last_pushed": "2026-12-21",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "chatterbox",
@@ -1076,7 +1177,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 29056,
       "last_pushed": "2026-11-04",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "hunyuanvideo-avatar",
@@ -1100,7 +1202,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 2238,
       "last_pushed": "2025-12-16",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "step-video-t2v",
@@ -1124,7 +1227,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 3187,
       "last_pushed": "2025-03-17",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "vace",
@@ -1149,7 +1253,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 4103,
       "last_pushed": "2025-10-17",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
     },
     {
       "id": "dia-tts",
@@ -1173,7 +1280,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 19449,
       "last_pushed": "2025-11-19",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "orpheus-tts",
@@ -1197,7 +1305,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 6439,
       "last_pushed": "2025-12-05",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "pyjianyingdraft",
@@ -1223,7 +1332,11 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 5331,
       "last_pushed": "2026-10-14",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "jianying",
+        "nle"
+      ]
     },
     {
       "id": "auto-editor",
@@ -1248,7 +1361,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 6533,
       "last_pushed": "2026-12-19",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "nle"
+      ]
     },
     {
       "id": "lossless-cut",
@@ -1273,7 +1389,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 47368,
       "last_pushed": "2026-12-16",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "nle"
+      ]
     },
     {
       "id": "whisperx",
@@ -1298,7 +1417,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 27013,
       "last_pushed": "2026-11-21",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "nle"
+      ]
     },
     {
       "id": "video2x",
@@ -1318,12 +1440,14 @@ window.AI_VIDEO_HUB_DATA = {
       "output_en": "Upscaled / Interpolated HD MP4",
       "tags": [
         "one-click",
-        "docker"
+        "docker",
+        "post-fix"
       ],
       "recipe": null,
       "stars": 23189,
       "last_pushed": "2026-03-07",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "manim",
@@ -1349,7 +1473,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 44606,
       "last_pushed": "2026-12-21",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "ace-step-1-5",
@@ -1374,7 +1499,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 16354,
       "last_pushed": "2026-12-14",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "storydiffusion",
@@ -1398,7 +1524,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 6523,
       "last_pushed": "2024-09-26",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
     },
     {
       "id": "yt-dlp",
@@ -1424,7 +1553,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 217150,
       "last_pushed": "2026-12-18",
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "moviepy",
@@ -1449,7 +1579,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 15371,
       "last_pushed": "2026-08-26",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "nle"
+      ]
     },
     {
       "id": "comfyui-ltxvideo",
@@ -1473,7 +1606,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 4343,
       "last_pushed": "2026-11-12",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
     },
     {
       "id": "mmaudio",
@@ -1497,7 +1633,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 2434,
       "last_pushed": "2026-02-23",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
     },
     {
       "id": "infinitetalk",
@@ -1522,7 +1661,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 8580,
       "last_pushed": "2026-05-22",
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
     },
     {
       "id": "index-tts",
@@ -1547,7 +1689,8 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": null,
       "last_pushed": null,
-      "archived": false
+      "archived": false,
+      "secondary_edit": []
     },
     {
       "id": "hunyuanvideo-1-5",
@@ -1572,7 +1715,10 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": null,
       "last_pushed": null,
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
     },
     {
       "id": "vectcutapi",
@@ -1599,7 +1745,123 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": null,
       "last_pushed": null,
-      "archived": false
+      "archived": false,
+      "secondary_edit": [
+        "jianying",
+        "nle"
+      ]
+    },
+    {
+      "id": "ic-light",
+      "name": "IC-Light",
+      "repo": "lllyasviel/IC-Light",
+      "url": "https://github.com/lllyasviel/IC-Light",
+      "category": "programmatic-and-editors",
+      "summary_zh": "张吕敏（lllyasviel）开源的精准重打光与布光统一神器，支持按文本或参考背景统一前景人物与场景光照，广泛集成于 ComfyUI 后期工作流。",
+      "summary_en": "Precision relighting and illumination-consistency model by lllyasviel (text or background conditioned), widely used in ComfyUI post-production.",
+      "hardware_zh": "推荐 8GB+ 显存",
+      "hardware_en": "8GB+ VRAM recommended",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（Apache 2.0）",
+      "cost_en": "Completely Free (Apache 2.0)",
+      "zh_support": "good",
+      "output_zh": "重打光帧序列 / 图像",
+      "output_en": "Relit Frames / Images",
+      "tags": [
+        "comfyui",
+        "post-fix"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
+    },
+    {
+      "id": "light-a-video",
+      "name": "Light-A-Video",
+      "repo": "bcmi/Light-A-Video",
+      "url": "https://github.com/bcmi/Light-A-Video",
+      "category": "programmatic-and-editors",
+      "summary_zh": "免训练的零样本视频重打光框架，通过渐进式光照融合实现跨帧一致的视频布光统一，有效解决多段 AI 素材光影跳变与闪烁问题。",
+      "summary_en": "Training-free zero-shot video relighting framework using progressive light fusion for temporally consistent illumination across clips.",
+      "hardware_zh": "推荐 12GB~16GB+ 显存",
+      "hardware_en": "12GB–16GB+ VRAM recommended",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（开源本地推理）",
+      "cost_en": "Completely Free (local)",
+      "zh_support": "good",
+      "output_zh": "布光统一 MP4 视频",
+      "output_en": "Relit Consistent MP4",
+      "tags": [
+        "comfyui",
+        "post-fix"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
+    },
+    {
+      "id": "codeformer",
+      "name": "CodeFormer",
+      "repo": "sczhou/CodeFormer",
+      "url": "https://github.com/sczhou/CodeFormer",
+      "category": "programmatic-and-editors",
+      "summary_zh": "经典高星开源人脸与视频素材画质修复模型，专为修复 AI 生成视频中的人脸畸变、模糊与压缩伪影打造，ComfyUI 与后期管线标配。",
+      "summary_en": "Transformer-based blind face and video restoration framework for fixing AI-generated facial artifacts, blur, and compression degradation.",
+      "hardware_zh": "推荐 6GB~8GB+ 显存（支持 CPU）",
+      "hardware_en": "6GB–8GB+ VRAM recommended (CPU supported)",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "开源免费（非商用研究许可）",
+      "cost_en": "Open Source (S-Lab License)",
+      "zh_support": "good",
+      "output_zh": "修复后高清 MP4 / 帧序列",
+      "output_en": "Restored HD MP4 / Frames",
+      "tags": [
+        "comfyui",
+        "post-fix"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
+    },
+    {
+      "id": "comfyui-frame-interpolation",
+      "name": "ComfyUI-Frame-Interpolation",
+      "repo": "Fannovel16/ComfyUI-Frame-Interpolation",
+      "url": "https://github.com/Fannovel16/ComfyUI-Frame-Interpolation",
+      "category": "programmatic-and-editors",
+      "summary_zh": "ComfyUI 社区标配的视频补帧与多段衔接节点套件，集成 RIFE、FILM 等主流插帧模型，轻松消除多段 AI 视频拼接时的卡顿与跳帧。",
+      "summary_en": "Essential ComfyUI node suite integrating RIFE, FILM, and more for smooth frame interpolation and seamless multi-clip stitching.",
+      "hardware_zh": "需配合 ComfyUI（推荐 8GB+ 显存）",
+      "hardware_en": "Requires ComfyUI (8GB+ VRAM recommended)",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（MIT）",
+      "cost_en": "Completely Free (MIT)",
+      "zh_support": "good",
+      "output_zh": "丝滑补帧 MP4 / ComfyUI 节点流",
+      "output_en": "Interpolated MP4 / ComfyUI Flow",
+      "tags": [
+        "comfyui",
+        "post-fix"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false,
+      "secondary_edit": [
+        "comfyui"
+      ]
     }
   ]
 };
