@@ -1687,8 +1687,8 @@ window.AI_VIDEO_HUB_DATA = {
         "voice-clone"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 25670,
+      "last_pushed": "2026-09-29",
       "archived": false,
       "secondary_edit": []
     },
@@ -1713,8 +1713,8 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 4652,
+      "last_pushed": "2026-04-10",
       "archived": false,
       "secondary_edit": [
         "comfyui"
@@ -1743,8 +1743,8 @@ window.AI_VIDEO_HUB_DATA = {
         "agent-mcp"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 2446,
+      "last_pushed": "2026-12-18",
       "archived": false,
       "secondary_edit": [
         "jianying",
@@ -1772,8 +1772,8 @@ window.AI_VIDEO_HUB_DATA = {
         "post-fix"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 8618,
+      "last_pushed": "2025-02-20",
       "archived": false,
       "secondary_edit": [
         "comfyui"
@@ -1800,8 +1800,8 @@ window.AI_VIDEO_HUB_DATA = {
         "post-fix"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 538,
+      "last_pushed": "2026-11-25",
       "archived": false,
       "secondary_edit": [
         "comfyui"
@@ -1828,8 +1828,8 @@ window.AI_VIDEO_HUB_DATA = {
         "post-fix"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 18303,
+      "last_pushed": "2025-11-18",
       "archived": false,
       "secondary_edit": [
         "comfyui"
@@ -1856,8 +1856,8 @@ window.AI_VIDEO_HUB_DATA = {
         "post-fix"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 1110,
+      "last_pushed": "2026-12-11",
       "archived": false,
       "secondary_edit": [
         "comfyui"
@@ -1887,8 +1887,8 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 9991,
+      "last_pushed": "2026-11-15",
       "archived": false
     },
     {
@@ -1915,8 +1915,8 @@ window.AI_VIDEO_HUB_DATA = {
       ],
       "secondary_edit": [],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 7994,
+      "last_pushed": "2026-12-18",
       "archived": false
     },
     {
@@ -1946,6 +1946,35 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 9714,
       "last_pushed": "2024-04-02",
+      "archived": false
+    },
+    {
+      "id": "hyperframes",
+      "name": "HyperFrames",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "category": "programmatic-and-editors",
+      "summary_zh": "HeyGen 开源的程序化 HTML/GSAP 视频创作与可视化工作室框架，支持代码驱动多轨时间轴、关键帧动效、调色与 AI Agent 协作渲染（可搭配社区简体中文汉化包 hyperframes-zh 使用）。",
+      "summary_en": "HeyGen's open-source programmatic HTML/GSAP video framework and visual studio supporting multi-track timelines, keyframes, color grading, and AI agent workflows.",
+      "hardware_zh": "无卡可用（Node.js + 浏览器渲染）",
+      "hardware_en": "No GPU required (Node.js + Browser rendering)",
+      "gpu_tier": "no-gpu",
+      "cost_zh": "开源免费",
+      "cost_en": "Open Source Free",
+      "zh_support": "excellent",
+      "output_zh": "MP4 成片 / 可编辑 Studio 工程",
+      "output_en": "MP4 Video / Editable Studio Project",
+      "tags": [
+        "no-gpu",
+        "zh-friendly",
+        "agent-mcp"
+      ],
+      "secondary_edit": [
+        "nle"
+      ],
+      "recipe": null,
+      "stars": 113643,
+      "last_pushed": "2026-12-25",
       "archived": false
     }
   ]

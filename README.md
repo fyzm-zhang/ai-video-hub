@@ -4,7 +4,7 @@
 
 **English** | [简体中文](./README.zh-CN.md) | [🌐 Interactive Web Catalog](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 Contributing](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-65-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-25-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-66-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-25-orange?style=flat-square)
 
 ---
 
@@ -26,7 +26,7 @@
 - [🎬 Script-to-Video Automation (6)](#short-video-automation)
 - [🎙️ Subtitles, Dubbing & Clipping (10)](#subtitles-dubbing-clipping)
 - [🤖 Agent Skills, MCP & CapCut/Jianying (6)](#agent-mcp-jianying)
-- [💻 Programmatic Video & Open Editors (14)](#programmatic-and-editors)
+- [💻 Programmatic Video & Open Editors (15)](#programmatic-and-editors)
 - [🗣️ Digital Humans & Lip-Sync (6)](#digital-human-lipsync)
 - [🔊 AI Voice, TTS & Cloning (11)](#audio-tts-voice)
 - [🧠 Open-Weight Video Models (12)](#foundation-models)
@@ -103,7 +103,7 @@ _Precision subtitle generation, multilingual dubbing, silence removal, and smart
 | [**Auto-Editor**](https://github.com/WyattBlue/auto-editor) ⭐6.5k | Fast CLI tool that automatically removes silent or inactive sections from video/audio and exports timelines for Premiere, DaVinci, and Final Cut. | No GPU required (fast CPU CLI) | Edited MP4 / NLE Timeline | 🎞️ NLE/Timeline | — |
 | [**WhisperX**](https://github.com/m-bain/whisperX) ⭐27.0k | Fast automatic speech recognition with word-level timestamp alignment and speaker diarization—essential for kinetic captions and multi-speaker editing. | CPU or 4–8GB VRAM for ultra-fast inference | Word-Level JSON / SRT / VTT | 🎞️ NLE/Timeline | — |
 | [**yt-dlp**](https://github.com/yt-dlp/yt-dlp) ⭐217.2k | Feature-rich CLI media and subtitle downloader supporting 1,000+ sites—the standard ingestion tool for AI video repurposing and dubbing pipelines. | No GPU required (CLI) | MP4 / Audio / Subtitles | Output only | — |
-| [**BiliNote**](https://github.com/JefferyHcool/BiliNote) | Open-source AI video note-taking and breakdown tool extracting transcripts, structured LLM summaries, and timestamped screenshots from Bilibili, YouTube, or local clips. | No GPU required (CPU / API / Docker) | Timestamped Markdown Notes & Screenshots | Output only | — |
+| [**BiliNote**](https://github.com/JefferyHcool/BiliNote) ⭐8.0k | Open-source AI video note-taking and breakdown tool extracting transcripts, structured LLM summaries, and timestamped screenshots from Bilibili, YouTube, or local clips. | No GPU required (CPU / API / Docker) | Timestamped Markdown Notes & Screenshots | Output only | — |
 
 <a id="agent-mcp-jianying"></a>
 ## 🤖 Agent Skills, MCP & CapCut/Jianying
@@ -117,7 +117,7 @@ _MCP servers, agent skills, and CLI toolkits letting AI coding agents edit timel
 | [**cutcli-cookbook**](https://github.com/xuliang2024/cutcli-cookbook) ⭐189 | Cookbook, JSON templates, and CLI toolkit enabling AI agents to programmatically build editable CapCut / Jianying drafts. | No GPU required (requires CapCut/Jianying) | Editable CapCut / Jianying Draft | ✂️ CapCut/Jianying / 🎞️ NLE/Timeline | — |
 | [**InsightCut**](https://github.com/SkyNotSilent/insightcut-jianying-image-video) ⭐114 | Local-first AI video workbench covering script-to-storyboard, TTS, image-to-video, captions, and Jianying draft export. | No GPU required (Cloud APIs) | Jianying Draft / MP4 | ✂️ CapCut/Jianying / 🎞️ NLE/Timeline | — |
 | [**pyJianYingDraft**](https://github.com/GuanYixuan/pyJianYingDraft) ⭐5.3k | Lightweight Python library for programmatically building editable Jianying/CapCut drafts with multi-track media, subtitles, keyframes, and effects. | No GPU required (requires Jianying/CapCut) | Editable Jianying Draft | ✂️ CapCut/Jianying / 🎞️ NLE/Timeline | — |
-| [**VectCutAPI**](https://github.com/sun-guannan/VectCutAPI) | Open-source programmatic API and MCP server for CapCut/Jianying draft automation, letting AI agents assemble multi-track timelines, captions, and effects. | No GPU required (requires CapCut/Jianying) | Editable CapCut / Jianying Draft | ✂️ CapCut/Jianying / 🎞️ NLE/Timeline | — |
+| [**VectCutAPI**](https://github.com/sun-guannan/VectCutAPI) ⭐2.4k | Open-source programmatic API and MCP server for CapCut/Jianying draft automation, letting AI agents assemble multi-track timelines, captions, and effects. | No GPU required (requires CapCut/Jianying) | Editable CapCut / Jianying Draft | ✂️ CapCut/Jianying / 🎞️ NLE/Timeline | — |
 
 <a id="programmatic-and-editors"></a>
 ## 💻 Programmatic Video & Open Editors
@@ -135,11 +135,12 @@ _Code-driven motion graphics frameworks, open-source video editors, and ComfyUI 
 | [**Manim (Community)**](https://github.com/ManimCommunity/manim) ⭐44.6k | Community-maintained Python animation engine behind 3Blue1Brown—widely paired with AI coding agents to generate math, tech, and explainer videos. | No GPU required (CPU / Python) | High-Precision MP4 / GIF | Output only | — |
 | [**MoviePy**](https://github.com/Zulko/moviepy) ⭐15.4k | Popular Python library for programmatic video editing, compositing, captions, and audio mixing—widely used as the assembly layer in AI video pipelines. | No GPU required (Python + FFmpeg) | MP4 / GIF Video | 🎞️ NLE/Timeline | — |
 | [**ComfyUI-LTXVideo**](https://github.com/Lightricks/ComfyUI-LTXVideo) ⭐4.3k | Official ComfyUI custom nodes by Lightricks for LTX-Video—supporting fast T2V/I2V, keyframe conditioning, and interactive storyboard workflows. | Requires ComfyUI (12GB+ VRAM recommended) | MP4 Video Clip / ComfyUI Workflow | 🧩 ComfyUI | — |
-| [**IC-Light**](https://github.com/lllyasviel/IC-Light) | Precision relighting and illumination-consistency model by lllyasviel (text or background conditioned), widely used in ComfyUI post-production. | 8GB+ VRAM recommended | Relit Frames / Images | 🧩 ComfyUI | — |
-| [**Light-A-Video**](https://github.com/bcmi/Light-A-Video) | Training-free zero-shot video relighting framework using progressive light fusion for temporally consistent illumination across clips. | 12GB–16GB+ VRAM recommended | Relit Consistent MP4 | 🧩 ComfyUI | — |
-| [**CodeFormer**](https://github.com/sczhou/CodeFormer) | Transformer-based blind face and video restoration framework for fixing AI-generated facial artifacts, blur, and compression degradation. | 6GB–8GB+ VRAM recommended (CPU supported) | Restored HD MP4 / Frames | 🧩 ComfyUI | — |
-| [**ComfyUI-Frame-Interpolation**](https://github.com/Fannovel16/ComfyUI-Frame-Interpolation) | Essential ComfyUI node suite integrating RIFE, FILM, and more for smooth frame interpolation and seamless multi-clip stitching. | Requires ComfyUI (8GB+ VRAM recommended) | Interpolated MP4 / ComfyUI Flow | 🧩 ComfyUI | — |
+| [**IC-Light**](https://github.com/lllyasviel/IC-Light) ⭐8.6k | Precision relighting and illumination-consistency model by lllyasviel (text or background conditioned), widely used in ComfyUI post-production. | 8GB+ VRAM recommended | Relit Frames / Images | 🧩 ComfyUI | — |
+| [**Light-A-Video**](https://github.com/bcmi/Light-A-Video) ⭐538 | Training-free zero-shot video relighting framework using progressive light fusion for temporally consistent illumination across clips. | 12GB–16GB+ VRAM recommended | Relit Consistent MP4 | 🧩 ComfyUI | — |
+| [**CodeFormer**](https://github.com/sczhou/CodeFormer) ⭐18.3k | Transformer-based blind face and video restoration framework for fixing AI-generated facial artifacts, blur, and compression degradation. | 6GB–8GB+ VRAM recommended (CPU supported) | Restored HD MP4 / Frames | 🧩 ComfyUI | — |
+| [**ComfyUI-Frame-Interpolation**](https://github.com/Fannovel16/ComfyUI-Frame-Interpolation) ⭐1.1k | Essential ComfyUI node suite integrating RIFE, FILM, and more for smooth frame interpolation and seamless multi-clip stitching. | Requires ComfyUI (8GB+ VRAM recommended) | Interpolated MP4 / ComfyUI Flow | 🧩 ComfyUI | — |
 | [**RobustVideoMatting**](https://github.com/PeterL1n/RobustVideoMatting) ⭐9.7k | Real-time green-screen-free video portrait matting engine outputting clean alpha foregrounds—ideal for placing speakers in front of motion graphics and charts. | 4GB+ VRAM real-time / ONNX & CoreML supported | Alpha Foreground / Matte Sequence | 🧩 ComfyUI / 🎞️ NLE/Timeline | — |
+| [**HyperFrames**](https://github.com/heygen-com/hyperframes) ⭐113.6k | HeyGen's open-source programmatic HTML/GSAP video framework and visual studio supporting multi-track timelines, keyframes, color grading, and AI agent workflows. | No GPU required (Node.js + Browser rendering) | MP4 Video / Editable Studio Project | 🎞️ NLE/Timeline | — |
 
 <a id="digital-human-lipsync"></a>
 ## 🗣️ Digital Humans & Lip-Sync
@@ -172,7 +173,7 @@ _Great audio makes great video. Open-source neural TTS, emotional speech synthes
 | [**Orpheus-TTS**](https://github.com/canopyai/Orpheus-TTS) ⭐6.4k | Llama-3B-based open-source emotive TTS and zero-shot voice cloning system with streaming low-latency inference and expressive tags. | 8GB–12GB+ VRAM recommended | Emotive WAV Audio | Output only | — |
 | [**ACE-Step 1.5**](https://github.com/ACE-Music/ACE-Step-1.5) ⭐16.4k | Open-source music generation foundation model co-developed by ACE Studio and StepFun—ideal for generating royalty-free BGM and soundtracks locally. | 8GB–12GB+ VRAM recommended | Royalty-Free BGM / Song WAV | Output only | — |
 | [**MMAudio**](https://github.com/hkchengrex/MMAudio) ⭐2.4k | CVPR 2025 video-to-audio model that generates tightly synchronized sound effects and ambience for silent AI-generated clips. | 6GB–8GB+ VRAM recommended | Synced SFX WAV / MP4 | 🧩 ComfyUI | — |
-| [**IndexTTS**](https://github.com/index-tts/index-tts) | Industrial-grade zero-shot TTS and voice cloning system by Bilibili/IndexTeam featuring decoupled emotion/timbre control and precise duration control. | 8GB+ VRAM recommended | Natural WAV Voiceover | Output only | — |
+| [**IndexTTS**](https://github.com/index-tts/index-tts) ⭐25.7k | Industrial-grade zero-shot TTS and voice cloning system by Bilibili/IndexTeam featuring decoupled emotion/timbre control and precise duration control. | 8GB+ VRAM recommended | Natural WAV Voiceover | Output only | — |
 
 <a id="foundation-models"></a>
 ## 🧠 Open-Weight Video Models
@@ -191,8 +192,8 @@ _Open-weight text-to-video and image-to-video foundation models for self-hosting
 | [**Wan2.2**](https://github.com/Wan-Video/Wan2.2) ⭐20.4k | Alibaba's next-gen MoE open-weight video model suite (5B TI2V to 27B MoE) supporting cinematic generation, audio-driven video, and character animation. | 12–24GB VRAM (5B) / 24GB+ (MoE) | 720p MP4 Video Clip | 🧩 ComfyUI | — |
 | [**Step-Video-T2V**](https://github.com/stepfun-ai/Step-Video-T2V) ⭐3.2k | StepFun's 30B-parameter MIT-licensed bilingual text-to-video model capable of generating up to 204 frames with strong motion coherence. | High-VRAM / Multi-GPU recommended | Long-Clip MP4 Video | Output only | — |
 | [**VACE**](https://github.com/ali-vilab/VACE) ⭐4.1k | Alibaba's all-in-one open-source video creation and editing model supporting reference-to-video, masked inpainting, V2V editing, and motion control. | 16GB–24GB+ VRAM recommended (ComfyUI supported) | Edited / Generated MP4 | 🧩 ComfyUI | — |
-| [**HunyuanVideo-1.5**](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) | Tencent's lightweight 8.3B T2V/I2V foundation model optimized with SSTA attention and step distillation for consumer single-GPU inference and LoRA fine-tuning. | 16GB–24GB VRAM recommended (consumer GPU friendly) | HD MP4 Video Clip | 🧩 ComfyUI | — |
-| [**LongCat-Video**](https://github.com/meituan-longcat/LongCat-Video) | Meituan's unified foundational video generation framework covering text-to-video, image-to-video, long-form continuation, and interactive video. | 16GB–24GB+ VRAM recommended | Long / Interactive MP4 Clip | 🧩 ComfyUI | — |
+| [**HunyuanVideo-1.5**](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) ⭐4.7k | Tencent's lightweight 8.3B T2V/I2V foundation model optimized with SSTA attention and step distillation for consumer single-GPU inference and LoRA fine-tuning. | 16GB–24GB VRAM recommended (consumer GPU friendly) | HD MP4 Video Clip | 🧩 ComfyUI | — |
+| [**LongCat-Video**](https://github.com/meituan-longcat/LongCat-Video) ⭐10.0k | Meituan's unified foundational video generation framework covering text-to-video, image-to-video, long-form continuation, and interactive video. | 16GB–24GB+ VRAM recommended | Long / Interactive MP4 Clip | 🧩 ComfyUI | — |
 
 ---
 
