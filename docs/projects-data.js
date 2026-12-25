@@ -3,7 +3,7 @@ window.AI_VIDEO_HUB_DATA = {
   "meta": {
     "name": "ai-video-hub",
     "version": "0.3.0",
-    "updated_at": "2026-12-24"
+    "updated_at": "2026-12-25"
   },
   "blueprints": [
     {
@@ -1007,7 +1007,7 @@ window.AI_VIDEO_HUB_DATA = {
         "zh-friendly",
         "one-click"
       ],
-      "recipe": null,
+      "recipe": "recipes/video-captioner/README.md",
       "stars": 16834,
       "last_pushed": "2026-09-12",
       "archived": false,
@@ -1862,6 +1862,91 @@ window.AI_VIDEO_HUB_DATA = {
       "secondary_edit": [
         "comfyui"
       ]
+    },
+    {
+      "id": "longcat-video",
+      "name": "LongCat-Video",
+      "repo": "meituan-longcat/LongCat-Video",
+      "url": "https://github.com/meituan-longcat/LongCat-Video",
+      "category": "foundation-models",
+      "summary_zh": "美团开源的统一基础视频生成大模型框架，支持文生视频、图生视频、长视频续写与交互式视频生成，衍生生态覆盖数字人对话场景。",
+      "summary_en": "Meituan's unified foundational video generation framework covering text-to-video, image-to-video, long-form continuation, and interactive video.",
+      "hardware_zh": "推荐 16GB~24GB+ 显存",
+      "hardware_en": "16GB–24GB+ VRAM recommended",
+      "gpu_tier": "high-gpu",
+      "cost_zh": "开源免费",
+      "cost_en": "Open-Weight",
+      "zh_support": "excellent",
+      "output_zh": "长视频 / 交互 MP4 片段",
+      "output_en": "Long / Interactive MP4 Clip",
+      "tags": [
+        "zh-friendly",
+        "comfyui"
+      ],
+      "secondary_edit": [
+        "comfyui"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false
+    },
+    {
+      "id": "bilinote",
+      "name": "BiliNote",
+      "repo": "JefferyHcool/BiliNote",
+      "url": "https://github.com/JefferyHcool/BiliNote",
+      "category": "subtitles-dubbing-clipping",
+      "summary_zh": "开源 AI 视频拉片与图文笔记助手，输入 B站 / YouTube / 本地视频自动转写、提炼结构化大纲并截取关键时间点画面，极其适合二创拆解与选题研究。",
+      "summary_en": "Open-source AI video note-taking and breakdown tool extracting transcripts, structured LLM summaries, and timestamped screenshots from Bilibili, YouTube, or local clips.",
+      "hardware_zh": "无卡可用（CPU / API / Docker）",
+      "hardware_en": "No GPU required (CPU / API / Docker)",
+      "gpu_tier": "no-gpu",
+      "cost_zh": "开源免费 + LLM API",
+      "cost_en": "Free + LLM API",
+      "zh_support": "excellent",
+      "output_zh": "带时间戳截图的 Markdown 笔记",
+      "output_en": "Timestamped Markdown Notes & Screenshots",
+      "tags": [
+        "no-gpu",
+        "zh-friendly",
+        "one-click",
+        "docker"
+      ],
+      "secondary_edit": [],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false
+    },
+    {
+      "id": "robust-video-matting",
+      "name": "RobustVideoMatting",
+      "repo": "PeterL1n/RobustVideoMatting",
+      "url": "https://github.com/PeterL1n/RobustVideoMatting",
+      "category": "programmatic-and-editors",
+      "summary_zh": "经典开源实时逐帧视频人像抠像引擎（无需绿幕），支持输出带透明通道前景层，常用于口播人像置于背景大字/图表前方的精剪包装。",
+      "summary_en": "Real-time green-screen-free video portrait matting engine outputting clean alpha foregrounds—ideal for placing speakers in front of motion graphics and charts.",
+      "hardware_zh": "4GB+ 显存即可实时 / 支持 ONNX 与 CoreML",
+      "hardware_en": "4GB+ VRAM real-time / ONNX & CoreML supported",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（GPL-3.0）",
+      "cost_en": "Completely Free (GPL-3.0)",
+      "zh_support": "good",
+      "output_zh": "透明通道人像前景 / Alpha 遮罩",
+      "output_en": "Alpha Foreground / Matte Sequence",
+      "tags": [
+        "comfyui",
+        "post-fix"
+      ],
+      "secondary_edit": [
+        "comfyui",
+        "nle"
+      ],
+      "recipe": null,
+      "stars": 9714,
+      "last_pushed": "2024-04-02",
+      "archived": false
     }
   ]
 };
