@@ -3,7 +3,7 @@ window.AI_VIDEO_HUB_DATA = {
   "meta": {
     "name": "ai-video-hub",
     "version": "0.3.0",
-    "updated_at": "2026-12-25"
+    "updated_at": "2026-12-26"
   },
   "blueprints": [
     {
@@ -1975,6 +1975,61 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 113643,
       "last_pushed": "2026-12-25",
+      "archived": false
+    },
+    {
+      "id": "voxcpm",
+      "name": "VoxCPM",
+      "repo": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "category": "audio-tts-voice",
+      "summary_zh": "面壁智能开源的免分词器多语种 TTS 与声音克隆模型（基于 MiniCPM 底座），支持 48kHz 录音棚级音质与自然语言音色设计（Voice Design）。",
+      "summary_en": "OpenBMB's tokenizer-free multilingual TTS and voice cloning model supporting 48kHz studio-quality audio and natural-language Voice Design.",
+      "hardware_zh": "推荐 8GB+ 显存",
+      "hardware_en": "8GB+ VRAM recommended",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（Apache 2.0）",
+      "cost_en": "Completely Free (Apache 2.0)",
+      "zh_support": "excellent",
+      "output_zh": "48kHz 高清配音 WAV",
+      "output_en": "48kHz Studio WAV Audio",
+      "tags": [
+        "zh-friendly",
+        "voice-clone"
+      ],
+      "secondary_edit": [],
+      "recipe": null,
+      "stars": 44650,
+      "last_pushed": "2026-11-09",
+      "archived": false
+    },
+    {
+      "id": "whisperlivekit",
+      "name": "WhisperLiveKit",
+      "repo": "QuentinFuxa/WhisperLiveKit",
+      "url": "https://github.com/QuentinFuxa/WhisperLiveKit",
+      "category": "subtitles-dubbing-clipping",
+      "summary_zh": "开源本地实时流式语音识别与字幕工具箱，支持超低延迟边录边出字幕、多人说话人分离与实时翻译，适合直播、录屏与播客实时字幕。",
+      "summary_en": "Local real-time streaming speech-to-text toolkit with ultra-low-latency live captions, speaker diarization, and real-time translation.",
+      "hardware_zh": "CPU 可跑 / 推荐 4GB+ 显存或 Apple Silicon",
+      "hardware_en": "CPU or 4GB+ VRAM / Apple Silicon",
+      "gpu_tier": "no-gpu",
+      "cost_zh": "完全免费（MIT）",
+      "cost_en": "Completely Free (MIT)",
+      "zh_support": "excellent",
+      "output_zh": "实时字幕流 / SRT 字幕",
+      "output_en": "Live Captions / SRT Subtitles",
+      "tags": [
+        "no-gpu",
+        "zh-friendly",
+        "one-click"
+      ],
+      "secondary_edit": [
+        "nle"
+      ],
+      "recipe": null,
+      "stars": 11499,
+      "last_pushed": "2026-12-24",
       "archived": false
     }
   ]

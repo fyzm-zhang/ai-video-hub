@@ -4,7 +4,7 @@
 
 **English** | [简体中文](./README.zh-CN.md) | [🌐 Interactive Web Catalog](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 Contributing](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-66-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-25-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-68-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-26-orange?style=flat-square)
 
 ---
 
@@ -24,11 +24,11 @@
 
 - [🧩 Workflow Blueprints (5)](#workflow-blueprints)
 - [🎬 Script-to-Video Automation (6)](#short-video-automation)
-- [🎙️ Subtitles, Dubbing & Clipping (10)](#subtitles-dubbing-clipping)
+- [🎙️ Subtitles, Dubbing & Clipping (11)](#subtitles-dubbing-clipping)
 - [🤖 Agent Skills, MCP & CapCut/Jianying (6)](#agent-mcp-jianying)
 - [💻 Programmatic Video & Open Editors (15)](#programmatic-and-editors)
 - [🗣️ Digital Humans & Lip-Sync (6)](#digital-human-lipsync)
-- [🔊 AI Voice, TTS & Cloning (11)](#audio-tts-voice)
+- [🔊 AI Voice, TTS & Cloning (12)](#audio-tts-voice)
 - [🧠 Open-Weight Video Models (12)](#foundation-models)
 - [🚀 Ready-to-Run Recipes (`recipes/`)](#-ready-to-run-recipes-recipes)
 - [🛠️ Contributing](#️-contributing)
@@ -104,6 +104,7 @@ _Precision subtitle generation, multilingual dubbing, silence removal, and smart
 | [**WhisperX**](https://github.com/m-bain/whisperX) ⭐27.0k | Fast automatic speech recognition with word-level timestamp alignment and speaker diarization—essential for kinetic captions and multi-speaker editing. | CPU or 4–8GB VRAM for ultra-fast inference | Word-Level JSON / SRT / VTT | 🎞️ NLE/Timeline | — |
 | [**yt-dlp**](https://github.com/yt-dlp/yt-dlp) ⭐217.2k | Feature-rich CLI media and subtitle downloader supporting 1,000+ sites—the standard ingestion tool for AI video repurposing and dubbing pipelines. | No GPU required (CLI) | MP4 / Audio / Subtitles | Output only | — |
 | [**BiliNote**](https://github.com/JefferyHcool/BiliNote) ⭐8.0k | Open-source AI video note-taking and breakdown tool extracting transcripts, structured LLM summaries, and timestamped screenshots from Bilibili, YouTube, or local clips. | No GPU required (CPU / API / Docker) | Timestamped Markdown Notes & Screenshots | Output only | — |
+| [**WhisperLiveKit**](https://github.com/QuentinFuxa/WhisperLiveKit) ⭐11.5k | Local real-time streaming speech-to-text toolkit with ultra-low-latency live captions, speaker diarization, and real-time translation. | CPU or 4GB+ VRAM / Apple Silicon | Live Captions / SRT Subtitles | 🎞️ NLE/Timeline | — |
 
 <a id="agent-mcp-jianying"></a>
 ## 🤖 Agent Skills, MCP & CapCut/Jianying
@@ -174,6 +175,7 @@ _Great audio makes great video. Open-source neural TTS, emotional speech synthes
 | [**ACE-Step 1.5**](https://github.com/ACE-Music/ACE-Step-1.5) ⭐16.4k | Open-source music generation foundation model co-developed by ACE Studio and StepFun—ideal for generating royalty-free BGM and soundtracks locally. | 8GB–12GB+ VRAM recommended | Royalty-Free BGM / Song WAV | Output only | — |
 | [**MMAudio**](https://github.com/hkchengrex/MMAudio) ⭐2.4k | CVPR 2025 video-to-audio model that generates tightly synchronized sound effects and ambience for silent AI-generated clips. | 6GB–8GB+ VRAM recommended | Synced SFX WAV / MP4 | 🧩 ComfyUI | — |
 | [**IndexTTS**](https://github.com/index-tts/index-tts) ⭐25.7k | Industrial-grade zero-shot TTS and voice cloning system by Bilibili/IndexTeam featuring decoupled emotion/timbre control and precise duration control. | 8GB+ VRAM recommended | Natural WAV Voiceover | Output only | — |
+| [**VoxCPM**](https://github.com/OpenBMB/VoxCPM) ⭐44.6k | OpenBMB's tokenizer-free multilingual TTS and voice cloning model supporting 48kHz studio-quality audio and natural-language Voice Design. | 8GB+ VRAM recommended | 48kHz Studio WAV Audio | Output only | — |
 
 <a id="foundation-models"></a>
 ## 🧠 Open-Weight Video Models

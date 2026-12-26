@@ -4,7 +4,7 @@
 
 [English](./README.md) | **简体中文** | [🌐 在线筛选导航页](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 推荐项目 / 贡献指南](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-66-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-25-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-68-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-26-orange?style=flat-square)
 
 ---
 
@@ -24,11 +24,11 @@
 
 - [🧩 真实组合拳方案 / Workflow Blueprints (5)](#workflow-blueprints)
 - [🎬 文案 / 图文一键成片 (6)](#short-video-automation)
-- [🎙️ 口播精剪 / 字幕 / 视频翻译 (10)](#subtitles-dubbing-clipping)
+- [🎙️ 口播精剪 / 字幕 / 视频翻译 (11)](#subtitles-dubbing-clipping)
 - [🤖 AI Agent / MCP / 剪映自动化 (6)](#agent-mcp-jianying)
 - [💻 代码动效 & 开源剪辑器 (15)](#programmatic-and-editors)
 - [🗣️ 数字人 & 嘴型同步 (6)](#digital-human-lipsync)
-- [🔊 AI 配音与声音克隆 (11)](#audio-tts-voice)
+- [🔊 AI 配音与声音克隆 (12)](#audio-tts-voice)
 - [🧠 开源底层视频生成模型 (12)](#foundation-models)
 - [🚀 一键启动食谱 (`recipes/`)](#-一键启动食谱-recipes)
 - [🛠️ 如何参与贡献](#️-如何参与贡献)
@@ -104,6 +104,7 @@ _面向口播、播客、长视频的自动字幕对齐、多语种配音翻译�
 | [**WhisperX**](https://github.com/m-bain/whisperX) ⭐27.0k | 基于 Faster-Whisper 的工业级语音识别与强制对齐引擎，支持精准到毫秒的逐字时间戳与多人说话人分离，是口播动效卡点与多人口播字幕的底层基石。 | CPU 可跑 / 推荐 4GB~8GB 显存极速推理 | 词级 JSON / SRT / VTT 字幕 | 🎞️ NLE/字幕轨 | — |
 | [**yt-dlp**](https://github.com/yt-dlp/yt-dlp) ⭐217.2k | 开源全网音视频与字幕下载神器，支持 YouTube、B站等上千个平台，是海外视频二创、B-roll 采集与 AI 字幕翻译流水线的标准入口。 | 无卡可用（纯 CPU 命令行） | MP4 / 音频 / 原始字幕 | 仅成片/素材 | — |
 | [**BiliNote**](https://github.com/JefferyHcool/BiliNote) ⭐8.0k | 开源 AI 视频拉片与图文笔记助手，输入 B站 / YouTube / 本地视频自动转写、提炼结构化大纲并截取关键时间点画面，极其适合二创拆解与选题研究。 | 无卡可用（CPU / API / Docker） | 带时间戳截图的 Markdown 笔记 | 仅成片/素材 | — |
+| [**WhisperLiveKit**](https://github.com/QuentinFuxa/WhisperLiveKit) ⭐11.5k | 开源本地实时流式语音识别与字幕工具箱，支持超低延迟边录边出字幕、多人说话人分离与实时翻译，适合直播、录屏与播客实时字幕。 | CPU 可跑 / 推荐 4GB+ 显存或 Apple Silicon | 实时字幕流 / SRT 字幕 | 🎞️ NLE/字幕轨 | — |
 
 <a id="agent-mcp-jianying"></a>
 ## 🤖 AI Agent / MCP / 剪映自动化
@@ -174,6 +175,7 @@ _视频的半条命是声音。精选开源高自然度语音合成（TTS）与�
 | [**ACE-Step 1.5**](https://github.com/ACE-Music/ACE-Step-1.5) ⭐16.4k | ACE Studio 与阶跃星辰联合开源的音乐生成基础大模型，支持本地免费生成高质量无版权背景音乐（BGM）与人声歌曲，彻底规避短视频配乐版权风险。 | 推荐 8GB~12GB+ 显存 | 无版权 BGM / 歌曲 WAV | 仅成片/素材 | — |
 | [**MMAudio**](https://github.com/hkchengrex/MMAudio) ⭐2.4k | CVPR 2025 开源视频转音频模型：读取画面内容自动生成精准同步的音效与环境音，为无声 AI 视频一键补上拟音。 | 推荐 6GB~8GB+ 显存 | 同步音效 WAV / 配音效 MP4 | 🧩 ComfyUI | — |
 | [**IndexTTS**](https://github.com/index-tts/index-tts) ⭐25.7k | B站开源的工业级高可控零样本 TTS 与声音克隆系统，支持音色与情绪解耦控制、精准语速/时长对齐，中文口播与多语种配音表现极佳。 | 推荐 8GB+ 显存 | 高自然度 WAV 配音 | 仅成片/素材 | — |
+| [**VoxCPM**](https://github.com/OpenBMB/VoxCPM) ⭐44.6k | 面壁智能开源的免分词器多语种 TTS 与声音克隆模型（基于 MiniCPM 底座），支持 48kHz 录音棚级音质与自然语言音色设计（Voice Design）。 | 推荐 8GB+ 显存 | 48kHz 高清配音 WAV | 仅成片/素材 | — |
 
 <a id="foundation-models"></a>
 ## 🧠 开源底层视频生成模型
