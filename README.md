@@ -4,7 +4,7 @@
 
 **English** | [简体中文](./README.zh-CN.md) | [🌐 Interactive Web Catalog](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 Contributing](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-68-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-26-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-70-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-27-orange?style=flat-square)
 
 ---
 
@@ -28,8 +28,8 @@
 - [🤖 Agent Skills, MCP & CapCut/Jianying (6)](#agent-mcp-jianying)
 - [💻 Programmatic Video & Open Editors (15)](#programmatic-and-editors)
 - [🗣️ Digital Humans & Lip-Sync (6)](#digital-human-lipsync)
-- [🔊 AI Voice, TTS & Cloning (12)](#audio-tts-voice)
-- [🧠 Open-Weight Video Models (12)](#foundation-models)
+- [🔊 AI Voice, TTS & Cloning (13)](#audio-tts-voice)
+- [🧠 Open-Weight Video Models (13)](#foundation-models)
 - [🚀 Ready-to-Run Recipes (`recipes/`)](#-ready-to-run-recipes-recipes)
 - [🛠️ Contributing](#️-contributing)
 
@@ -176,6 +176,7 @@ _Great audio makes great video. Open-source neural TTS, emotional speech synthes
 | [**MMAudio**](https://github.com/hkchengrex/MMAudio) ⭐2.4k | CVPR 2025 video-to-audio model that generates tightly synchronized sound effects and ambience for silent AI-generated clips. | 6GB–8GB+ VRAM recommended | Synced SFX WAV / MP4 | 🧩 ComfyUI | — |
 | [**IndexTTS**](https://github.com/index-tts/index-tts) ⭐25.7k | Industrial-grade zero-shot TTS and voice cloning system by Bilibili/IndexTeam featuring decoupled emotion/timbre control and precise duration control. | 8GB+ VRAM recommended | Natural WAV Voiceover | Output only | — |
 | [**VoxCPM**](https://github.com/OpenBMB/VoxCPM) ⭐44.6k | OpenBMB's tokenizer-free multilingual TTS and voice cloning model supporting 48kHz studio-quality audio and natural-language Voice Design. | 8GB+ VRAM recommended | 48kHz Studio WAV Audio | Output only | — |
+| [**HunyuanVideo-Foley**](https://github.com/Tencent-Hunyuan/HunyuanVideo-Foley) ⭐1.1k | Tencent Hunyuan's end-to-end Text-Video-to-Audio diffusion framework generating high-fidelity Foley SFX tightly synced with video dynamics. | 12GB–16GB+ VRAM recommended | Synced Foley WAV / MP4 | 🧩 ComfyUI | — |
 
 <a id="foundation-models"></a>
 ## 🧠 Open-Weight Video Models
@@ -196,6 +197,7 @@ _Open-weight text-to-video and image-to-video foundation models for self-hosting
 | [**VACE**](https://github.com/ali-vilab/VACE) ⭐4.1k | Alibaba's all-in-one open-source video creation and editing model supporting reference-to-video, masked inpainting, V2V editing, and motion control. | 16GB–24GB+ VRAM recommended (ComfyUI supported) | Edited / Generated MP4 | 🧩 ComfyUI | — |
 | [**HunyuanVideo-1.5**](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) ⭐4.7k | Tencent's lightweight 8.3B T2V/I2V foundation model optimized with SSTA attention and step distillation for consumer single-GPU inference and LoRA fine-tuning. | 16GB–24GB VRAM recommended (consumer GPU friendly) | HD MP4 Video Clip | 🧩 ComfyUI | — |
 | [**LongCat-Video**](https://github.com/meituan-longcat/LongCat-Video) ⭐10.0k | Meituan's unified foundational video generation framework covering text-to-video, image-to-video, long-form continuation, and interactive video. | 16GB–24GB+ VRAM recommended | Long / Interactive MP4 Clip | 🧩 ComfyUI | — |
+| [**SkyReels-A2**](https://github.com/SkyworkAI/SkyReels-A2) ⭐715 | Skywork AI's open-source Elements-to-Video (E2V) diffusion transformer framework for composing multiple characters, objects, and scenes consistently. | 16GB–24GB+ VRAM recommended | Multi-Element Composed MP4 | 🧩 ComfyUI | — |
 
 ---
 

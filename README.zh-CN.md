@@ -4,7 +4,7 @@
 
 [English](./README.md) | **简体中文** | [🌐 在线筛选导航页](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 推荐项目 / 贡献指南](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-68-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-26-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-70-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-27-orange?style=flat-square)
 
 ---
 
@@ -28,8 +28,8 @@
 - [🤖 AI Agent / MCP / 剪映自动化 (6)](#agent-mcp-jianying)
 - [💻 代码动效 & 开源剪辑器 (15)](#programmatic-and-editors)
 - [🗣️ 数字人 & 嘴型同步 (6)](#digital-human-lipsync)
-- [🔊 AI 配音与声音克隆 (12)](#audio-tts-voice)
-- [🧠 开源底层视频生成模型 (12)](#foundation-models)
+- [🔊 AI 配音与声音克隆 (13)](#audio-tts-voice)
+- [🧠 开源底层视频生成模型 (13)](#foundation-models)
 - [🚀 一键启动食谱 (`recipes/`)](#-一键启动食谱-recipes)
 - [🛠️ 如何参与贡献](#️-如何参与贡献)
 
@@ -176,6 +176,7 @@ _视频的半条命是声音。精选开源高自然度语音合成（TTS）与�
 | [**MMAudio**](https://github.com/hkchengrex/MMAudio) ⭐2.4k | CVPR 2025 开源视频转音频模型：读取画面内容自动生成精准同步的音效与环境音，为无声 AI 视频一键补上拟音。 | 推荐 6GB~8GB+ 显存 | 同步音效 WAV / 配音效 MP4 | 🧩 ComfyUI | — |
 | [**IndexTTS**](https://github.com/index-tts/index-tts) ⭐25.7k | B站开源的工业级高可控零样本 TTS 与声音克隆系统，支持音色与情绪解耦控制、精准语速/时长对齐，中文口播与多语种配音表现极佳。 | 推荐 8GB+ 显存 | 高自然度 WAV 配音 | 仅成片/素材 | — |
 | [**VoxCPM**](https://github.com/OpenBMB/VoxCPM) ⭐44.6k | 面壁智能开源的免分词器多语种 TTS 与声音克隆模型（基于 MiniCPM 底座），支持 48kHz 录音棚级音质与自然语言音色设计（Voice Design）。 | 推荐 8GB+ 显存 | 48kHz 高清配音 WAV | 仅成片/素材 | — |
+| [**HunyuanVideo-Foley**](https://github.com/Tencent-Hunyuan/HunyuanVideo-Foley) ⭐1.1k | 腾讯混元开源的端到端文本/视频转音频（TV2A）拟音生成框架，根据画面动作与语义自动生成高保真、精准卡点的同步音效与环境声。 | 推荐 12GB~16GB+ 显存 | 同步拟音 WAV / 配音效 MP4 | 🧩 ComfyUI | — |
 
 <a id="foundation-models"></a>
 ## 🧠 开源底层视频生成模型
@@ -196,6 +197,7 @@ _可本地部署或微调的文生视频 / 图生视频基础大模型，适合�
 | [**VACE**](https://github.com/ali-vilab/VACE) ⭐4.1k | 阿里通义开源的一体化视频生成与编辑大模型（基于 Wan2.1/LTX），支持参考图生视频、局部遮罩重绘、视频风格迁移与动作控制。 | 推荐 16GB~24GB+ 显存（支持 ComfyUI 节点） | 编辑/生成 MP4 视频 | 🧩 ComfyUI | — |
 | [**HunyuanVideo-1.5**](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) ⭐4.7k | 腾讯混元开源的轻量高效 8.3B 文/图生视频大模型，采用 SSTA 注意力与步数蒸馏优化，在消费级单卡（如 RTX 4090）上即可高效推理与 LoRA 微调。 | 推荐 16GB~24GB 显存（消费级单卡友好） | 高清 MP4 视频片段 | 🧩 ComfyUI | — |
 | [**LongCat-Video**](https://github.com/meituan-longcat/LongCat-Video) ⭐10.0k | 美团开源的统一基础视频生成大模型框架，支持文生视频、图生视频、长视频续写与交互式视频生成，衍生生态覆盖数字人对话场景。 | 推荐 16GB~24GB+ 显存 | 长视频 / 交互 MP4 片段 | 🧩 ComfyUI | — |
+| [**SkyReels-A2**](https://github.com/SkyworkAI/SkyReels-A2) ⭐715 | 昆仑万维开源的多主体元素合成视频框架（Elements-to-Video），支持将多个指定人物、道具与背景组合进同一镜头并保持外观高度一致。 | 推荐 16GB~24GB+ 显存 | 多主体合成 MP4 片段 | 🧩 ComfyUI | — |
 
 ---
 

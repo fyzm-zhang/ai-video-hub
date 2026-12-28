@@ -3,7 +3,7 @@ window.AI_VIDEO_HUB_DATA = {
   "meta": {
     "name": "ai-video-hub",
     "version": "0.3.0",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-27"
   },
   "blueprints": [
     {
@@ -2030,6 +2030,62 @@ window.AI_VIDEO_HUB_DATA = {
       "recipe": null,
       "stars": 11499,
       "last_pushed": "2026-12-24",
+      "archived": false
+    },
+    {
+      "id": "hunyuanvideo-foley",
+      "name": "HunyuanVideo-Foley",
+      "repo": "Tencent-Hunyuan/HunyuanVideo-Foley",
+      "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-Foley",
+      "category": "audio-tts-voice",
+      "summary_zh": "腾讯混元开源的端到端文本/视频转音频（TV2A）拟音生成框架，根据画面动作与语义自动生成高保真、精准卡点的同步音效与环境声。",
+      "summary_en": "Tencent Hunyuan's end-to-end Text-Video-to-Audio diffusion framework generating high-fidelity Foley SFX tightly synced with video dynamics.",
+      "hardware_zh": "推荐 12GB~16GB+ 显存",
+      "hardware_en": "12GB–16GB+ VRAM recommended",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "开源免费（本地推理）",
+      "cost_en": "Open-Weight (local)",
+      "zh_support": "excellent",
+      "output_zh": "同步拟音 WAV / 配音效 MP4",
+      "output_en": "Synced Foley WAV / MP4",
+      "tags": [
+        "zh-friendly",
+        "comfyui"
+      ],
+      "secondary_edit": [
+        "comfyui"
+      ],
+      "recipe": null,
+      "stars": 1119,
+      "last_pushed": "2025-09-28",
+      "archived": false
+    },
+    {
+      "id": "skyreels-a2",
+      "name": "SkyReels-A2",
+      "repo": "SkyworkAI/SkyReels-A2",
+      "url": "https://github.com/SkyworkAI/SkyReels-A2",
+      "category": "foundation-models",
+      "summary_zh": "昆仑万维开源的多主体元素合成视频框架（Elements-to-Video），支持将多个指定人物、道具与背景组合进同一镜头并保持外观高度一致。",
+      "summary_en": "Skywork AI's open-source Elements-to-Video (E2V) diffusion transformer framework for composing multiple characters, objects, and scenes consistently.",
+      "hardware_zh": "推荐 16GB~24GB+ 显存",
+      "hardware_en": "16GB–24GB+ VRAM recommended",
+      "gpu_tier": "high-gpu",
+      "cost_zh": "开源免费",
+      "cost_en": "Open-Weight",
+      "zh_support": "excellent",
+      "output_zh": "多主体合成 MP4 片段",
+      "output_en": "Multi-Element Composed MP4",
+      "tags": [
+        "zh-friendly",
+        "comfyui"
+      ],
+      "secondary_edit": [
+        "comfyui"
+      ],
+      "recipe": null,
+      "stars": 715,
+      "last_pushed": "2025-06-03",
       "archived": false
     }
   ]
