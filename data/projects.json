@@ -2086,6 +2086,64 @@
       "stars": 715,
       "last_pushed": "2025-06-03",
       "archived": false
+    },
+    {
+      "id": "real-esrgan",
+      "name": "Real-ESRGAN",
+      "repo": "xinntao/Real-ESRGAN",
+      "url": "https://github.com/xinntao/Real-ESRGAN",
+      "category": "programmatic-and-editors",
+      "summary_zh": "开源图像与视频超分修复的行业标杆模型，专门针对实拍与动漫风格 AI 生成视频做清晰度放大与压缩伪影去除，广泛内置于 ComfyUI 与各大后期工具。",
+      "summary_en": "Industry-standard open-source blind super-resolution and restoration toolkit for upscaling and de-artifacting both realistic and anime AI video clips.",
+      "hardware_zh": "4GB+ 显存即可（支持 NCNN/Vulkan 跨平台）",
+      "hardware_en": "4GB+ VRAM (NCNN/Vulkan cross-platform supported)",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（BSD-3-Clause）",
+      "cost_en": "Completely Free (BSD-3-Clause)",
+      "zh_support": "good",
+      "output_zh": "高清超分 MP4 / 帧序列",
+      "output_en": "Upscaled HD MP4 / Frames",
+      "tags": [
+        "comfyui",
+        "post-fix"
+      ],
+      "secondary_edit": [
+        "comfyui",
+        "nle"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false
+    },
+    {
+      "id": "practical-rife",
+      "name": "Practical-RIFE",
+      "repo": "hzwer/Practical-RIFE",
+      "url": "https://github.com/hzwer/Practical-RIFE",
+      "category": "programmatic-and-editors",
+      "summary_zh": "RIFE 实时视频插帧/补帧算法的官方工程化实现，可将 16fps/24fps 的 AI 生成视频极速补帧至 60fps 并平滑多段衔接过渡。",
+      "summary_en": "Official practical engineering implementation of RIFE real-time video frame interpolation—smoothly boosts 16–24fps AI clips to 60fps.",
+      "hardware_zh": "4GB~8GB+ 显存即可极速运行",
+      "hardware_en": "4GB–8GB+ VRAM for fast inference",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（MIT）",
+      "cost_en": "Completely Free (MIT)",
+      "zh_support": "good",
+      "output_zh": "高帧率丝滑 MP4",
+      "output_en": "High-FPS Smooth MP4",
+      "tags": [
+        "comfyui",
+        "post-fix"
+      ],
+      "secondary_edit": [
+        "comfyui",
+        "nle"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false
     }
   ]
 }

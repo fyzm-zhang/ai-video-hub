@@ -4,7 +4,7 @@
 
 **English** | [简体中文](./README.zh-CN.md) | [🌐 Interactive Web Catalog](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 Contributing](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-70-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-28-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-72-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-28-orange?style=flat-square)
 
 ---
 
@@ -26,7 +26,7 @@
 - [🎬 Script-to-Video Automation (6)](#short-video-automation)
 - [🎙️ Subtitles, Dubbing & Clipping (11)](#subtitles-dubbing-clipping)
 - [🤖 Agent Skills, MCP & CapCut/Jianying (6)](#agent-mcp-jianying)
-- [💻 Programmatic Video & Open Editors (15)](#programmatic-and-editors)
+- [💻 Programmatic Video & Open Editors (17)](#programmatic-and-editors)
 - [🗣️ Digital Humans & Lip-Sync (6)](#digital-human-lipsync)
 - [🔊 AI Voice, TTS & Cloning (13)](#audio-tts-voice)
 - [🧠 Open-Weight Video Models (13)](#foundation-models)
@@ -142,6 +142,8 @@ _Code-driven motion graphics frameworks, open-source video editors, and ComfyUI 
 | [**ComfyUI-Frame-Interpolation**](https://github.com/Fannovel16/ComfyUI-Frame-Interpolation) ⭐1.1k | Essential ComfyUI node suite integrating RIFE, FILM, and more for smooth frame interpolation and seamless multi-clip stitching. | Requires ComfyUI (8GB+ VRAM recommended) | Interpolated MP4 / ComfyUI Flow | 🧩 ComfyUI | — |
 | [**RobustVideoMatting**](https://github.com/PeterL1n/RobustVideoMatting) ⭐9.8k | Real-time green-screen-free video portrait matting engine outputting clean alpha foregrounds—ideal for placing speakers in front of motion graphics and charts. | 4GB+ VRAM real-time / ONNX & CoreML supported | Alpha Foreground / Matte Sequence | 🧩 ComfyUI / 🎞️ NLE/Timeline | — |
 | [**HyperFrames**](https://github.com/heygen-com/hyperframes) ⭐115.3k | HeyGen's open-source programmatic HTML/GSAP video framework and visual studio supporting multi-track timelines, keyframes, color grading, and AI agent workflows. | No GPU required (Node.js + Browser rendering) | MP4 Video / Editable Studio Project | 🎞️ NLE/Timeline | — |
+| [**Real-ESRGAN**](https://github.com/xinntao/Real-ESRGAN) | Industry-standard open-source blind super-resolution and restoration toolkit for upscaling and de-artifacting both realistic and anime AI video clips. | 4GB+ VRAM (NCNN/Vulkan cross-platform supported) | Upscaled HD MP4 / Frames | 🧩 ComfyUI / 🎞️ NLE/Timeline | — |
+| [**Practical-RIFE**](https://github.com/hzwer/Practical-RIFE) | Official practical engineering implementation of RIFE real-time video frame interpolation—smoothly boosts 16–24fps AI clips to 60fps. | 4GB–8GB+ VRAM for fast inference | High-FPS Smooth MP4 | 🧩 ComfyUI / 🎞️ NLE/Timeline | — |
 
 <a id="digital-human-lipsync"></a>
 ## 🗣️ Digital Humans & Lip-Sync

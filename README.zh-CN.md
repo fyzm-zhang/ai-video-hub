@@ -4,7 +4,7 @@
 
 [English](./README.md) | **简体中文** | [🌐 在线筛选导航页](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 推荐项目 / 贡献指南](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-70-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-28-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-72-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-28-orange?style=flat-square)
 
 ---
 
@@ -26,7 +26,7 @@
 - [🎬 文案 / 图文一键成片 (6)](#short-video-automation)
 - [🎙️ 口播精剪 / 字幕 / 视频翻译 (11)](#subtitles-dubbing-clipping)
 - [🤖 AI Agent / MCP / 剪映自动化 (6)](#agent-mcp-jianying)
-- [💻 代码动效 & 开源剪辑器 (15)](#programmatic-and-editors)
+- [💻 代码动效 & 开源剪辑器 (17)](#programmatic-and-editors)
 - [🗣️ 数字人 & 嘴型同步 (6)](#digital-human-lipsync)
 - [🔊 AI 配音与声音克隆 (13)](#audio-tts-voice)
 - [🧠 开源底层视频生成模型 (13)](#foundation-models)
@@ -142,6 +142,8 @@ _用前端代码生成高精度动效视频，或开源替代剪映/CapCut、Com
 | [**ComfyUI-Frame-Interpolation**](https://github.com/Fannovel16/ComfyUI-Frame-Interpolation) ⭐1.1k | ComfyUI 社区标配的视频补帧与多段衔接节点套件，集成 RIFE、FILM 等主流插帧模型，轻松消除多段 AI 视频拼接时的卡顿与跳帧。 | 需配合 ComfyUI（推荐 8GB+ 显存） | 丝滑补帧 MP4 / ComfyUI 节点流 | 🧩 ComfyUI | — |
 | [**RobustVideoMatting**](https://github.com/PeterL1n/RobustVideoMatting) ⭐9.8k | 经典开源实时逐帧视频人像抠像引擎（无需绿幕），支持输出带透明通道前景层，常用于口播人像置于背景大字/图表前方的精剪包装。 | 4GB+ 显存即可实时 / 支持 ONNX 与 CoreML | 透明通道人像前景 / Alpha 遮罩 | 🧩 ComfyUI / 🎞️ NLE/字幕轨 | — |
 | [**HyperFrames**](https://github.com/heygen-com/hyperframes) ⭐115.3k | HeyGen 开源的程序化 HTML/GSAP 视频创作与可视化工作室框架，支持代码驱动多轨时间轴、关键帧动效、调色与 AI Agent 协作渲染（可搭配社区简体中文汉化包 hyperframes-zh 使用）。 | 无卡可用（Node.js + 浏览器渲染） | MP4 成片 / 可编辑 Studio 工程 | 🎞️ NLE/字幕轨 | — |
+| [**Real-ESRGAN**](https://github.com/xinntao/Real-ESRGAN) | 开源图像与视频超分修复的行业标杆模型，专门针对实拍与动漫风格 AI 生成视频做清晰度放大与压缩伪影去除，广泛内置于 ComfyUI 与各大后期工具。 | 4GB+ 显存即可（支持 NCNN/Vulkan 跨平台） | 高清超分 MP4 / 帧序列 | 🧩 ComfyUI / 🎞️ NLE/字幕轨 | — |
+| [**Practical-RIFE**](https://github.com/hzwer/Practical-RIFE) | RIFE 实时视频插帧/补帧算法的官方工程化实现，可将 16fps/24fps 的 AI 生成视频极速补帧至 60fps 并平滑多段衔接过渡。 | 4GB~8GB+ 显存即可极速运行 | 高帧率丝滑 MP4 | 🧩 ComfyUI / 🎞️ NLE/字幕轨 | — |
 
 <a id="digital-human-lipsync"></a>
 ## 🗣️ 数字人 & 嘴型同步
