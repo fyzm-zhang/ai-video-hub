@@ -4,7 +4,7 @@
 
 **English** | [简体中文](./README.zh-CN.md) | [🌐 Interactive Web Catalog](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 Contributing](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-74-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-29-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-75-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-30-orange?style=flat-square)
 
 ---
 
@@ -24,7 +24,7 @@
 
 - [🧩 Workflow Blueprints (5)](#workflow-blueprints)
 - [🎬 Script-to-Video Automation (6)](#short-video-automation)
-- [🎙️ Subtitles, Dubbing & Clipping (11)](#subtitles-dubbing-clipping)
+- [🎙️ Subtitles, Dubbing & Clipping (12)](#subtitles-dubbing-clipping)
 - [🤖 Agent Skills, MCP & CapCut/Jianying (6)](#agent-mcp-jianying)
 - [💻 Programmatic Video & Open Editors (18)](#programmatic-and-editors)
 - [🗣️ Digital Humans & Lip-Sync (6)](#digital-human-lipsync)
@@ -105,6 +105,7 @@ _Precision subtitle generation, multilingual dubbing, silence removal, and smart
 | [**yt-dlp**](https://github.com/yt-dlp/yt-dlp) ⭐219.0k | Feature-rich CLI media and subtitle downloader supporting 1,000+ sites—the standard ingestion tool for AI video repurposing and dubbing pipelines. | No GPU required (CLI) | MP4 / Audio / Subtitles | Output only | — |
 | [**BiliNote**](https://github.com/JefferyHcool/BiliNote) ⭐8.0k | Open-source AI video note-taking and breakdown tool extracting transcripts, structured LLM summaries, and timestamped screenshots from Bilibili, YouTube, or local clips. | No GPU required (CPU / API / Docker) | Timestamped Markdown Notes & Screenshots | Output only | — |
 | [**WhisperLiveKit**](https://github.com/QuentinFuxa/WhisperLiveKit) ⭐11.5k | Local real-time streaming speech-to-text toolkit with ultra-low-latency live captions, speaker diarization, and real-time translation. | CPU or 4GB+ VRAM / Apple Silicon | Live Captions / SRT Subtitles | 🎞️ NLE/Timeline | — |
+| [**Faster-Whisper**](https://github.com/SYSTRAN/faster-whisper) | CTranslate2 reimplementation of OpenAI Whisper running up to 4x faster with half the memory—the go-to ASR engine behind most open-source subtitle pipelines. | No GPU required (fast CPU / INT8 inference) | Timestamped Transcripts / Subtitles | 🎞️ NLE/Timeline | — |
 
 <a id="agent-mcp-jianying"></a>
 ## 🤖 Agent Skills, MCP & CapCut/Jianying

@@ -4,7 +4,7 @@
 
 [English](./README.md) | **简体中文** | [🌐 在线筛选导航页](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 推荐项目 / 贡献指南](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-74-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-29-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-75-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-30-orange?style=flat-square)
 
 ---
 
@@ -24,7 +24,7 @@
 
 - [🧩 真实组合拳方案 / Workflow Blueprints (5)](#workflow-blueprints)
 - [🎬 文案 / 图文一键成片 (6)](#short-video-automation)
-- [🎙️ 口播精剪 / 字幕 / 视频翻译 (11)](#subtitles-dubbing-clipping)
+- [🎙️ 口播精剪 / 字幕 / 视频翻译 (12)](#subtitles-dubbing-clipping)
 - [🤖 AI Agent / MCP / 剪映自动化 (6)](#agent-mcp-jianying)
 - [💻 代码动效 & 开源剪辑器 (18)](#programmatic-and-editors)
 - [🗣️ 数字人 & 嘴型同步 (6)](#digital-human-lipsync)
@@ -105,6 +105,7 @@ _面向口播、播客、长视频的自动字幕对齐、多语种配音翻译�
 | [**yt-dlp**](https://github.com/yt-dlp/yt-dlp) ⭐219.0k | 开源全网音视频与字幕下载神器，支持 YouTube、B站等上千个平台，是海外视频二创、B-roll 采集与 AI 字幕翻译流水线的标准入口。 | 无卡可用（纯 CPU 命令行） | MP4 / 音频 / 原始字幕 | 仅成片/素材 | — |
 | [**BiliNote**](https://github.com/JefferyHcool/BiliNote) ⭐8.0k | 开源 AI 视频拉片与图文笔记助手，输入 B站 / YouTube / 本地视频自动转写、提炼结构化大纲并截取关键时间点画面，极其适合二创拆解与选题研究。 | 无卡可用（CPU / API / Docker） | 带时间戳截图的 Markdown 笔记 | 仅成片/素材 | — |
 | [**WhisperLiveKit**](https://github.com/QuentinFuxa/WhisperLiveKit) ⭐11.5k | 开源本地实时流式语音识别与字幕工具箱，支持超低延迟边录边出字幕、多人说话人分离与实时翻译，适合直播、录屏与播客实时字幕。 | CPU 可跑 / 推荐 4GB+ 显存或 Apple Silicon | 实时字幕流 / SRT 字幕 | 🎞️ NLE/字幕轨 | — |
+| [**Faster-Whisper**](https://github.com/SYSTRAN/faster-whisper) | 基于 CTranslate2 重写的高速 Whisper 语音识别引擎，推理速度比原版快 4 倍且显存占用减半，是绝大多数开源字幕与口播剪辑流水线的首选底层 ASR。 | 无卡可用（CPU / INT8 量化极速推理） | 高精度字幕时间戳 / 转写文本 | 🎞️ NLE/字幕轨 | — |
 
 <a id="agent-mcp-jianying"></a>
 ## 🤖 AI Agent / MCP / 剪映自动化

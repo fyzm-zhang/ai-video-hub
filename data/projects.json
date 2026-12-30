@@ -2,7 +2,7 @@
   "meta": {
     "name": "ai-video-hub",
     "version": "0.3.0",
-    "updated_at": "2026-12-29"
+    "updated_at": "2026-12-30"
   },
   "blueprints": [
     {
@@ -2194,6 +2194,35 @@
       "tags": [
         "no-gpu",
         "post-fix"
+      ],
+      "secondary_edit": [
+        "nle"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false
+    },
+    {
+      "id": "faster-whisper",
+      "name": "Faster-Whisper",
+      "repo": "SYSTRAN/faster-whisper",
+      "url": "https://github.com/SYSTRAN/faster-whisper",
+      "category": "subtitles-dubbing-clipping",
+      "summary_zh": "基于 CTranslate2 重写的高速 Whisper 语音识别引擎，推理速度比原版快 4 倍且显存占用减半，是绝大多数开源字幕与口播剪辑流水线的首选底层 ASR。",
+      "summary_en": "CTranslate2 reimplementation of OpenAI Whisper running up to 4x faster with half the memory—the go-to ASR engine behind most open-source subtitle pipelines.",
+      "hardware_zh": "无卡可用（CPU / INT8 量化极速推理）",
+      "hardware_en": "No GPU required (fast CPU / INT8 inference)",
+      "gpu_tier": "no-gpu",
+      "cost_zh": "完全免费（MIT）",
+      "cost_en": "Completely Free (MIT)",
+      "zh_support": "excellent",
+      "output_zh": "高精度字幕时间戳 / 转写文本",
+      "output_en": "Timestamped Transcripts / Subtitles",
+      "tags": [
+        "no-gpu",
+        "zh-friendly",
+        "one-click"
       ],
       "secondary_edit": [
         "nle"
