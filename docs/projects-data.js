@@ -3,7 +3,7 @@ window.AI_VIDEO_HUB_DATA = {
   "meta": {
     "name": "ai-video-hub",
     "version": "0.3.0",
-    "updated_at": "2026-12-28"
+    "updated_at": "2026-12-29"
   },
   "blueprints": [
     {
@@ -2139,6 +2139,64 @@ window.AI_VIDEO_HUB_DATA = {
       ],
       "secondary_edit": [
         "comfyui",
+        "nle"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false
+    },
+    {
+      "id": "comfyui",
+      "name": "ComfyUI",
+      "repo": "Comfy-Org/ComfyUI",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "category": "programmatic-and-editors",
+      "summary_zh": "开源节点式 AI 图像与视频工作流编排总枢纽，原生及插件生态全面覆盖 Wan2.2、HunyuanVideo、LTX-Video、IC-Light、CodeFormer 等全链路视频生成与后期节点。",
+      "summary_en": "The flagship open-source node-based workflow engine for AI image and video production, powering Wan2.2, HunyuanVideo, LTX-Video, relighting, and restoration pipelines.",
+      "hardware_zh": "推荐 8GB~24GB+ 显存（支持 Apple Silicon / CPU）",
+      "hardware_en": "8GB–24GB+ VRAM recommended (Apple Silicon / CPU supported)",
+      "gpu_tier": "mid-gpu",
+      "cost_zh": "完全免费（GPL-3.0）",
+      "cost_en": "Completely Free (GPL-3.0)",
+      "zh_support": "excellent",
+      "output_zh": "MP4 / 帧序列 / 可复用 JSON 节点工作流",
+      "output_en": "MP4 / Frames / Reusable JSON Workflow",
+      "tags": [
+        "zh-friendly",
+        "comfyui",
+        "post-fix"
+      ],
+      "secondary_edit": [
+        "comfyui",
+        "nle"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false
+    },
+    {
+      "id": "demucs",
+      "name": "Demucs",
+      "repo": "facebookresearch/demucs",
+      "url": "https://github.com/facebookresearch/demucs",
+      "category": "audio-tts-voice",
+      "summary_zh": "Meta 开源的高精度音源与人声/背景乐分离工具，在视频翻译配音与二创中用于干净剥离原片人声、完整保留原 BGM 与环境音效。",
+      "summary_en": "Meta's high-accuracy music and vocal source separation model—essential for cleanly removing original dialogue while preserving BGM and SFX during video dubbing.",
+      "hardware_zh": "CPU 可跑 / 4GB+ 显存极速推理",
+      "hardware_en": "CPU or 4GB+ VRAM for fast inference",
+      "gpu_tier": "no-gpu",
+      "cost_zh": "完全免费（MIT）",
+      "cost_en": "Completely Free (MIT)",
+      "zh_support": "good",
+      "output_zh": "分离人声轨 / 纯伴奏与音效 WAV",
+      "output_en": "Isolated Vocals / Accompaniment WAV",
+      "tags": [
+        "no-gpu",
+        "post-fix"
+      ],
+      "secondary_edit": [
         "nle"
       ],
       "recipe": null,

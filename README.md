@@ -4,7 +4,7 @@
 
 **English** | [简体中文](./README.zh-CN.md) | [🌐 Interactive Web Catalog](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 Contributing](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-72-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-28-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-74-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-29-orange?style=flat-square)
 
 ---
 
@@ -26,9 +26,9 @@
 - [🎬 Script-to-Video Automation (6)](#short-video-automation)
 - [🎙️ Subtitles, Dubbing & Clipping (11)](#subtitles-dubbing-clipping)
 - [🤖 Agent Skills, MCP & CapCut/Jianying (6)](#agent-mcp-jianying)
-- [💻 Programmatic Video & Open Editors (17)](#programmatic-and-editors)
+- [💻 Programmatic Video & Open Editors (18)](#programmatic-and-editors)
 - [🗣️ Digital Humans & Lip-Sync (6)](#digital-human-lipsync)
-- [🔊 AI Voice, TTS & Cloning (13)](#audio-tts-voice)
+- [🔊 AI Voice, TTS & Cloning (14)](#audio-tts-voice)
 - [🧠 Open-Weight Video Models (13)](#foundation-models)
 - [🚀 Ready-to-Run Recipes (`recipes/`)](#-ready-to-run-recipes-recipes)
 - [🛠️ Contributing](#️-contributing)
@@ -144,6 +144,7 @@ _Code-driven motion graphics frameworks, open-source video editors, and ComfyUI 
 | [**HyperFrames**](https://github.com/heygen-com/hyperframes) ⭐115.3k | HeyGen's open-source programmatic HTML/GSAP video framework and visual studio supporting multi-track timelines, keyframes, color grading, and AI agent workflows. | No GPU required (Node.js + Browser rendering) | MP4 Video / Editable Studio Project | 🎞️ NLE/Timeline | — |
 | [**Real-ESRGAN**](https://github.com/xinntao/Real-ESRGAN) | Industry-standard open-source blind super-resolution and restoration toolkit for upscaling and de-artifacting both realistic and anime AI video clips. | 4GB+ VRAM (NCNN/Vulkan cross-platform supported) | Upscaled HD MP4 / Frames | 🧩 ComfyUI / 🎞️ NLE/Timeline | — |
 | [**Practical-RIFE**](https://github.com/hzwer/Practical-RIFE) | Official practical engineering implementation of RIFE real-time video frame interpolation—smoothly boosts 16–24fps AI clips to 60fps. | 4GB–8GB+ VRAM for fast inference | High-FPS Smooth MP4 | 🧩 ComfyUI / 🎞️ NLE/Timeline | — |
+| [**ComfyUI**](https://github.com/Comfy-Org/ComfyUI) | The flagship open-source node-based workflow engine for AI image and video production, powering Wan2.2, HunyuanVideo, LTX-Video, relighting, and restoration pipelines. | 8GB–24GB+ VRAM recommended (Apple Silicon / CPU supported) | MP4 / Frames / Reusable JSON Workflow | 🧩 ComfyUI / 🎞️ NLE/Timeline | — |
 
 <a id="digital-human-lipsync"></a>
 ## 🗣️ Digital Humans & Lip-Sync
@@ -179,6 +180,7 @@ _Great audio makes great video. Open-source neural TTS, emotional speech synthes
 | [**IndexTTS**](https://github.com/index-tts/index-tts) ⭐25.7k | Industrial-grade zero-shot TTS and voice cloning system by Bilibili/IndexTeam featuring decoupled emotion/timbre control and precise duration control. | 8GB+ VRAM recommended | Natural WAV Voiceover | Output only | — |
 | [**VoxCPM**](https://github.com/OpenBMB/VoxCPM) ⭐45.0k | OpenBMB's tokenizer-free multilingual TTS and voice cloning model supporting 48kHz studio-quality audio and natural-language Voice Design. | 8GB+ VRAM recommended | 48kHz Studio WAV Audio | Output only | — |
 | [**HunyuanVideo-Foley**](https://github.com/Tencent-Hunyuan/HunyuanVideo-Foley) ⭐1.1k | Tencent Hunyuan's end-to-end Text-Video-to-Audio diffusion framework generating high-fidelity Foley SFX tightly synced with video dynamics. | 12GB–16GB+ VRAM recommended | Synced Foley WAV / MP4 | 🧩 ComfyUI | — |
+| [**Demucs**](https://github.com/facebookresearch/demucs) | Meta's high-accuracy music and vocal source separation model—essential for cleanly removing original dialogue while preserving BGM and SFX during video dubbing. | CPU or 4GB+ VRAM for fast inference | Isolated Vocals / Accompaniment WAV | 🎞️ NLE/Timeline | — |
 
 <a id="foundation-models"></a>
 ## 🧠 Open-Weight Video Models

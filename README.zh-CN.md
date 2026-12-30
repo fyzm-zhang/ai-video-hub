@@ -4,7 +4,7 @@
 
 [English](./README.md) | **简体中文** | [🌐 在线筛选导航页](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 推荐项目 / 贡献指南](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-72-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-28-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-74-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-29-orange?style=flat-square)
 
 ---
 
@@ -26,9 +26,9 @@
 - [🎬 文案 / 图文一键成片 (6)](#short-video-automation)
 - [🎙️ 口播精剪 / 字幕 / 视频翻译 (11)](#subtitles-dubbing-clipping)
 - [🤖 AI Agent / MCP / 剪映自动化 (6)](#agent-mcp-jianying)
-- [💻 代码动效 & 开源剪辑器 (17)](#programmatic-and-editors)
+- [💻 代码动效 & 开源剪辑器 (18)](#programmatic-and-editors)
 - [🗣️ 数字人 & 嘴型同步 (6)](#digital-human-lipsync)
-- [🔊 AI 配音与声音克隆 (13)](#audio-tts-voice)
+- [🔊 AI 配音与声音克隆 (14)](#audio-tts-voice)
 - [🧠 开源底层视频生成模型 (13)](#foundation-models)
 - [🚀 一键启动食谱 (`recipes/`)](#-一键启动食谱-recipes)
 - [🛠️ 如何参与贡献](#️-如何参与贡献)
@@ -144,6 +144,7 @@ _用前端代码生成高精度动效视频，或开源替代剪映/CapCut、Com
 | [**HyperFrames**](https://github.com/heygen-com/hyperframes) ⭐115.3k | HeyGen 开源的程序化 HTML/GSAP 视频创作与可视化工作室框架，支持代码驱动多轨时间轴、关键帧动效、调色与 AI Agent 协作渲染（可搭配社区简体中文汉化包 hyperframes-zh 使用）。 | 无卡可用（Node.js + 浏览器渲染） | MP4 成片 / 可编辑 Studio 工程 | 🎞️ NLE/字幕轨 | — |
 | [**Real-ESRGAN**](https://github.com/xinntao/Real-ESRGAN) | 开源图像与视频超分修复的行业标杆模型，专门针对实拍与动漫风格 AI 生成视频做清晰度放大与压缩伪影去除，广泛内置于 ComfyUI 与各大后期工具。 | 4GB+ 显存即可（支持 NCNN/Vulkan 跨平台） | 高清超分 MP4 / 帧序列 | 🧩 ComfyUI / 🎞️ NLE/字幕轨 | — |
 | [**Practical-RIFE**](https://github.com/hzwer/Practical-RIFE) | RIFE 实时视频插帧/补帧算法的官方工程化实现，可将 16fps/24fps 的 AI 生成视频极速补帧至 60fps 并平滑多段衔接过渡。 | 4GB~8GB+ 显存即可极速运行 | 高帧率丝滑 MP4 | 🧩 ComfyUI / 🎞️ NLE/字幕轨 | — |
+| [**ComfyUI**](https://github.com/Comfy-Org/ComfyUI) | 开源节点式 AI 图像与视频工作流编排总枢纽，原生及插件生态全面覆盖 Wan2.2、HunyuanVideo、LTX-Video、IC-Light、CodeFormer 等全链路视频生成与后期节点。 | 推荐 8GB~24GB+ 显存（支持 Apple Silicon / CPU） | MP4 / 帧序列 / 可复用 JSON 节点工作流 | 🧩 ComfyUI / 🎞️ NLE/字幕轨 | — |
 
 <a id="digital-human-lipsync"></a>
 ## 🗣️ 数字人 & 嘴型同步
@@ -179,6 +180,7 @@ _视频的半条命是声音。精选开源高自然度语音合成（TTS）与�
 | [**IndexTTS**](https://github.com/index-tts/index-tts) ⭐25.7k | B站开源的工业级高可控零样本 TTS 与声音克隆系统，支持音色与情绪解耦控制、精准语速/时长对齐，中文口播与多语种配音表现极佳。 | 推荐 8GB+ 显存 | 高自然度 WAV 配音 | 仅成片/素材 | — |
 | [**VoxCPM**](https://github.com/OpenBMB/VoxCPM) ⭐45.0k | 面壁智能开源的免分词器多语种 TTS 与声音克隆模型（基于 MiniCPM 底座），支持 48kHz 录音棚级音质与自然语言音色设计（Voice Design）。 | 推荐 8GB+ 显存 | 48kHz 高清配音 WAV | 仅成片/素材 | — |
 | [**HunyuanVideo-Foley**](https://github.com/Tencent-Hunyuan/HunyuanVideo-Foley) ⭐1.1k | 腾讯混元开源的端到端文本/视频转音频（TV2A）拟音生成框架，根据画面动作与语义自动生成高保真、精准卡点的同步音效与环境声。 | 推荐 12GB~16GB+ 显存 | 同步拟音 WAV / 配音效 MP4 | 🧩 ComfyUI | — |
+| [**Demucs**](https://github.com/facebookresearch/demucs) | Meta 开源的高精度音源与人声/背景乐分离工具，在视频翻译配音与二创中用于干净剥离原片人声、完整保留原 BGM 与环境音效。 | CPU 可跑 / 4GB+ 显存极速推理 | 分离人声轨 / 纯伴奏与音效 WAV | 🎞️ NLE/字幕轨 | — |
 
 <a id="foundation-models"></a>
 ## 🧠 开源底层视频生成模型
