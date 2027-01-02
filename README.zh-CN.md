@@ -105,7 +105,7 @@ _面向口播、播客、长视频的自动字幕对齐、多语种配音翻译�
 | [**yt-dlp**](https://github.com/yt-dlp/yt-dlp) ⭐219.0k | 开源全网音视频与字幕下载神器，支持 YouTube、B站等上千个平台，是海外视频二创、B-roll 采集与 AI 字幕翻译流水线的标准入口。 | 无卡可用（纯 CPU 命令行） | MP4 / 音频 / 原始字幕 | 仅成片/素材 | — |
 | [**BiliNote**](https://github.com/JefferyHcool/BiliNote) ⭐8.0k | 开源 AI 视频拉片与图文笔记助手，输入 B站 / YouTube / 本地视频自动转写、提炼结构化大纲并截取关键时间点画面，极其适合二创拆解与选题研究。 | 无卡可用（CPU / API / Docker） | 带时间戳截图的 Markdown 笔记 | 仅成片/素材 | — |
 | [**WhisperLiveKit**](https://github.com/QuentinFuxa/WhisperLiveKit) ⭐11.5k | 开源本地实时流式语音识别与字幕工具箱，支持超低延迟边录边出字幕、多人说话人分离与实时翻译，适合直播、录屏与播客实时字幕。 | CPU 可跑 / 推荐 4GB+ 显存或 Apple Silicon | 实时字幕流 / SRT 字幕 | 🎞️ NLE/字幕轨 | — |
-| [**Faster-Whisper**](https://github.com/SYSTRAN/faster-whisper) | 基于 CTranslate2 重写的高速 Whisper 语音识别引擎，推理速度比原版快 4 倍且显存占用减半，是绝大多数开源字幕与口播剪辑流水线的首选底层 ASR。 | 无卡可用（CPU / INT8 量化极速推理） | 高精度字幕时间戳 / 转写文本 | 🎞️ NLE/字幕轨 | — |
+| [**Faster-Whisper**](https://github.com/SYSTRAN/faster-whisper) ⭐28.0k | 基于 CTranslate2 重写的高速 Whisper 语音识别引擎，推理速度比原版快 4 倍且显存占用减半，是绝大多数开源字幕与口播剪辑流水线的首选底层 ASR。 | 无卡可用（CPU / INT8 量化极速推理） | 高精度字幕时间戳 / 转写文本 | 🎞️ NLE/字幕轨 | — |
 
 <a id="agent-mcp-jianying"></a>
 ## 🤖 AI Agent / MCP / 剪映自动化
@@ -143,9 +143,9 @@ _用前端代码生成高精度动效视频，或开源替代剪映/CapCut、Com
 | [**ComfyUI-Frame-Interpolation**](https://github.com/Fannovel16/ComfyUI-Frame-Interpolation) ⭐1.1k | ComfyUI 社区标配的视频补帧与多段衔接节点套件，集成 RIFE、FILM 等主流插帧模型，轻松消除多段 AI 视频拼接时的卡顿与跳帧。 | 需配合 ComfyUI（推荐 8GB+ 显存） | 丝滑补帧 MP4 / ComfyUI 节点流 | 🧩 ComfyUI | — |
 | [**RobustVideoMatting**](https://github.com/PeterL1n/RobustVideoMatting) ⭐9.8k | 经典开源实时逐帧视频人像抠像引擎（无需绿幕），支持输出带透明通道前景层，常用于口播人像置于背景大字/图表前方的精剪包装。 | 4GB+ 显存即可实时 / 支持 ONNX 与 CoreML | 透明通道人像前景 / Alpha 遮罩 | 🧩 ComfyUI / 🎞️ NLE/字幕轨 | — |
 | [**HyperFrames**](https://github.com/heygen-com/hyperframes) ⭐115.3k | HeyGen 开源的程序化 HTML/GSAP 视频创作与可视化工作室框架，支持代码驱动多轨时间轴、关键帧动效、调色与 AI Agent 协作渲染（可搭配社区简体中文汉化包 hyperframes-zh 使用）。 | 无卡可用（Node.js + 浏览器渲染） | MP4 成片 / 可编辑 Studio 工程 | 🎞️ NLE/字幕轨 | — |
-| [**Real-ESRGAN**](https://github.com/xinntao/Real-ESRGAN) | 开源图像与视频超分修复的行业标杆模型，专门针对实拍与动漫风格 AI 生成视频做清晰度放大与压缩伪影去除，广泛内置于 ComfyUI 与各大后期工具。 | 4GB+ 显存即可（支持 NCNN/Vulkan 跨平台） | 高清超分 MP4 / 帧序列 | 🧩 ComfyUI / 🎞️ NLE/字幕轨 | — |
-| [**Practical-RIFE**](https://github.com/hzwer/Practical-RIFE) | RIFE 实时视频插帧/补帧算法的官方工程化实现，可将 16fps/24fps 的 AI 生成视频极速补帧至 60fps 并平滑多段衔接过渡。 | 4GB~8GB+ 显存即可极速运行 | 高帧率丝滑 MP4 | 🧩 ComfyUI / 🎞️ NLE/字幕轨 | — |
-| [**ComfyUI**](https://github.com/Comfy-Org/ComfyUI) | 开源节点式 AI 图像与视频工作流编排总枢纽，原生及插件生态全面覆盖 Wan2.2、HunyuanVideo、LTX-Video、IC-Light、CodeFormer 等全链路视频生成与后期节点。 | 推荐 8GB~24GB+ 显存（支持 Apple Silicon / CPU） | MP4 / 帧序列 / 可复用 JSON 节点工作流 | 🧩 ComfyUI / 🎞️ NLE/字幕轨 | — |
+| [**Real-ESRGAN**](https://github.com/xinntao/Real-ESRGAN) ⭐38.6k | 开源图像与视频超分修复的行业标杆模型，专门针对实拍与动漫风格 AI 生成视频做清晰度放大与压缩伪影去除，广泛内置于 ComfyUI 与各大后期工具。 | 4GB+ 显存即可（支持 NCNN/Vulkan 跨平台） | 高清超分 MP4 / 帧序列 | 🧩 ComfyUI / 🎞️ NLE/字幕轨 | — |
+| [**Practical-RIFE**](https://github.com/hzwer/Practical-RIFE) ⭐1.1k | RIFE 实时视频插帧/补帧算法的官方工程化实现，可将 16fps/24fps 的 AI 生成视频极速补帧至 60fps 并平滑多段衔接过渡。 | 4GB~8GB+ 显存即可极速运行 | 高帧率丝滑 MP4 | 🧩 ComfyUI / 🎞️ NLE/字幕轨 | — |
+| [**ComfyUI**](https://github.com/Comfy-Org/ComfyUI) ⭐154.4k | 开源节点式 AI 图像与视频工作流编排总枢纽，原生及插件生态全面覆盖 Wan2.2、HunyuanVideo、LTX-Video、IC-Light、CodeFormer 等全链路视频生成与后期节点。 | 推荐 8GB~24GB+ 显存（支持 Apple Silicon / CPU） | MP4 / 帧序列 / 可复用 JSON 节点工作流 | 🧩 ComfyUI / 🎞️ NLE/字幕轨 | — |
 
 <a id="digital-human-lipsync"></a>
 ## 🗣️ 数字人 & 嘴型同步
@@ -181,8 +181,8 @@ _视频的半条命是声音。精选开源高自然度语音合成（TTS）与�
 | [**IndexTTS**](https://github.com/index-tts/index-tts) ⭐25.7k | B站开源的工业级高可控零样本 TTS 与声音克隆系统，支持音色与情绪解耦控制、精准语速/时长对齐，中文口播与多语种配音表现极佳。 | 推荐 8GB+ 显存 | 高自然度 WAV 配音 | 仅成片/素材 | — |
 | [**VoxCPM**](https://github.com/OpenBMB/VoxCPM) ⭐45.0k | 面壁智能开源的免分词器多语种 TTS 与声音克隆模型（基于 MiniCPM 底座），支持 48kHz 录音棚级音质与自然语言音色设计（Voice Design）。 | 推荐 8GB+ 显存 | 48kHz 高清配音 WAV | 仅成片/素材 | — |
 | [**HunyuanVideo-Foley**](https://github.com/Tencent-Hunyuan/HunyuanVideo-Foley) ⭐1.1k | 腾讯混元开源的端到端文本/视频转音频（TV2A）拟音生成框架，根据画面动作与语义自动生成高保真、精准卡点的同步音效与环境声。 | 推荐 12GB~16GB+ 显存 | 同步拟音 WAV / 配音效 MP4 | 🧩 ComfyUI | — |
-| [**Demucs**](https://github.com/facebookresearch/demucs) | Meta 开源的高精度音源与人声/背景乐分离工具，在视频翻译配音与二创中用于干净剥离原片人声、完整保留原 BGM 与环境音效。 | CPU 可跑 / 4GB+ 显存极速推理 | 分离人声轨 / 纯伴奏与音效 WAV | 🎞️ NLE/字幕轨 | — |
-| [**Ultimate Vocal Remover (UVR)**](https://github.com/Anjok07/ultimatevocalremovergui) | 全网口碑第一的图形化 AI 人声/伴奏/去混响分离神器（内置 Mel-Band Roformer、BS-Roformer、SCNet 等顶级模型与 CLI），口播降噪与视频二创剥离原声必备。 | CPU 可跑 / 推荐 4GB~8GB+ 显存加速 | 纯净人声 / 无损伴奏 WAV | 🎞️ NLE/字幕轨 | — |
+| [**Demucs**](https://github.com/facebookresearch/demucs) ⭐10.5k | Meta 开源的高精度音源与人声/背景乐分离工具，在视频翻译配音与二创中用于干净剥离原片人声、完整保留原 BGM 与环境音效。 | CPU 可跑 / 4GB+ 显存极速推理 | 分离人声轨 / 纯伴奏与音效 WAV | 🎞️ NLE/字幕轨 | — |
+| [**Ultimate Vocal Remover (UVR)**](https://github.com/Anjok07/ultimatevocalremovergui) ⭐28.5k | 全网口碑第一的图形化 AI 人声/伴奏/去混响分离神器（内置 Mel-Band Roformer、BS-Roformer、SCNet 等顶级模型与 CLI），口播降噪与视频二创剥离原声必备。 | CPU 可跑 / 推荐 4GB~8GB+ 显存加速 | 纯净人声 / 无损伴奏 WAV | 🎞️ NLE/字幕轨 | — |
 
 <a id="foundation-models"></a>
 ## 🧠 开源底层视频生成模型
@@ -204,7 +204,7 @@ _可本地部署或微调的文生视频 / 图生视频基础大模型，适合�
 | [**HunyuanVideo-1.5**](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) ⭐4.7k | 腾讯混元开源的轻量高效 8.3B 文/图生视频大模型，采用 SSTA 注意力与步数蒸馏优化，在消费级单卡（如 RTX 4090）上即可高效推理与 LoRA 微调。 | 推荐 16GB~24GB 显存（消费级单卡友好） | 高清 MP4 视频片段 | 🧩 ComfyUI | — |
 | [**LongCat-Video**](https://github.com/meituan-longcat/LongCat-Video) ⭐10.0k | 美团开源的统一基础视频生成大模型框架，支持文生视频、图生视频、长视频续写与交互式视频生成，衍生生态覆盖数字人对话场景。 | 推荐 16GB~24GB+ 显存 | 长视频 / 交互 MP4 片段 | 🧩 ComfyUI | — |
 | [**SkyReels-A2**](https://github.com/SkyworkAI/SkyReels-A2) ⭐715 | 昆仑万维开源的多主体元素合成视频框架（Elements-to-Video），支持将多个指定人物、道具与背景组合进同一镜头并保持外观高度一致。 | 推荐 16GB~24GB+ 显存 | 多主体合成 MP4 片段 | 🧩 ComfyUI | — |
-| [**LTX-2**](https://github.com/Lightricks/LTX-2) | Lightricks 新一代开源 DiT 音画同步视频大模型，单次推理即可原生生成带同步音频与音效的多镜头高清视频，支持本地量化部署与 ComfyUI 集成。 | 推荐 16GB~24GB+ 显存（支持量化部署） | 原生音画同步 MP4 视频 | 🧩 ComfyUI | — |
+| [**LTX-2**](https://github.com/Lightricks/LTX-2) ⭐10.9k | Lightricks 新一代开源 DiT 音画同步视频大模型，单次推理即可原生生成带同步音频与音效的多镜头高清视频，支持本地量化部署与 ComfyUI 集成。 | 推荐 16GB~24GB+ 显存（支持量化部署） | 原生音画同步 MP4 视频 | 🧩 ComfyUI | — |
 
 ---
 

@@ -2113,8 +2113,8 @@ window.AI_VIDEO_HUB_DATA = {
         "nle"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 38577,
+      "last_pushed": "2024-08-06",
       "archived": false
     },
     {
@@ -2142,8 +2142,8 @@ window.AI_VIDEO_HUB_DATA = {
         "nle"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 1129,
+      "last_pushed": "2027-01-01",
       "archived": false
     },
     {
@@ -2172,8 +2172,8 @@ window.AI_VIDEO_HUB_DATA = {
         "nle"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 154392,
+      "last_pushed": "2027-01-02",
       "archived": false
     },
     {
@@ -2200,9 +2200,9 @@ window.AI_VIDEO_HUB_DATA = {
         "nle"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
-      "archived": false
+      "stars": 10473,
+      "last_pushed": "2024-04-24",
+      "archived": true
     },
     {
       "id": "faster-whisper",
@@ -2229,8 +2229,8 @@ window.AI_VIDEO_HUB_DATA = {
         "nle"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 28026,
+      "last_pushed": "2026-12-21",
       "archived": false
     },
     {
@@ -2256,8 +2256,8 @@ window.AI_VIDEO_HUB_DATA = {
         "comfyui"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 10910,
+      "last_pushed": "2026-11-24",
       "archived": false
     },
     {
@@ -2285,8 +2285,8 @@ window.AI_VIDEO_HUB_DATA = {
         "nle"
       ],
       "recipe": null,
-      "stars": null,
-      "last_pushed": null,
+      "stars": 28489,
+      "last_pushed": "2026-12-18",
       "archived": false
     }
   ]
