@@ -4,7 +4,7 @@
 
 **English** | [简体中文](./README.zh-CN.md) | [🌐 Interactive Web Catalog](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 Contributing](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-75-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-30-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-77-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2027-01-02-orange?style=flat-square)
 
 ---
 
@@ -28,8 +28,8 @@
 - [🤖 Agent Skills, MCP & CapCut/Jianying (6)](#agent-mcp-jianying)
 - [💻 Programmatic Video & Open Editors (18)](#programmatic-and-editors)
 - [🗣️ Digital Humans & Lip-Sync (6)](#digital-human-lipsync)
-- [🔊 AI Voice, TTS & Cloning (14)](#audio-tts-voice)
-- [🧠 Open-Weight Video Models (13)](#foundation-models)
+- [🔊 AI Voice, TTS & Cloning (15)](#audio-tts-voice)
+- [🧠 Open-Weight Video Models (14)](#foundation-models)
 - [🚀 Ready-to-Run Recipes (`recipes/`)](#-ready-to-run-recipes-recipes)
 - [🛠️ Contributing](#️-contributing)
 
@@ -182,6 +182,7 @@ _Great audio makes great video. Open-source neural TTS, emotional speech synthes
 | [**VoxCPM**](https://github.com/OpenBMB/VoxCPM) ⭐45.0k | OpenBMB's tokenizer-free multilingual TTS and voice cloning model supporting 48kHz studio-quality audio and natural-language Voice Design. | 8GB+ VRAM recommended | 48kHz Studio WAV Audio | Output only | — |
 | [**HunyuanVideo-Foley**](https://github.com/Tencent-Hunyuan/HunyuanVideo-Foley) ⭐1.1k | Tencent Hunyuan's end-to-end Text-Video-to-Audio diffusion framework generating high-fidelity Foley SFX tightly synced with video dynamics. | 12GB–16GB+ VRAM recommended | Synced Foley WAV / MP4 | 🧩 ComfyUI | — |
 | [**Demucs**](https://github.com/facebookresearch/demucs) | Meta's high-accuracy music and vocal source separation model—essential for cleanly removing original dialogue while preserving BGM and SFX during video dubbing. | CPU or 4GB+ VRAM for fast inference | Isolated Vocals / Accompaniment WAV | 🎞️ NLE/Timeline | — |
+| [**Ultimate Vocal Remover (UVR)**](https://github.com/Anjok07/ultimatevocalremovergui) | Top-rated GUI & CLI audio source separation suite integrating Mel-Band Roformer, BS-Roformer, and SCNet—ideal for vocal isolation, de-reverb, and video dubbing. | CPU or 4–8GB+ VRAM for fast separation | Clean Vocals / Instrumental WAV | 🎞️ NLE/Timeline | — |
 
 <a id="foundation-models"></a>
 ## 🧠 Open-Weight Video Models
@@ -203,6 +204,7 @@ _Open-weight text-to-video and image-to-video foundation models for self-hosting
 | [**HunyuanVideo-1.5**](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) ⭐4.7k | Tencent's lightweight 8.3B T2V/I2V foundation model optimized with SSTA attention and step distillation for consumer single-GPU inference and LoRA fine-tuning. | 16GB–24GB VRAM recommended (consumer GPU friendly) | HD MP4 Video Clip | 🧩 ComfyUI | — |
 | [**LongCat-Video**](https://github.com/meituan-longcat/LongCat-Video) ⭐10.0k | Meituan's unified foundational video generation framework covering text-to-video, image-to-video, long-form continuation, and interactive video. | 16GB–24GB+ VRAM recommended | Long / Interactive MP4 Clip | 🧩 ComfyUI | — |
 | [**SkyReels-A2**](https://github.com/SkyworkAI/SkyReels-A2) ⭐715 | Skywork AI's open-source Elements-to-Video (E2V) diffusion transformer framework for composing multiple characters, objects, and scenes consistently. | 16GB–24GB+ VRAM recommended | Multi-Element Composed MP4 | 🧩 ComfyUI | — |
+| [**LTX-2**](https://github.com/Lightricks/LTX-2) | Lightricks' next-gen open-weight DiT audio-video foundation model generating multi-shot high-resolution video with native synchronized audio in a single pass. | 16GB–24GB+ VRAM recommended (quantized supported) | Native Audio-Video Synced MP4 | 🧩 ComfyUI | — |
 
 ---
 

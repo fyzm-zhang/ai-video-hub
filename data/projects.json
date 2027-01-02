@@ -2,7 +2,7 @@
   "meta": {
     "name": "ai-video-hub",
     "version": "0.3.0",
-    "updated_at": "2026-12-30"
+    "updated_at": "2027-01-02"
   },
   "blueprints": [
     {
@@ -2223,6 +2223,62 @@
         "no-gpu",
         "zh-friendly",
         "one-click"
+      ],
+      "secondary_edit": [
+        "nle"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false
+    },
+    {
+      "id": "ltx-2",
+      "name": "LTX-2",
+      "repo": "Lightricks/LTX-2",
+      "url": "https://github.com/Lightricks/LTX-2",
+      "category": "foundation-models",
+      "summary_zh": "Lightricks 新一代开源 DiT 音画同步视频大模型，单次推理即可原生生成带同步音频与音效的多镜头高清视频，支持本地量化部署与 ComfyUI 集成。",
+      "summary_en": "Lightricks' next-gen open-weight DiT audio-video foundation model generating multi-shot high-resolution video with native synchronized audio in a single pass.",
+      "hardware_zh": "推荐 16GB~24GB+ 显存（支持量化部署）",
+      "hardware_en": "16GB–24GB+ VRAM recommended (quantized supported)",
+      "gpu_tier": "high-gpu",
+      "cost_zh": "开源免费",
+      "cost_en": "Open-Weight",
+      "zh_support": "basic",
+      "output_zh": "原生音画同步 MP4 视频",
+      "output_en": "Native Audio-Video Synced MP4",
+      "tags": [
+        "comfyui"
+      ],
+      "secondary_edit": [
+        "comfyui"
+      ],
+      "recipe": null,
+      "stars": null,
+      "last_pushed": null,
+      "archived": false
+    },
+    {
+      "id": "ultimate-vocal-remover",
+      "name": "Ultimate Vocal Remover (UVR)",
+      "repo": "Anjok07/ultimatevocalremovergui",
+      "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+      "category": "audio-tts-voice",
+      "summary_zh": "全网口碑第一的图形化 AI 人声/伴奏/去混响分离神器（内置 Mel-Band Roformer、BS-Roformer、SCNet 等顶级模型与 CLI），口播降噪与视频二创剥离原声必备。",
+      "summary_en": "Top-rated GUI & CLI audio source separation suite integrating Mel-Band Roformer, BS-Roformer, and SCNet—ideal for vocal isolation, de-reverb, and video dubbing.",
+      "hardware_zh": "CPU 可跑 / 推荐 4GB~8GB+ 显存加速",
+      "hardware_en": "CPU or 4–8GB+ VRAM for fast separation",
+      "gpu_tier": "no-gpu",
+      "cost_zh": "完全免费（MIT）",
+      "cost_en": "Completely Free (MIT)",
+      "zh_support": "good",
+      "output_zh": "纯净人声 / 无损伴奏 WAV",
+      "output_en": "Clean Vocals / Instrumental WAV",
+      "tags": [
+        "no-gpu",
+        "one-click",
+        "post-fix"
       ],
       "secondary_edit": [
         "nle"

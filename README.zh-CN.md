@@ -4,7 +4,7 @@
 
 [English](./README.md) | **简体中文** | [🌐 在线筛选导航页](https://fyzm-zhang.github.io/ai-video-hub/) | [🤝 推荐项目 / 贡献指南](./CONTRIBUTING.md)
 
-![Projects](https://img.shields.io/badge/Curated_Projects-75-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-30-orange?style=flat-square)
+![Projects](https://img.shields.io/badge/Curated_Projects-77-blue?style=flat-square) ![Blueprints](https://img.shields.io/badge/Workflow_Blueprints-5-purple?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2027-01-02-orange?style=flat-square)
 
 ---
 
@@ -28,8 +28,8 @@
 - [🤖 AI Agent / MCP / 剪映自动化 (6)](#agent-mcp-jianying)
 - [💻 代码动效 & 开源剪辑器 (18)](#programmatic-and-editors)
 - [🗣️ 数字人 & 嘴型同步 (6)](#digital-human-lipsync)
-- [🔊 AI 配音与声音克隆 (14)](#audio-tts-voice)
-- [🧠 开源底层视频生成模型 (13)](#foundation-models)
+- [🔊 AI 配音与声音克隆 (15)](#audio-tts-voice)
+- [🧠 开源底层视频生成模型 (14)](#foundation-models)
 - [🚀 一键启动食谱 (`recipes/`)](#-一键启动食谱-recipes)
 - [🛠️ 如何参与贡献](#️-如何参与贡献)
 
@@ -182,6 +182,7 @@ _视频的半条命是声音。精选开源高自然度语音合成（TTS）与�
 | [**VoxCPM**](https://github.com/OpenBMB/VoxCPM) ⭐45.0k | 面壁智能开源的免分词器多语种 TTS 与声音克隆模型（基于 MiniCPM 底座），支持 48kHz 录音棚级音质与自然语言音色设计（Voice Design）。 | 推荐 8GB+ 显存 | 48kHz 高清配音 WAV | 仅成片/素材 | — |
 | [**HunyuanVideo-Foley**](https://github.com/Tencent-Hunyuan/HunyuanVideo-Foley) ⭐1.1k | 腾讯混元开源的端到端文本/视频转音频（TV2A）拟音生成框架，根据画面动作与语义自动生成高保真、精准卡点的同步音效与环境声。 | 推荐 12GB~16GB+ 显存 | 同步拟音 WAV / 配音效 MP4 | 🧩 ComfyUI | — |
 | [**Demucs**](https://github.com/facebookresearch/demucs) | Meta 开源的高精度音源与人声/背景乐分离工具，在视频翻译配音与二创中用于干净剥离原片人声、完整保留原 BGM 与环境音效。 | CPU 可跑 / 4GB+ 显存极速推理 | 分离人声轨 / 纯伴奏与音效 WAV | 🎞️ NLE/字幕轨 | — |
+| [**Ultimate Vocal Remover (UVR)**](https://github.com/Anjok07/ultimatevocalremovergui) | 全网口碑第一的图形化 AI 人声/伴奏/去混响分离神器（内置 Mel-Band Roformer、BS-Roformer、SCNet 等顶级模型与 CLI），口播降噪与视频二创剥离原声必备。 | CPU 可跑 / 推荐 4GB~8GB+ 显存加速 | 纯净人声 / 无损伴奏 WAV | 🎞️ NLE/字幕轨 | — |
 
 <a id="foundation-models"></a>
 ## 🧠 开源底层视频生成模型
@@ -203,6 +204,7 @@ _可本地部署或微调的文生视频 / 图生视频基础大模型，适合�
 | [**HunyuanVideo-1.5**](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) ⭐4.7k | 腾讯混元开源的轻量高效 8.3B 文/图生视频大模型，采用 SSTA 注意力与步数蒸馏优化，在消费级单卡（如 RTX 4090）上即可高效推理与 LoRA 微调。 | 推荐 16GB~24GB 显存（消费级单卡友好） | 高清 MP4 视频片段 | 🧩 ComfyUI | — |
 | [**LongCat-Video**](https://github.com/meituan-longcat/LongCat-Video) ⭐10.0k | 美团开源的统一基础视频生成大模型框架，支持文生视频、图生视频、长视频续写与交互式视频生成，衍生生态覆盖数字人对话场景。 | 推荐 16GB~24GB+ 显存 | 长视频 / 交互 MP4 片段 | 🧩 ComfyUI | — |
 | [**SkyReels-A2**](https://github.com/SkyworkAI/SkyReels-A2) ⭐715 | 昆仑万维开源的多主体元素合成视频框架（Elements-to-Video），支持将多个指定人物、道具与背景组合进同一镜头并保持外观高度一致。 | 推荐 16GB~24GB+ 显存 | 多主体合成 MP4 片段 | 🧩 ComfyUI | — |
+| [**LTX-2**](https://github.com/Lightricks/LTX-2) | Lightricks 新一代开源 DiT 音画同步视频大模型，单次推理即可原生生成带同步音频与音效的多镜头高清视频，支持本地量化部署与 ComfyUI 集成。 | 推荐 16GB~24GB+ 显存（支持量化部署） | 原生音画同步 MP4 视频 | 🧩 ComfyUI | — |
 
 ---
 
